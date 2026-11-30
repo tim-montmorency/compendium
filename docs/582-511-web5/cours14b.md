@@ -1,0 +1,82 @@
+# **Cours 14.2** Optimiser et corriger
+<!-- ven. 4 déc. -->
+
+![](assets/cours14b-banniere.webp){.w-100}
+
+<div class="class-content-link">
+  <img src="assets/IA-interdite.png">
+  <span>L'utilisation de l'IA pour coder le projet Récit défilant est <strong>strictement interdite</strong>. Désactivez Copilot dans votre projet.</span>
+</div>
+
+<div class="grid" markdown>
+
+<div class="card" markdown>
+:material-image-size-select-large: __Optimiser les images__
+
+---
+
+Toutes vos images en WebP, en une commande.
+
+[:octicons-arrow-right-24: Le script](qa/optimisation-medias.md#automatiser){ .stretched-link }
+</div>
+
+<div class="card" markdown>
+:material-wrench-outline: __Corriger les issues__
+
+---
+
+Trier, se répartir, citer l'issue dans le *commit*.
+
+[:octicons-arrow-right-24: Corriger](projets/recit-defilant/qa-recit.md#corriger){ .stretched-link }
+</div>
+
+</div>
+
+## Aujourd'hui
+
+- [ ] Optimiser toutes vos images d'un coup
+- [ ] Les issues reçues : trier et se répartir
+- [ ] Atelier : corriger
+
+## 1. :material-image-size-select-large:  Optimiser toutes vos images d'un coup *20 min* { #images }
+
+Le poids visé pour la remise finale : **10 Mo au plus**. Un script convertit toutes vos images en WebP, à la bonne taille, en une commande.
+
+- Téléchargez le script, puis copiez ses 3 fichiers à la racine de votre dépôt.
+- Dans le terminal de VS Code : `npm install`, une seule fois par personne.
+- Vos originaux dans `src-images/`, puis `npm run images`.
+- Dans votre code, remplacez `.jpg` et `.png` par `.webp`.
+
+[:material-image-size-select-large: Automatiser : toutes les images d'un coup](qa/optimisation-medias.md#automatiser){ .md-button .md-button--primary }
+
+Le terminal affiche le poids avant et après : si une issue signalait une image trop lourde, c'est votre preuve, dans le commentaire de fermeture.
+
+## 2. :material-wrench-outline:  Les issues reçues : trier et se répartir *10 min* { #trier }
+
+:material-account-group-outline: **En équipe**, dans l'onglet **Issues** de votre dépôt :
+
+- [ ] Lisez toutes les issues reçues.
+- [ ] Chaque personne s'assigne celles de **ses** chapitres (**Assignees**, à droite).
+- [ ] Commencez par les **bloquants**, puis les **majeurs**.
+
+## 3. :material-account-outline:  Atelier : corriger { #atelier }
+
+- Le *commit* cite l'issue : `Corrige #12 : l'image du loup tient dans l'écran`.
+- Une fois en ligne, fermez l'issue avec un commentaire : ce qui a été fait.
+- Pas corrigé? Expliquez pourquoi dans un commentaire, puis fermez l'issue.
+
+[:material-wrench-outline: Corriger les issues reçues](projets/recit-defilant/qa-recit.md#corriger){ .md-button }
+
+## Devoirs
+
+<div class="class-content-link">
+  <img src="assets/IA-interdite.png">
+  <span>L'utilisation de l'IA pour coder le projet Récit défilant est <strong>strictement interdite</strong>. Désactivez Copilot dans votre projet.</span>
+</div>
+
+### D'ici le mer 9 déc, cours 15.1
+
+- Les issues reçues sont **corrigées**, ou **justifiées** dans un commentaire.
+- Vos images optimisées, en ligne.
+
+[Voir le calendrier](projets/recit-defilant/index.md#calendrier)
