@@ -284,7 +284,7 @@ Une étape ratée se rattrape en partie : une **v2 complète** du storyboard (ve
 | mer. 25 nov. | Cours 13.1 : l'exercice [Où se cache la donnée?](../../exercices/ex-ou-se-cache/index.md), le fetch externe : [choisir et tester votre API](dataviz.md#api). |
 | ***ven. 27 nov.*** | ***Mini-jalon*** (formatif) : les composants Vue intégrés (*pull request* fusionnée), l'API testée (la donnée s'affiche dans la console). <br><br>Cours 13.2 : la *phase 2*{ .w5-phase .w5-phase-2 }, [en équipe](json-chapitres.md#ensemble), puis [chacun ses chapitres](json-chapitres.md#chacun-ses-chapitres). |
 | ~~ven. 20 nov.~~ ***mer. 2 déc.*** | ***Remise 4 : Bêta*** : un récit fonctionnel, pas fini. [*Phase 2*{ .w5-phase .w5-phase-2 } : intégration dynamique](arborescence-recit-defilant.md#phase-2) exigée, chapitres chargés depuis `data.json`. Médias finaux intégrés. Les deux composants Vue en place. Dataviz branchée : les vraies données de l'API s'affichent, sans animation pour l'instant. Au minimum, les animations du prototype (une par chapitre). Prête pour la QA. |
-| mer. 2 au mer. 9 déc. | Cours 14.1 à 15.1 : Contrôle de la qualité croisé (issues GitHub) : tests et rapport (ven. 4 déc.), puis correctifs. |
+| mer. 2 au mer. 9 déc. | Cours 14.1 à 15.1 : [Contrôle de la qualité croisé](qa-recit.md) (issues GitHub) : vos issues écrites pour le ven. 4 déc., puis correctifs. Cours 14.2 : [optimiser toutes vos images](../../qa/optimisation-medias.md#automatiser). |
 | mer. 9 déc. | Cours 15.1 : correctifs. Finition : l'animation de la dataviz, toutes vos autres animations. Déploiement final, préparation de la défense. |
 | ***ven. 11 déc.*** | ***Défenses individuelles***, entrevue individuelle en privé avec prof. <br> <br>Cours 15.2 Correctifs et ajustements finaux. |
 | ***jeu. 17 déc.*** | ***Remise 5 : la finale***. Présentations des projets d'équipe devant la classe |
@@ -413,7 +413,8 @@ Une étape ratée se rattrape en partie : une **v2 complète** du storyboard (ve
     - [ ] **`ScrollTrigger.refresh()`** est appelé après les animations : les repères sont justes.
     - [ ] La **dataviz** est branchée : les vraies données de l'API s'affichent, déclenchées par IntersectionObserver. Sans animation pour l'instant.
     - [ ] Les **composants Vue** sont en place et reçoivent la liste des chapitres de `data.json`.
-    - [ ] Le récit est **en ligne** sur GitHub Pages, et son adresse est en haut du `README.md`. C'est cette version que l'autre équipe testera, aussi sur un vrai téléphone. [Mettre en ligne avec GitHub Pages](../portfolio/deploiement-github-pages.md)
+    - [ ] Le dépôt est **public** : **Settings**, **General**, **Danger Zone** : **Change repository visibility**, puis **Change to public**.
+    - [ ] Le récit est **en ligne** sur GitHub Pages : **Settings**, **Pages**, **Branch** : `main` et `/ (root)`, puis **Save**. Son adresse est en haut du `README.md`. C'est cette version que l'autre équipe testera, aussi sur un vrai téléphone. [Mettre en ligne avec GitHub Pages](../portfolio/deploiement-github-pages.md)
     - [ ] Aucune **erreur** dans la console.
 
     :material-account-outline: Chaque personne

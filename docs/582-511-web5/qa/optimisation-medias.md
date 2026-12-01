@@ -199,6 +199,33 @@ Ce sont les dimensions **réelles du fichier**. Votre CSS garde le contrôle de 
 
 Le navigateur s'en sert seulement pour connaître la **proportion** (ici 4:3) et réserver la bonne hauteur.
 
+## Automatiser : toutes les images d'un coup { #automatiser }
+
+Pour le récit défilant, vous avez des dizaines d'images. Plutôt que de les passer une à une dans Squoosh, un script les convertit toutes en une seule commande.
+
+[:material-download: Télécharger le script](demo-optimiser-images.zip){ .md-button }
+
+### Installer *une seule fois, chaque personne* { #automatiser-installer }
+
+- Copiez `package.json`, `optimiser-images.js` et `.gitignore` à la racine de votre dépôt. Vous avez déjà un `.gitignore`? Ajoutez-y seulement ses 2 lignes.
+- Dans le terminal de VS Code : `npm install`.
+
+### Utiliser { #automatiser-utiliser }
+
+- Rangez vos images **originales** dans `src-images/`, avec les mêmes sous-dossiers que `assets/images/` (`ch-01/`, `ch-02/`...).
+- Dans le terminal : `npm run images`.
+- Dans votre code (`data.json`, CSS), remplacez `.jpg` et `.png` par `.webp`.
+- Le terminal affiche le poids avant et après de chaque image : notez-le pour votre QA.
+
+### Ce que fait le script { #automatiser-script }
+
+- **JPG, PNG, WebP** : convertis en WebP, qualité 80, 1600px de large au maximum (jamais agrandis).
+- **Une spritesheet** (son nom contient `sprite`) : convertie, mais elle garde sa taille, puisque vos calculs en pixels en dépendent.
+- **SVG et GIF** : copiés tels quels.
+
+!!! warning "`src-images/` ne va pas dans Git"
+    Seules les images optimisées de `assets/images/` sont publiées. Chaque personne garde ses originaux sur son poste : relancez `npm run images` après chaque nouvelle image, puis faites votre *commit*.
+
 ## Les vidéos { #videos }
 
 Une vidéo pèse souvent plus lourd que tout le reste du site réuni. La règle de base : **hébergez vos vidéos de projet sur YouTube ou Vimeo**, et intégrez-les dans votre portfolio. C'est leur serveur qui fait le travail : compression, qualité adaptée à la connexion, lecture sur tous les appareils.

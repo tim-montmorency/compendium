@@ -53,8 +53,9 @@
     <text x="235" y="83" font-size="12" opacity="0.7">étapes 1 et 2</text>
     <text x="405" y="65" font-weight="700">createChapter()</text>
     <text x="405" y="83" font-size="12" opacity="0.7">étape 3</text>
-    <text x="565" y="65" font-weight="700">#recit</text>
-    <text x="565" y="83" font-size="12" opacity="0.7">étape 4</text>
+    <text x="565" y="62" font-weight="700">HTML généré</text>
+    <text x="565" y="77" font-size="12" opacity="0.7">dans #recit</text>
+    <text x="565" y="91" font-size="12" opacity="0.7">étape 4</text>
     <text x="715" y="65" font-weight="700">animate()</text>
     <text x="715" y="83" font-size="12" opacity="0.7">étape 6</text>
     <text x="405" y="175" font-weight="700">createMedia()</text>
@@ -113,9 +114,9 @@ Les étapes 1 à 6 se codent toutes dans **`js/main.js`**.
 
 - Dans `init()`, rangez le résultat de `loadChapters()` de l'étape précédente dans une constante `chapters`.
 - Parcourez-la avec [`forEach`](../../js/recap-js.md#foreach).
-- Pour chaque chapitre : son numéro et son titre, dans la console.
+- Dans la console, afficher le numéro et le titrede chaque chapitre.
 
-*Vérification* : vos chapitres, dans l'ordre du récit.
+*Vérification* : vos chapitres affichés dans la console, dans l'ordre du récit.
 
 ### 3. La structure HTML de base d'un chapitre (`<section>` et `<h2>`) { #ensemble-3 }
 
