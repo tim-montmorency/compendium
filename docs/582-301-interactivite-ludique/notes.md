@@ -8,6 +8,8 @@
   - Faire un logo
 - Ramener les illustrations alpha directement suite a la remise tranche verticale
 
+Il manque une section sur les transitions entre scènes (avant la version alpha).
+
 # Notes et médiagraphie
 
 !!! note "Note de planification"

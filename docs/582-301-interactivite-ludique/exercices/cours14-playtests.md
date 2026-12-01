@@ -1,21 +1,20 @@
 # Exercice - Playtest de la classe et correctifs
 
-> Exercice du [cours 14](../cours14.md#le-playtest-de-la-classe)
-
 ### 1. Préparer sa page
 
 - [ ] Page itch.io en `Public`, **Community** à `Comments`, build Web à jour
 - [ ] Tester la page en navigation privée
 
-### 2. Jouer et commenter (≈ 45 min)
+### 2. Jouer et commenter
 
-- [ ] Repérer dans la liste les **3 jeux qui suivent le sien**
-- [ ] Pour chacun : environ 10 minutes de jeu, puis un commentaire selon le modèle (👍 J'ai aimé · 💡 J'aurais aimé · ❓ Et si… · 🐞 bug)
+- [ ] Jouer à **tous les jeux** de la liste Teams de son groupe, en commençant par celui qui suit le sien (les derniers reprennent en haut)
+- [ ] Le jeu ne se charge pas ? L'ouvrir dans Unity (répertoire GitHub) ou via le build Windows, et le signaler dans le commentaire
+- [ ] Pour chacun : un commentaire selon le modèle (👍 J'ai aimé · 💡 J'aurais aimé · ❓ Et si… · 🐞 bogue)
 - [ ] Relire avant de publier : précis, constructif, aucun jugement négatif
 
 ### 3. Trier les retours reçus
 
-- [ ] Bug ou blocage → issue `Must` · amélioration simple → `Could` · idée hors gel → `Won't`
+- [ ] Bogue ou blocage → carte Trello `Must` · amélioration simple → `Could` · idée trop grosse pour le temps restant → `Won't`
 - [ ] Deux testeurs bloqués au même endroit : priorité absolue
 
 ### 4. Correctifs et build de validation
