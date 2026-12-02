@@ -70,6 +70,10 @@
 ![](./assets/img/greyboxing_stage02.jpg){data-zoom-image .w-10}
 ![](./assets/img/greyboxing_stage03.jpg){data-zoom-image .w-10}
 
+??? quote "Exemple vidéo"
+ 
+    ![type:video](./assets/video/greybox-vs-final.webm){.h-auto}
+
 ### ProBuilder
 
 <figure markdown>
