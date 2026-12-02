@@ -142,7 +142,10 @@ Navigateur et résolution :
 
 Le chemin d'un correctif, sur *votre branche* :
 
-1. Corrigez, puis faites un commit qui cite l'issue : `Corrige #4 : ...`.
+1. Corrigez, puis faites un commit qui cite le *numéro de l'issue* : `Corrige #4 : ...`.
+  - Ce numéro, c'est GitHub qui le donne, dans l'ordre de création des issues du dépôt : `#1`, `#2`, `#3`... Dans l'issue, il s'affiche à côté du titre. Dans la liste des issues, il est en petit et en gris, sous le titre, collé au nom du dépôt : `demo-chaperon-rouge#4`.
+  - Ce n'est *pas* le numéro du scénario (S8) : celui-là est dans le titre de l'issue.
+  - Avec le `#`, GitHub relie le commit à l'issue : il apparaît dans l'issue, et le `#4` du commit devient un lien.
 2. Ouvrez une pull request vers `main`, puis fusionnez. Une pull request peut regrouper plusieurs correctifs, chacun dans son commit.
 3. Vérifiez le correctif *en ligne*, puis fermez l'issue avec un commentaire.
 
