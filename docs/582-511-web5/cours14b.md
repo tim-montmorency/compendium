@@ -25,7 +25,7 @@ Toutes vos images en WebP, en une commande.
 
 ---
 
-Trier, se répartir, citer l'issue dans le *commit*.
+Étiqueter, se répartir, citer l'issue dans le *commit*.
 
 [:octicons-arrow-right-24: Corriger](projets/recit-defilant/qa-recit.md#corriger){ .stretched-link }
 </div>
@@ -55,7 +55,8 @@ Le terminal affiche le poids avant et après : si une issue signalait une image 
 
 :material-account-group-outline: **En équipe**, dans l'onglet **Issues** de votre dépôt :
 
-- [ ] Lisez toutes les issues reçues.
+- [ ] Une personne crée les 3 labels : `bloquant` en rouge `#D73A4A`, `majeur` en orange `#F66A0A`, `mineur` en jaune `#FBCA04` (**Issues**, **Labels**, **New label**).
+- [ ] Lisez toutes les issues reçues, et donnez à chacune son label selon la gravité en première ligne (**Labels**, à droite).
 - [ ] Chaque personne s'assigne celles de **ses** chapitres (**Assignees**, à droite).
 - [ ] Commencez par les **bloquants**, puis les **majeurs**.
 
@@ -74,7 +75,7 @@ Le terminal affiche le poids avant et après : si une issue signalait une image 
   <span>L'utilisation de l'IA pour coder le projet Récit défilant est <strong>strictement interdite</strong>. Désactivez Copilot dans votre projet.</span>
 </div>
 
-### D'ici le mer 9 déc, cours 15.1
+### D'ici le ven 11 déc, fin du cours 15.2
 
 - Les issues reçues sont **corrigées**, ou **justifiées** dans un commentaire.
 - Vos images optimisées, en ligne.
