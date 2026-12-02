@@ -54,10 +54,11 @@ Je vérifie au début du cours que chaque récit est **en ligne**. [Les consigne
 
 ## 2. :material-clipboard-check-multiple:  Le contrôle de la qualité croisé *20 min* { #qa }
 
-Chaque personne teste le récit d'une autre équipe, et signale chaque problème dans une **issue GitHub**. C'est individuel : 10 % du projet.
+Chaque personne teste le récit d'une autre équipe, et signale chaque problème dans une **issue GitHub**. C'est individuel : 10 % du projet. Chacun teste seul : aucun test ne se copie sur son coéquipier.
 
 - **Qui teste qui** : je vous le donne en classe.
-- **Dans votre équipe** : 2 navigateurs et 2 résolutions. Une personne dans Chrome en plein écran, l'autre dans Firefox en 1280 × 720.
+- **Deux équipes différentes** : vous et votre coéquipier ne testez pas la même équipe.
+- **2 navigateurs et 2 résolutions** : je vous attribue Chrome en plein écran, ou Firefox en 1280 × 720.
 - **Une issue par problème** : le chapitre, la gravité, les étapes, une capture.
 
 [:material-clipboard-check-multiple: Le contrôle de la qualité croisé : les consignes](projets/recit-defilant/qa-recit.md){ .md-button .md-button--primary }
