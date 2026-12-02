@@ -40,7 +40,7 @@ Trier, se répartir, citer l'issue dans le *commit*.
 
 ## 1. :material-image-size-select-large:  Optimiser toutes vos images d'un coup *20 min* { #images }
 
-Le poids visé pour la remise finale : **10 Mo au plus**. Un script convertit toutes vos images en WebP, à la bonne taille, en une commande.
+Le poids visé pour la remise finale : **10 Mo maximum**. Un script convertit toutes vos images en WebP, à la bonne taille, en une commande.
 
 - Téléchargez le script, puis copiez ses 3 fichiers à la racine de votre dépôt.
 - Dans le terminal de VS Code : `npm install`, une seule fois par personne.
