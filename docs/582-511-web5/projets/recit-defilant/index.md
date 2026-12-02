@@ -385,7 +385,7 @@ Une étape ratée se rattrape en partie : une **v2 complète** du storyboard (ve
 
 ### Mini-jalon *~~mer 25 nov~~ ven 27 nov, cours 13.2* { #mini-jalon }
 
-???+ note "Les consignes pour Mini-jalon"
+??? note "Les consignes pour Mini-jalon"
 
     Un court arrêt entre le prototype et la bêta, pour ne pas tout accumuler à la fin. Rien à déposer : je passe d'équipe en équipe.
 
