@@ -1,11 +1,13 @@
-# **Récit défilant** :material-clipboard-check-multiple:  Contrôle de la qualité *Tester une autre équipe avec les issues GitHub*
+# **Récit défilant** :material-clipboard-check-multiple:  Contrôle de la qualité *Une autre équipe, puis votre récit sur mobile*
+
+[:material-magnify-scan: Recap: contrôle de la qualité QA](qa/controle-qualite.md){ .md-button }
 
 <div class="essentiel" markdown>
 <p class="essentiel__titre">L'essentiel en 3 points</p>
 
-1. Chaque personne teste le récit *d'une autre équipe*, en ligne, avec une liste de *scénarios*. Chaque problème devient une *issue GitHub* dans son dépôt.
-2. Votre équipe reçoit des issues : chacun corrige celles de *ses* chapitres, et le commit cite le numéro de l'issue.
-3. C'est *individuel* (10 % du projet) : les issues que vous écrivez, et les correctifs que vous faites.
+1. *Au 14.1*, chaque personne teste le récit *d'une autre équipe*, en ligne, avec une liste de *scénarios*. Chaque problème devient une *issue GitHub* dans son dépôt.
+2. *Au 15.1*, chaque personne teste *son propre récit, sur mobile*. Chaque problème devient une issue dans son dépôt.
+3. Chacun corrige les issues de *ses* chapitres. C'est *individuel* (10 % du projet) : vos 2 rapports, vos issues et vos correctifs, remis dans le devoir [« QA : mes preuves »](#preuves).
 
 </div>
 
@@ -15,8 +17,8 @@
 |---|---|
 | *mer 2 déc*, cours 14.1 | La bêta est en ligne. On lance les tests. |
 | *ven 4 déc*, début du cours 14.2 | Votre rapport de tests et vos issues sont dans le dépôt de l'autre équipe. |
-| *mer 9 déc*, cours 15.1 | Atelier : correctifs. |
-| *ven 11 déc*, fin du cours 15.2 | Les issues reçues sont corrigées, ou justifiées. Pendant les défenses, le cours sert à finaliser vos correctifs. |
+| *mer 9 déc*, cours 15.1 | [La QA mobile](#mobile) de votre récit, puis atelier : correctifs. |
+| *ven 11 déc*, fin du cours 15.2 | Les issues sont corrigées, ou justifiées. Le devoir Teams [« QA : mes preuves »](#preuves) est remis. Pendant les défenses, le cours sert à finaliser vos correctifs. |
 
 ## Qui teste qui { #qui-teste-qui }
 
@@ -104,7 +106,7 @@ Dans le dépôt de l'autre équipe : onglet *Issues*, *New issue*. *Une issue pa
   <img src="assets/qa-issue-formulaire.webp" alt="Le formulaire New issue de GitHub, rempli avec l'exemple : le titre « S8 · Ch. 3 : l'image du loup déborde sur téléphone », la gravité, les étapes, l'attendu, l'observé et l'appareil. Cinq pastilles numérotées." data-zoom-image>
   <ol>
     <li><em>Le titre</em> : le numéro du scénario qui a échoué, le chapitre, puis le problème.</li>
-    <li><em>La gravité</em>, en première ligne : Bloquant, Majeur ou Mineur.</li>
+    <li><em>La gravité</em>, en première ligne : Bloquant, Majeur ou Mineur (<a href="#gravite">voir le tableau</a>).</li>
     <li><em>Les étapes</em> pour le reproduire, <em>l'attendu</em>, <em>l'observé</em>, puis <em>le navigateur et la résolution</em>. Puis collez une capture d'écran directement dans le champ.</li>
     <li><em>Assignees</em> : ne touchez à rien. C'est l'équipe qui corrige qui s'assigne l'issue.</li>
     <li><em>Create</em> : l'issue est publiée.</li>
@@ -124,19 +126,95 @@ Navigateur et résolution :
 (collez votre capture d'écran ici)
 ```
 
-| Gravité | Quand |
-|---|---|
-| Bloquant | Le récit ne fonctionne pas : page blanche, erreur qui arrête tout. |
-| Majeur | Un chapitre est brisé ou illisible. |
-| Mineur | Un détail : une faute, un léger décalage. |
+### Choisir la gravité { #gravite }
 
-## Corriger les issues reçues { #corriger }
+Le testeur choisit la gravité dans son issue. L'équipe qui la reçoit s'en sert pour le label et pour l'ordre des correctifs.
+
+<div style="--sev-bloquant:#D73A4A; --sev-majeur:#F66A0A; --sev-mineur:#FBCA04; margin:1.2em 0;">
+  <table style="width:100%; border-collapse:separate; border-spacing:0 6px; font-size:.7rem;">
+    <thead>
+      <tr>
+        <th style="text-align:left; padding:.4em .8em; opacity:.7; font-weight:600;">Gravité</th>
+        <th style="text-align:left; padding:.4em .8em; opacity:.7; font-weight:600;">Définition</th>
+        <th style="text-align:left; padding:.4em .8em; opacity:.7; font-weight:600;">Exemples</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr style="background:color-mix(in srgb, var(--sev-bloquant) 14%, transparent);">
+        <td style="padding:.8em; border-left:5px solid var(--sev-bloquant); border-radius:4px 0 0 4px; white-space:nowrap;">
+          <span style="display:inline-block; padding:.2em .7em; border-radius:999px; background:var(--sev-bloquant); color:#0a0a0a; font-weight:700;">● Bloquant</span>
+        </td>
+        <td style="padding:.8em;">Empêche de lire le récit ou d'utiliser une fonction.</td>
+        <td style="padding:.8em; border-radius:0 4px 4px 0;">Page blanche. Les chapitres ne se chargent pas (<code>data.json</code> introuvable). Le navigateur de chapitres ne répond pas.</td>
+      </tr>
+      <tr style="background:color-mix(in srgb, var(--sev-majeur) 14%, transparent);">
+        <td style="padding:.8em; border-left:5px solid var(--sev-majeur); border-radius:4px 0 0 4px; white-space:nowrap;">
+          <span style="display:inline-block; padding:.2em .7em; border-radius:999px; background:var(--sev-majeur); color:#0a0a0a; font-weight:700;">● Majeur</span>
+        </td>
+        <td style="padding:.8em;">Le récit se lit, mais l'expérience est clairement dégradée.</td>
+        <td style="padding:.8em; border-radius:0 4px 4px 0;">Une animation passe en un éclair. Un saut au début d'un épinglage. La dataviz n'affiche pas de données. Une image de 5 Mo.</td>
+      </tr>
+      <tr style="background:color-mix(in srgb, var(--sev-mineur) 14%, transparent);">
+        <td style="padding:.8em; border-left:5px solid var(--sev-mineur); border-radius:4px 0 0 4px; white-space:nowrap;">
+          <span style="display:inline-block; padding:.2em .7em; border-radius:999px; background:var(--sev-mineur); color:#0a0a0a; font-weight:700;">● Mineur</span>
+        </td>
+        <td style="padding:.8em;">Un détail.</td>
+        <td style="padding:.8em; border-radius:0 4px 4px 0;">Une faute. Un alignement décalé de quelques pixels. Un espacement incohérent.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+## La QA mobile : votre propre récit { #mobile }
+
+*Cours 15.1, mer 9 déc.* Le responsive est exigé à la remise finale. Cette fois, vous testez *votre propre récit*, en ligne, sur mobile. Chacun teste *tout le récit*, pas seulement ses chapitres.
+
+- :material-account-outline: *personne A* : sur son téléphone, iPhone ou Android, dans son navigateur habituel.
+- :material-account-outline: *personne B* : à l'ordinateur, dans *Edge*. Outils de développement (++f12++), cliquez dans leur panneau, puis mode appareil (++ctrl+shift+m++). Choisissez un modèle de *l'autre système* que A : un iPhone si A a un Android, un Pixel si A a un iPhone. Puis rechargez.
+- :material-account-outline: *équipe de 3* : la 3e personne prend une tablette, ou Edge avec un modèle iPad.
+
+L'émulation ne reproduit ni le vrai toucher, ni la barre d'adresse qui apparaît et disparaît. Le scénario M3 se juge surtout sur le vrai téléphone.
+
+| # | Scénario | Étapes | Résultat attendu |
+|---|---|---|---|
+| S2 | Navigation au doigt | Touchez chaque chapitre du navigateur de chapitres. | On arrive au bon chapitre; le chapitre actif suit le défilement. |
+| S6 | Le rythme des animations | Défilez au doigt, à vitesse normale. | Chaque animation dure assez longtemps pour être vue et comprise. |
+| S7 | Sans saut | Défilez, puis remontez. | Rien ne bouge d'un coup ([voir S7](#quoi-tester)). |
+| S8 | Mise en page | Parcourez tout le récit. | Aucun défilement horizontal; les images et les animations tiennent dans l'écran. |
+| S9 | Fluidité | Défilez tout le récit. | Les animations restent fluides. |
+| M1 | Lisibilité | Lisez chaque chapitre, sans zoomer. | Le texte se lit sans zoom, avec assez de contraste. |
+| M2 | Toucher | Touchez chaque bouton et chaque lien. | Chaque cible se touche du premier coup, sans toucher sa voisine. |
+| M3 | Épinglage | Dans chaque section épinglée, défilez lentement, puis vite, vers le bas et vers le haut. | La section reste en place; rien ne saute quand la barre d'adresse apparaît ou disparaît. |
+
+La trace, dans *votre* dépôt :
+
+- Un rapport, dans une issue nommée `Rapport mobile : Prénom` :
+
+```markdown
+Récit testé : (l'adresse GitHub Pages)
+Appareil : (ex. iPhone 13, Safari / Edge, émulation Pixel 7)
+
+- [ ] S2 Navigation au doigt :
+- [ ] S6 Le rythme des animations :
+- [ ] S7 Sans saut :
+- [ ] S8 Mise en page :
+- [ ] S9 Fluidité :
+- [ ] M1 Lisibilité :
+- [ ] M2 Toucher :
+- [ ] M3 Épinglage :
+```
+
+- Une issue par problème, avec [le même gabarit](#issue) : le titre commence par le scénario (`M3 · Ch. 2 : ...`).
+- Deux labels sur chaque issue : sa gravité, et `mobile`. Créez le label `mobile` une seule fois, en bleu `#1D76DB`.
+- Corrigez comme les autres issues : voir [le chemin d'un correctif](#corriger).
+
+## Corriger les issues { #corriger }
 
 - *Créez 3 labels*, une seule fois par dépôt : onglet *Issues* / *Labels* / *New label*. 
   - `bloquant` en rouge `#D73A4A`  : collez le code dans le champ *Color*
   - `majeur` en orange `#F66A0A` : collez le code dans le champ *Color*
   - `mineur` en jaune `#FBCA04` : collez le code dans le champ *Color*
-- *Triez* : à chaque issue, son label selon la gravité inscrite en première ligne (*Labels*, à droite). Le testeur ne peut pas le faire : seule votre équipe a ce droit.
+- *Triez* : à chaque issue, son label selon la gravité inscrite en première ligne (*Labels*, à droite). En cas de doute, revoyez [le tableau des gravités](#gravite). Le testeur ne peut pas le faire : seule votre équipe a ce droit.
 - *Corrigez dans l'ordre* : les bloquants, puis les majeurs, puis les mineurs si le temps le permet.
 - *Chacun corrige ses chapitres* (voir votre matrice de responsabilités). Assignez-vous l'issue : *Assignees*, à droite.
 
@@ -152,7 +230,7 @@ Le chemin d'un correctif, sur *votre branche* :
 GitHub Pages publie `main` : un correctif qui reste sur votre branche n'est pas en ligne. Fusionnez avant de fermer l'issue.
 
 <div class="grid grid-1-2">
-  <img src="assets/qa-issue-fermee.webp" alt="Une issue fermée sur GitHub : le commit « Corrige #1 » apparaît dans l'issue, puis le commentaire de fermeture, et l'état Done. Trois pastilles numérotées." data-zoom-image>
+  <img src="assets/qa-issue-fermee.webp" alt="Une issue fermée sur GitHub, titrée « S8 · Ch. 3 : l'image du loup déborde sur téléphone » : le commit « Corrige #1 » apparaît dans l'issue, puis le commentaire de fermeture, et l'état Done. Trois pastilles numérotées." data-zoom-image>
   <ol>
     <li><em>Le commit cite l'issue</em> : <code>Corrige #1 : l'image du loup tient dans l'écran</code>. GitHub l'affiche automatiquement dans l'issue.</li>
     <li><em>Un commentaire</em> : ce qui a été fait, et comment vous l'avez vérifié en ligne.</li>
@@ -162,5 +240,19 @@ GitHub Pages publie `main` : un correctif qui reste sur votre branche n'est pas 
 
 *Pas corrigé?* C'est permis, si c'est justifié : expliquez pourquoi dans le commentaire, puis fermez l'issue.
 
+## Remettre vos preuves { #preuves }
+
+D'ici le *ven 11 déc, fin du cours 15.2*, dans le devoir Teams « QA : mes preuves », collez 3 liens :
+
+1. Votre *rapport de tests croisé*, dans le dépôt de l'autre équipe.
+2. Votre *rapport mobile*, dans votre dépôt.
+3. Vos *correctifs* : la liste de vos issues fermées, dans votre dépôt. Remplacez les 3 mots en majuscules :
+
+```
+https://github.com/EQUIPE/DEPOT/issues?q=is:issue+is:closed+assignee:VOTRE-NOM-GITHUB
+```
+
+Ce 3e lien fonctionne seulement si vous vous êtes assigné les issues que vous avez corrigées.
+
 !!! tip "Ce que je regarde"
-    Votre *rapport de tests* : tous les scénarios, plus vos 2 scénarios supplémentaires. Les issues que vous avez *écrites* : claires, reproductibles, une par problème. Et les issues que vous avez *corrigées* : le commit qui cite l'issue, et le commentaire de fermeture.
+    Vos *2 rapports* : tous les scénarios testés, plus vos 2 scénarios supplémentaires au rapport croisé. Les issues que vous avez *écrites* : claires, reproductibles, une par problème. Et les issues que vous avez *corrigées* : le commit qui cite l'issue, et le commentaire de fermeture.
