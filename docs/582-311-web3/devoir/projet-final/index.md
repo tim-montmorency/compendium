@@ -157,7 +157,6 @@ Vous devrez choisir **une** des options suivantes. L'important, c'est la qualit�
 | **[`<model-viewer>`](https://modelviewer.dev/)** | Affichage de modèle 3D |
 | **[Chart.js](https://www.chartjs.org/)** | Graphiques et statistiques |
 | **[Barba](https://barba.js.org/)** | Améliore la transition entre les pages |
-| **[Leaflet](https://leafletjs.com/)** | Cartes géographiques |
 | **[PhotoSwipe](https://photoswipe.com/)** | Galerie d'images |
 
 - [ ] Une option intégrée de façon pertinente **(2 pts)**

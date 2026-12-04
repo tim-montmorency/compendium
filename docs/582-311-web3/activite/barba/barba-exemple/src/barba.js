@@ -21,6 +21,7 @@ barba.init({
 
     // 2. La nouvelle page apparaît, en haut de l'écran
     enter(data) {
+      data.current.container.remove() // retire l'ancienne page (sinon elle pousse la nouvelle vers le bas)
       window.scrollTo(0, 0)
       return entree(data.next.container)
     },

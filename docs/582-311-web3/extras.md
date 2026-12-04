@@ -375,6 +375,7 @@ barba.init({
 
     // 2. La nouvelle page apparaît, en haut de l'écran
     enter(data) {
+      data.current.container.remove() // retire l'ancienne page (sinon elle pousse la nouvelle vers le bas)
       window.scrollTo(0, 0)
       return gsap.from(data.next.container, { opacity: 0, duration: 0.4 })
     },
@@ -408,7 +409,6 @@ Ces librairies ne sont **pas vues en classe**. L'installation et l'utilisation s
 | --- | --- |
 | **[Lottie](https://lottiefiles.com/)** | Jouer dans la page des animations créées dans **After Effects** (logo animé, icônes, personnages) |
 | **[Lenis](https://lenis.darkroom.engineering/)** | Rendre le **défilement fluide** ; conçu pour fonctionner avec GSAP et ScrollTrigger |
-| **[Leaflet](https://leafletjs.com/)** | Afficher une **carte interactive**, par exemple la carte du monde du jeu avec ses zones (mode `CRS.Simple`, avec une image) |
 | **[PhotoSwipe](https://photoswipe.com/)** | Ouvrir les images d'une galerie en **plein écran**, avec zoom et balayage au doigt |
 
 !!! success "Ce qu'il faut retenir"
