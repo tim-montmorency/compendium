@@ -17,7 +17,7 @@
 
 Toutes vos images en WebP, en une commande.
 
-[:octicons-arrow-right-24: Le script](qa/optimisation-medias.md#automatiser){ .stretched-link }
+[:octicons-arrow-right-24: Le script](qa/automatiser-images.md){ .stretched-link }
 </div>
 
 <div class="card" markdown>
@@ -38,20 +38,17 @@ Toutes vos images en WebP, en une commande.
 - [ ] Les issues reçues : trier et se répartir
 - [ ] Atelier : corriger
 
-## 1. :material-image-size-select-large:  Optimiser toutes vos images d'un coup *20 min* { #images }
+## :material-image-size-select-large:  Optimiser toutes vos images d'un coup *20 min* { #images }
 
-Le poids visé pour la remise finale : **10 Mo maximum**. Un script convertit toutes vos images en WebP, à la bonne taille, en une commande.
+Le poids visé pour la remise finale : **10 à 15 Mo**. Ce n'est pas un plafond strict : ce qui compte, c'est une nette amélioration entre l'avant et l'après. Je vous fournis un script *facultatif* qui convertit vos JPG et PNG en WebP, en une seule commande. `npm run images` garde les tailles; `npm run images-reduire` réduit aussi les grandes images à 2000px de large (modifiable), à éviter pour vos spritesheets et vos grands arrière-plans qui défilent.
 
-- Téléchargez le script, puis copiez ses 3 fichiers à la racine de votre dépôt.
-- Dans le terminal de VS Code : `npm install`, une seule fois par personne.
-- Vos originaux dans `src-images/`, puis `npm run images`.
-- Dans votre code, remplacez `.jpg` et `.png` par `.webp`.
+1. [Mesurez le poids avant](qa/optimisation-medias.md#mesurer), dans l'onglet Réseau.
+2. Installez le script, puis lancez `npm run images` ou `npm run images-reduire`.
+3. [Mesurez après, et documentez](qa/optimisation-medias.md#documenter) : dans le commentaire de fermeture de l'issue, si une issue signalait une image trop lourde.
 
-[:material-image-size-select-large: Automatiser : toutes les images d'un coup](qa/optimisation-medias.md#automatiser){ .md-button .md-button--primary }
+[:material-image-multiple: Automatiser l'optimisation des images](qa/automatiser-images.md){ .md-button .md-button--primary }
 
-Le terminal affiche le poids avant et après : si une issue signalait une image trop lourde, c'est votre preuve, dans le commentaire de fermeture.
-
-## 2. :material-wrench-outline:  Les issues reçues : trier et se répartir *10 min* { #trier }
+## :material-wrench-outline:  Les issues reçues : trier et se répartir *10 min* { #trier }
 
 :material-account-group-outline: **En équipe**, dans l'onglet **Issues** de votre dépôt :
 
@@ -63,9 +60,12 @@ Le terminal affiche le poids avant et après : si une issue signalait une image 
 
 [:material-wrench-outline: Corriger les issues : labels, tri, correctifs](projets/recit-defilant/qa-correctifs.md){ .md-button .md-button--primary }
 
-## 3. :material-account-outline:  Atelier : corriger { #atelier }
+## :material-account-outline:  Atelier : corriger { #atelier }
 
-- Le *commit* cite l'issue : `Corrige #12 : l'image du loup tient dans l'écran`.
+!!! danger "Un correctif = un commit = `Corrige #N`"
+    Un commit par issue, qui commence par `Corrige #` et le numéro de l'issue. Sans ça, le commit n'apparaît pas dans l'issue : pour moi, le correctif n'existe pas.
+
+- Exemple : `Corrige #12 : l'image du loup tient dans l'écran`.
 - Une fois en ligne, fermez l'issue avec un commentaire : ce qui a été fait.
 - Pas corrigé? Expliquez pourquoi dans un commentaire, puis fermez l'issue.
 

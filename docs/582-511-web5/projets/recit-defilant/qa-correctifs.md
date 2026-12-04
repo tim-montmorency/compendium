@@ -64,7 +64,16 @@ Une seule fois par dépôt : onglet *Issues*, *Labels*, *New label*. Collez le c
 
 ## 3. Corriger, sur votre branche { #chemin }
 
-1. Corrigez, puis faites un commit qui cite l'issue : `Corrige #4 : ...`.
+!!! danger "Un correctif = un commit = `Corrige #N`"
+    C'est la preuve de votre correctif, et c'est ce que j'évalue. Sans le `#` et le numéro, le commit n'apparaît pas dans l'issue : pour moi, le correctif n'existe pas.
+
+    | :material-check-circle:{ style="color:#2ea043" } Oui | :material-close-circle:{ style="color:#D73A4A" } Non |
+    |---|---|
+    | `Corrige #4 : l'image du loup tient dans l'écran` | `fix` |
+    | `Corrige #7 : la barre de progression atteint la fin` | `corrections QA` |
+    | Un commit par issue | Un commit qui règle 5 issues d'un coup |
+
+1. Corrigez *une* issue, puis faites *son* commit : `Corrige #4 : ...`.
 2. Ouvrez une pull request vers `main`, puis fusionnez.
 3. Vérifiez le correctif *en ligne*.
 

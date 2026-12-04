@@ -37,7 +37,7 @@ Le commit cite l'issue, puis on ferme avec un commentaire.
 - [ ] La QA mobile de votre récit
 - [ ] Atelier : corriger
 
-## 1. :material-cellphone-check:  La QA mobile de votre récit *30 min* { #mobile }
+## :material-cellphone-check:  La QA mobile de votre récit *30 min* { #mobile }
 
 Le responsive est exigé à la remise finale. :material-account-outline: Chacun teste *tout* le récit de son équipe, seul :
 
@@ -48,10 +48,13 @@ Un rapport `Rapport mobile : Prénom` dans votre dépôt, et une issue par probl
 
 [:material-cellphone-check: La QA mobile : les consignes](projets/recit-defilant/qa-recit.md#mobile){ .md-button .md-button--primary }
 
-## 2. :material-account-outline:  Atelier : corriger { #atelier }
+## :material-account-outline:  Atelier : corriger { #atelier }
+
+!!! danger "Un correctif = un commit = `Corrige #N`"
+    Un commit par issue, qui commence par `Corrige #` et le numéro de l'issue. Sans ça, le commit n'apparaît pas dans l'issue : pour moi, le correctif n'existe pas.
 
 - Vos chapitres d'abord : les bloquants, puis les majeurs.
-- Le commit cite l'issue : `Corrige #12 : ...`, puis pull request vers `main`.
+- Un commit par issue, puis pull request vers `main`.
 - Une fois en ligne, fermez l'issue avec un commentaire.
 
 [:material-wrench-outline: Le chemin d'un correctif](projets/recit-defilant/qa-correctifs.md){ .md-button }

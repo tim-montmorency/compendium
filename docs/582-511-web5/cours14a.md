@@ -48,11 +48,11 @@ Tester une autre équipe, avec les issues GitHub.
 - [ ] Le contrôle de la qualité croisé : qui teste qui, et comment
 - [ ] Atelier : tester l'autre équipe, écrire vos issues
 
-## 1. :material-flag-checkered:  Remise : la bêta { #beta }
+## :material-flag-checkered:  Remise : la bêta { #beta }
 
 Je vérifie au début du cours que chaque récit est **en ligne**. [Les consignes de la bêta](projets/recit-defilant/index.md#beta)
 
-## 2. :material-clipboard-check-multiple:  Contrôle de la qualité croisé { #qa }
+## :material-clipboard-check-multiple:  Contrôle de la qualité croisé { #qa }
 
 Chaque personne teste le récit d'une autre équipe, et signale chaque problème dans une **issue GitHub**. C'est individuel : 10 % du projet. Chacun teste seul : aucun test ne se copie sur son coéquipier.
 
@@ -67,7 +67,7 @@ Chaque personne teste le récit d'une autre équipe, et signale chaque problème
 
 [:material-clipboard-check-multiple: Consignes QA pour le projet du récit défilant](projets/recit-defilant/qa-recit.md){ .md-button .md-button--primary }
 
-## 3. :material-account-outline:  Atelier : tester, écrire vos issues { #atelier }
+## :material-account-outline:  Atelier : tester, écrire vos issues { #atelier }
 
 - [ ] Ouvrez le récit de l'autre équipe avec son adresse GitHub Pages.
 - [ ] Suivez la liste [Quoi tester](projets/recit-defilant/qa-recit.md#quoi-tester).

@@ -203,28 +203,7 @@ Le navigateur s'en sert seulement pour connaître la **proportion** (ici 4:3) et
 
 Pour le récit défilant, vous avez des dizaines d'images. Plutôt que de les passer une à une dans Squoosh, un script les convertit toutes en une seule commande.
 
-[:material-download: Télécharger le script](demo-optimiser-images.zip){ .md-button }
-
-### Installer *une seule fois, chaque personne* { #automatiser-installer }
-
-- Copiez `package.json`, `optimiser-images.js` et `.gitignore` à la racine de votre dépôt. Vous avez déjà un `.gitignore`? Ajoutez-y seulement ses 2 lignes.
-- Dans le terminal de VS Code : `npm install`.
-
-### Utiliser { #automatiser-utiliser }
-
-- Rangez vos images **originales** dans `src-images/`, avec les mêmes sous-dossiers que `assets/images/` (`ch-01/`, `ch-02/`...).
-- Dans le terminal : `npm run images`.
-- Dans votre code (`data.json`, CSS), remplacez `.jpg` et `.png` par `.webp`.
-- Le terminal affiche le poids avant et après de chaque image : notez-le pour votre QA.
-
-### Ce que fait le script { #automatiser-script }
-
-- **JPG, PNG, WebP** : convertis en WebP, qualité 80, 1600px de large au maximum (jamais agrandis).
-- **Une spritesheet** (son nom contient `sprite`) : convertie, mais elle garde sa taille, puisque vos calculs en pixels en dépendent.
-- **SVG et GIF** : copiés tels quels.
-
-!!! warning "`src-images/` ne va pas dans Git"
-    Seules les images optimisées de `assets/images/` sont publiées. Chaque personne garde ses originaux sur son poste : relancez `npm run images` après chaque nouvelle image, puis faites votre *commit*.
+[:material-image-multiple: Automatiser l'optimisation des images](automatiser-images.md){ .md-button }
 
 ## Les vidéos { #videos }
 
@@ -370,10 +349,12 @@ Ensuite, deux usages, deux codes :
 
 ## Mesurer après, et le documenter { #documenter }
 
-Refaites la mesure de la [première section](#mesurer). Dans l'onglet **Correctifs** de votre fichier QA :
+Refaites la même mesure qu'au début, dans [Mesurer d'abord](#mesurer), puis notez l'avant et l'après.
 
-- **Correctif apporté** : « Images converties en WebP et redimensionnées à 800px, `loading="lazy"` sur les cartes »;
-- **Comment j'ai validé** : « Onglet Réseau (Network), filtre Img : 8,4 Mo → 620 Ko ».
+- **Portfolio** : dans l'onglet **Correctifs** de votre fichier QA.
+    - **Correctif apporté** : « Images converties en WebP et redimensionnées à 800px, `loading="lazy"` sur les cartes »;
+    - **Comment j'ai validé** : « Onglet Réseau (Network), filtre Img : 8,4 Mo → 620 Ko ».
+- **Récit défilant** : dans le commentaire de fermeture de l'issue. Par exemple : « Images converties avec `npm run images`. Onglet Réseau, filtre Img : 14,2 Mo → 3,1 Mo. »
 
 Un avant et un après chiffrés : c'est exactement la preuve qu'attend la grille.
 
