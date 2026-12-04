@@ -27,7 +27,7 @@ Toutes vos images en WebP, en une commande.
 
 Étiqueter, se répartir, citer l'issue dans le *commit*.
 
-[:octicons-arrow-right-24: Corriger](projets/recit-defilant/qa-recit.md#corriger){ .stretched-link }
+[:octicons-arrow-right-24: Corriger](projets/recit-defilant/qa-correctifs.md){ .stretched-link }
 </div>
 
 </div>
@@ -58,7 +58,10 @@ Le terminal affiche le poids avant et après : si une issue signalait une image 
 - [ ] Une personne crée les 3 labels : `bloquant` en rouge `#D73A4A`, `majeur` en orange `#F66A0A`, `mineur` en jaune `#FBCA04` (**Issues**, **Labels**, **New label**).
 - [ ] Lisez toutes les issues reçues, et donnez à chacune son label selon la gravité en première ligne (**Labels**, à droite).
 - [ ] Chaque personne s'assigne celles de **ses** chapitres (**Assignees**, à droite).
+- [ ] Les issues **communes** (`main.js`, `data.json`, mise en page générale) : celui qui a moins contribué aux parties communes jusqu'ici en prend plus. C'est le moment de rééquilibrer.
 - [ ] Commencez par les **bloquants**, puis les **majeurs**.
+
+[:material-wrench-outline: Corriger les issues : labels, tri, correctifs](projets/recit-defilant/qa-correctifs.md){ .md-button .md-button--primary }
 
 ## 3. :material-account-outline:  Atelier : corriger { #atelier }
 
@@ -66,7 +69,7 @@ Le terminal affiche le poids avant et après : si une issue signalait une image 
 - Une fois en ligne, fermez l'issue avec un commentaire : ce qui a été fait.
 - Pas corrigé? Expliquez pourquoi dans un commentaire, puis fermez l'issue.
 
-[:material-wrench-outline: Corriger les issues reçues](projets/recit-defilant/qa-recit.md#corriger){ .md-button }
+[:material-wrench-outline: Le chemin d'un correctif](projets/recit-defilant/qa-correctifs.md#chemin){ .md-button }
 
 ## Devoirs
 
@@ -75,7 +78,7 @@ Le terminal affiche le poids avant et après : si une issue signalait une image 
   <span>L'utilisation de l'IA pour coder le projet Récit défilant est <strong>strictement interdite</strong>. Désactivez Copilot dans votre projet.</span>
 </div>
 
-### D'ici le ven 11 déc, fin du cours 15.2
+### D'ici le dim 13 déc, 23h59
 
 - Les issues reçues sont **corrigées**, ou **justifiées** dans un commentaire.
 - Vos images optimisées, en ligne.

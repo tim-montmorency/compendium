@@ -27,7 +27,7 @@ Votre propre récit, sur un téléphone ou en émulation.
 
 Le commit cite l'issue, puis on ferme avec un commentaire.
 
-[:octicons-arrow-right-24: Corriger](projets/recit-defilant/qa-recit.md#corriger){ .stretched-link }
+[:octicons-arrow-right-24: Corriger](projets/recit-defilant/qa-correctifs.md){ .stretched-link }
 </div>
 
 </div>
@@ -54,7 +54,7 @@ Un rapport `Rapport mobile : Prénom` dans votre dépôt, et une issue par probl
 - Le commit cite l'issue : `Corrige #12 : ...`, puis pull request vers `main`.
 - Une fois en ligne, fermez l'issue avec un commentaire.
 
-[:material-wrench-outline: Le chemin d'un correctif](projets/recit-defilant/qa-recit.md#corriger){ .md-button }
+[:material-wrench-outline: Le chemin d'un correctif](projets/recit-defilant/qa-correctifs.md){ .md-button }
 
 ## Devoirs
 
@@ -63,10 +63,13 @@ Un rapport `Rapport mobile : Prénom` dans votre dépôt, et une issue par probl
   <span>L'utilisation de l'IA pour coder le projet Récit défilant est <strong>strictement interdite</strong>. Désactivez Copilot dans votre projet.</span>
 </div>
 
-### D'ici le ven 11 déc, fin du cours 15.2
+### D'ici le ven 11 déc, cours 15.2
+
+- Préparez votre [défense individuelle](projets/recit-defilant/index.md#defense) : vous expliquerez et modifierez le code de vos zones.
+
+### D'ici le dim 13 déc, 23h59
 
 - Les issues sont *corrigées*, ou *justifiées* dans un commentaire.
-- Le devoir Teams « QA : mes preuves » est remis : vos 3 liens ([voir les consignes](projets/recit-defilant/qa-recit.md#preuves)).
-- Préparez votre [défense individuelle](projets/recit-defilant/index.md#defense) : vous expliquerez et modifierez le code de vos zones.
+- Le devoir Teams « QA : mes preuves » est remis : vos liens ([voir les consignes](projets/recit-defilant/qa-correctifs.md#preuves)).
 
 [Voir le calendrier](projets/recit-defilant/index.md#calendrier)

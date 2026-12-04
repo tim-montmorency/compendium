@@ -300,7 +300,8 @@ nav:
             - Du JSON aux chapitres: 582-511-web5/projets/recit-defilant/json-chapitres.md
             - "Exemple: chapitre avec ++ médias en timeline": 582-511-web5/projets/recit-defilant/exemple-chapitre-complexe.md
             - "Le composant Vue": 582-511-web5/projets/recit-defilant/composant-vue.md
-            - QA croisé: 582-511-web5/projets/recit-defilant/qa-recit.md
+            - "Contrôle qualité (QA)": 582-511-web5/projets/recit-defilant/qa-recit.md
+            - "Les correctifs": 582-511-web5/projets/recit-defilant/qa-correctifs.md
         - Portfolio: 
           - Portfolio consignes sommaires: 582-511-web5/projets/portfolio/index.md
           - Portfolio consignes complètes: 582-511-web5/projets/portfolio/index-textuel.md

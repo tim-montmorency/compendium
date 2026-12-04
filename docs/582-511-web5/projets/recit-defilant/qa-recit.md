@@ -1,4 +1,5 @@
-# **Récit défilant** :material-clipboard-check-multiple:  Contrôle de la qualité *Une autre équipe, puis votre récit sur mobile*
+# **Récit défilant** :material-clipboard-check-multiple:  Contrôle de la qualité *Tester une autre équipe avec les issues GitHub*
+<!-- MOBILE, titre au 15.1 : *Une autre équipe, puis votre récit sur mobile* -->
 
 [:material-magnify-scan: Recap: contrôle de la qualité QA](qa/controle-qualite.md){ .md-button }
 
@@ -6,10 +7,20 @@
 <p class="essentiel__titre">L'essentiel en 3 points</p>
 
 1. *Au 14.1*, chaque personne teste le récit *d'une autre équipe*, en ligne, avec une liste de *scénarios*. Chaque problème devient une *issue GitHub* dans son dépôt.
+2. *À partir du 14.2*, votre équipe corrige les issues reçues : chacun celles de *ses* chapitres.
+3. C'est *individuel* (10 % du projet) : votre rapport, vos issues et vos correctifs, remis dans le devoir [« QA : mes preuves »](qa-correctifs.md#preuves).
+
+<!-- MOBILE, essentiel au 15.1 :
 2. *Au 15.1*, chaque personne teste *son propre récit, sur mobile*. Chaque problème devient une issue dans son dépôt.
-3. Chacun corrige les issues de *ses* chapitres. C'est *individuel* (10 % du projet) : vos 2 rapports, vos issues et vos correctifs, remis dans le devoir [« QA : mes preuves »](#preuves).
+3. Chacun corrige les issues de *ses* chapitres. C'est *individuel* (10 % du projet) : vos 2 rapports, vos issues et vos correctifs, remis dans le devoir « QA : mes preuves ».
+-->
 
 </div>
+
+!!! info "Étape par étape"
+    *Pour le ven 4 déc* : cette page seulement. Vous *testez* l'autre équipe, puis vous écrivez votre rapport et vos issues.
+
+    *Les correctifs*, c'est après, sur [une autre page](qa-correctifs.md) : ils commencent au cours 14.2.
 
 ## Les dates { #dates }
 
@@ -17,8 +28,11 @@
 |---|---|
 | *mer 2 déc*, cours 14.1 | La bêta est en ligne. On lance les tests. |
 | *ven 4 déc*, début du cours 14.2 | Votre rapport de tests et vos issues sont dans le dépôt de l'autre équipe. |
-| *mer 9 déc*, cours 15.1 | [La QA mobile](#mobile) de votre récit, puis atelier : correctifs. |
-| *ven 11 déc*, fin du cours 15.2 | Les issues sont corrigées, ou justifiées. Le devoir Teams [« QA : mes preuves »](#preuves) est remis. Pendant les défenses, le cours sert à finaliser vos correctifs. |
+| *mer 9 déc*, cours 15.1 | Atelier : correctifs. <!-- MOBILE : [La QA mobile](#mobile) de votre récit, puis atelier : correctifs. --> |
+| *ven 11 déc*, cours 15.2 | Pendant les défenses, le cours sert à vos correctifs. |
+| *dim 13 déc, 23h59* | Les issues sont corrigées, ou justifiées. Le devoir Teams [« QA : mes preuves »](qa-correctifs.md#preuves) est remis. |
+
+Un correctif fait après le 13 déc ne compte plus pour la QA, mais il compte toujours dans le produit final du 17 déc.
 
 ## Qui teste qui { #qui-teste-qui }
 
@@ -165,6 +179,8 @@ Le testeur choisit la gravité dans son issue. L'équipe qui la reçoit s'en ser
   </table>
 </div>
 
+<!-- MOBILE : à décommenter au 15.1, SECTION :
+
 ## La QA mobile : votre propre récit { #mobile }
 
 *Cours 15.1, mer 9 déc.* Le responsive est exigé à la remise finale. Cette fois, vous testez *votre propre récit*, en ligne, sur mobile. Chacun teste *tout le récit*, pas seulement ses chapitres.
@@ -205,54 +221,13 @@ Appareil : (ex. iPhone 13, Safari / Edge, émulation Pixel 7)
 ```
 
 - Une issue par problème, avec [le même gabarit](#issue) : le titre commence par le scénario (`M3 · Ch. 2 : ...`).
-- Deux labels sur chaque issue : sa gravité, et `mobile`. Créez le label `mobile` une seule fois, en bleu `#1D76DB`.
-- Corrigez comme les autres issues : voir [le chemin d'un correctif](#corriger).
+- Deux labels sur chaque issue : sa gravité, et `mobile` ([créer les labels](qa-correctifs.md#labels)).
+- Corrigez comme les autres issues : voir [les correctifs](qa-correctifs.md).
 
-## Corriger les issues { #corriger }
+-->
 
-- *Créez 3 labels*, une seule fois par dépôt : onglet *Issues* / *Labels* / *New label*. 
-  - `bloquant` en rouge `#D73A4A`  : collez le code dans le champ *Color*
-  - `majeur` en orange `#F66A0A` : collez le code dans le champ *Color*
-  - `mineur` en jaune `#FBCA04` : collez le code dans le champ *Color*
-- *Triez* : à chaque issue, son label selon la gravité inscrite en première ligne (*Labels*, à droite). En cas de doute, revoyez [le tableau des gravités](#gravite). Le testeur ne peut pas le faire : seule votre équipe a ce droit.
-- *Corrigez dans l'ordre* : les bloquants, puis les majeurs, puis les mineurs si le temps le permet.
-- *Chacun corrige ses chapitres* (voir votre matrice de responsabilités). Assignez-vous l'issue : *Assignees*, à droite.
+## La suite : les correctifs { #corriger }
 
-Le chemin d'un correctif, sur *votre branche* :
+À partir du cours 14.2, votre équipe corrige les issues reçues.
 
-1. Corrigez, puis faites un commit qui cite le *numéro de l'issue* : `Corrige #4 : ...`.
-  - Ce numéro, c'est GitHub qui le donne, dans l'ordre de création des issues du dépôt : `#1`, `#2`, `#3`... Dans l'issue, il s'affiche à côté du titre. Dans la liste des issues, il est en petit et en gris, sous le titre, collé au nom du dépôt : `demo-chaperon-rouge#4`.
-  - Ce n'est *pas* le numéro du scénario (S8) : celui-là est dans le titre de l'issue.
-  - Avec le `#`, GitHub relie le commit à l'issue : il apparaît dans l'issue, et le `#4` du commit devient un lien.
-2. Ouvrez une pull request vers `main`, puis fusionnez. Une pull request peut regrouper plusieurs correctifs, chacun dans son commit.
-3. Vérifiez le correctif *en ligne*, puis fermez l'issue avec un commentaire.
-
-GitHub Pages publie `main` : un correctif qui reste sur votre branche n'est pas en ligne. Fusionnez avant de fermer l'issue.
-
-<div class="grid grid-1-2">
-  <img src="assets/qa-issue-fermee.webp" alt="Une issue fermée sur GitHub, titrée « S8 · Ch. 3 : l'image du loup déborde sur téléphone » : le commit « Corrige #1 » apparaît dans l'issue, puis le commentaire de fermeture, et l'état Done. Trois pastilles numérotées." data-zoom-image>
-  <ol>
-    <li><em>Le commit cite l'issue</em> : <code>Corrige #1 : l'image du loup tient dans l'écran</code>. GitHub l'affiche automatiquement dans l'issue.</li>
-    <li><em>Un commentaire</em> : ce qui a été fait, et comment vous l'avez vérifié en ligne.</li>
-    <li><em>Close with comment</em> : l'issue est fermée.</li>
-  </ol>
-</div>
-
-*Pas corrigé?* C'est permis, si c'est justifié : expliquez pourquoi dans le commentaire, puis fermez l'issue.
-
-## Remettre vos preuves { #preuves }
-
-D'ici le *ven 11 déc, fin du cours 15.2*, dans le devoir Teams « QA : mes preuves », collez 3 liens :
-
-1. Votre *rapport de tests croisé*, dans le dépôt de l'autre équipe.
-2. Votre *rapport mobile*, dans votre dépôt.
-3. Vos *correctifs* : la liste de vos issues fermées, dans votre dépôt. Remplacez les 3 mots en majuscules :
-
-```
-https://github.com/EQUIPE/DEPOT/issues?q=is:issue+is:closed+assignee:VOTRE-NOM-GITHUB
-```
-
-Ce 3e lien fonctionne seulement si vous vous êtes assigné les issues que vous avez corrigées.
-
-!!! tip "Ce que je regarde"
-    Vos *2 rapports* : tous les scénarios testés, plus vos 2 scénarios supplémentaires au rapport croisé. Les issues que vous avez *écrites* : claires, reproductibles, une par problème. Et les issues que vous avez *corrigées* : le commit qui cite l'issue, et le commentaire de fermeture.
+[:material-wrench-outline: Les correctifs : labels, tri, commits, preuves](qa-correctifs.md){ .md-button .md-button--primary }

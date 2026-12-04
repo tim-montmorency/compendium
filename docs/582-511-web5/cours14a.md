@@ -73,7 +73,7 @@ Chaque personne teste le récit d'une autre équipe, et signale chaque problème
 - [ ] Suivez la liste [Quoi tester](projets/recit-defilant/qa-recit.md#quoi-tester).
 - [ ] Écrivez vos issues dans **leur** dépôt ([écrire une issue](projets/recit-defilant/qa-recit.md#issue)).
 
-Le mobile, ce sera au cours 15.1 : [la QA mobile de votre propre récit](projets/recit-defilant/qa-recit.md#mobile).
+<!-- MOBILE : Le mobile, ce sera au cours 15.1 : [la QA mobile de votre propre récit](projets/recit-defilant/qa-recit.md#mobile). -->
 
 ## Devoirs
 
