@@ -90,7 +90,7 @@ Ils existent pour que le projet reste faisable en 8 semaines, à deux.
 
 - **Au plus 1 animation « signature » par chapitre**.
 - **Au plus la moitié de vos chapitres épinglés** (*pin*) : chacun épingle au plus 50 % de ses chapitres. Sur 3 chapitres, 1 au plus; sur 4, 2 au plus.
-- **Médias légers** : images en WebP, vidéos de 30 secondes au plus (ou hébergées sur YouTube ou Vimeo), **10 Mo au plus** pour tout le récit.
+- **Médias légers** : images en WebP, vidéos de 30 secondes au plus (ou hébergées sur YouTube ou Vimeo), **10 à 15 Mo visés** pour tout le récit. Ce n'est pas un plafond strict, surtout avec des spritesheets : ce qui compte, c'est une nette amélioration par rapport au poids de départ, mesurée avant et après.
 - **Animer seulement `transform` et `opacity`** : ce sont les propriétés que le navigateur anime sans ralentir la page.
 
 Mieux vaut 6 chapitres soignés que 8 chapitres bâclés.
@@ -241,7 +241,7 @@ Cette règle s'applique **jusqu'à nouvel ordre**. Si elle change en cours de pr
 | Respect des échéances (toutes les remises) | 5 | :material-account-group-outline: équipe | à chaque remise |
 | Produit final et présentation | 15 | :material-account-group-outline: équipe | jeu. 17 déc. |
 | Réalisation de vos zones (chapitres, média animable, code) | 15 | :material-account-outline: **individuel** | jeu. 17 déc. |
-| Contrôle de la qualité croisé (tester une autre équipe, corriger vos écarts) | 10 | :material-account-outline: **individuel** | 2 au 9 déc. |
+| Contrôle de la qualité (tester une autre équipe, corriger vos écarts) <!-- MOBILE : (tester une autre équipe et votre récit sur mobile, corriger vos écarts) --> | 10 | :material-account-outline: **individuel** | 2 au 13 déc. |
 | Défense individuelle | 10 | :material-account-outline: **individuel** | ven. 11 déc. |
 | **Total** | **60** | **25 équipe, 35 individuel** | |
 
@@ -284,10 +284,11 @@ Une étape ratée se rattrape en partie : une **v2 complète** du storyboard (ve
 | mer. 25 nov. | Cours 13.1 : l'exercice [Où se cache la donnée?](../../exercices/ex-ou-se-cache/index.md), le fetch externe : [choisir et tester votre API](dataviz.md#api). |
 | ***ven. 27 nov.*** | ***Mini-jalon*** (formatif) : les composants Vue intégrés (*pull request* fusionnée), l'API testée (la donnée s'affiche dans la console). <br><br>Cours 13.2 : la *phase 2*{ .w5-phase .w5-phase-2 }, [en équipe](json-chapitres.md#ensemble), puis [chacun ses chapitres](json-chapitres.md#chacun-ses-chapitres). |
 | ~~ven. 20 nov.~~ ***mer. 2 déc.*** | ***Remise 4 : Bêta*** : un récit fonctionnel, pas fini. [*Phase 2*{ .w5-phase .w5-phase-2 } : intégration dynamique](arborescence-recit-defilant.md#phase-2) exigée, chapitres chargés depuis `data.json`. Médias finaux intégrés. Les deux composants Vue en place. Dataviz branchée : les vraies données de l'API s'affichent, sans animation pour l'instant. Au minimum, les animations du prototype (une par chapitre). Prête pour la QA. |
-| mer. 2 au mer. 9 déc. | Cours 14.1 à 15.1 : [Contrôle de la qualité croisé](qa-recit.md) (issues GitHub) : vos issues écrites pour le ven. 4 déc., puis correctifs. Cours 14.2 : [optimiser toutes vos images](../../qa/optimisation-medias.md#automatiser). |
+| mer. 2 au mer. 9 déc. | Cours 14.1 à 15.1 : [Contrôle de la qualité](qa-recit.md) (issues GitHub) : vos issues écrites pour le ven. 4 déc., <!-- MOBILE : [la QA mobile](qa-recit.md#mobile) au 15.1, --> puis correctifs et [vos preuves](qa-correctifs.md#preuves) jusqu'au dim. 13 déc., 23h59. Cours 14.2 : [optimiser vos images](../../qa/optimisation-medias.md). |
 | mer. 9 déc. | Cours 15.1 : correctifs. Finition : l'animation de la dataviz, toutes vos autres animations. Déploiement final, préparation de la défense. |
 | ***ven. 11 déc.*** | ***Défenses individuelles***, entrevue individuelle en privé avec prof. <br> <br>Cours 15.2 Correctifs et ajustements finaux. |
-| ***jeu. 17 déc.*** | ***Remise 5 : la finale***. Présentations des projets d'équipe devant la classe |
+| dim. 13 déc., 23h59 | Correctifs de la QA terminés. Devoir Teams [« QA : mes preuves »](qa-correctifs.md#preuves). |
+| ***jeu. 17 déc.*** | ***Remise 5 : la finale***. Présentations des projets d'équipe devant la classe. |
 
 ## Remises et points de contrôle
 
@@ -385,7 +386,7 @@ Une étape ratée se rattrape en partie : une **v2 complète** du storyboard (ve
 
 ### Mini-jalon *~~mer 25 nov~~ ven 27 nov, cours 13.2* { #mini-jalon }
 
-???+ note "Les consignes pour Mini-jalon"
+??? note "Les consignes pour Mini-jalon"
 
     Un court arrêt entre le prototype et la bêta, pour ne pas tout accumuler à la fin. Rien à déposer : je passe d'équipe en équipe.
 

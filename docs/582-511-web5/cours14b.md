@@ -15,9 +15,9 @@
 
 ---
 
-Toutes vos images en WebP, en une commande.
+Les 5 plus lourdes d'abord, dans Squoosh.
 
-[:octicons-arrow-right-24: Le script](qa/optimisation-medias.md#automatiser){ .stretched-link }
+[:octicons-arrow-right-24: Optimiser](#images){ .stretched-link }
 </div>
 
 <div class="card" markdown>
@@ -25,47 +25,52 @@ Toutes vos images en WebP, en une commande.
 
 ---
 
-Trier, se répartir, citer l'issue dans le *commit*.
+Étiqueter, se répartir, citer l'issue dans le *commit*.
 
-[:octicons-arrow-right-24: Corriger](projets/recit-defilant/qa-recit.md#corriger){ .stretched-link }
+[:octicons-arrow-right-24: Corriger](projets/recit-defilant/qa-correctifs.md){ .stretched-link }
 </div>
 
 </div>
 
 ## Aujourd'hui
 
-- [ ] Optimiser toutes vos images d'un coup
+- [ ] Optimiser vos 5 images les plus lourdes
 - [ ] Les issues reçues : trier et se répartir
 - [ ] Atelier : corriger
 
-## 1. :material-image-size-select-large:  Optimiser toutes vos images d'un coup *20 min* { #images }
+## :material-image-size-select-large:  Optimiser vos 5 images les plus lourdes *20 min* { #images }
 
-Le poids visé pour la remise finale : **10 Mo au plus**. Un script convertit toutes vos images en WebP, à la bonne taille, en une commande.
+Le poids visé pour la remise finale : **10 à 15 Mo**. Ce n'est pas un plafond strict : ce qui compte, c'est une nette amélioration entre l'avant et l'après. Quelques images font presque toujours l'essentiel du poids : commencez par elles.
 
-- Téléchargez le script, puis copiez ses 3 fichiers à la racine de votre dépôt.
-- Dans le terminal de VS Code : `npm install`, une seule fois par personne.
-- Vos originaux dans `src-images/`, puis `npm run images`.
-- Dans votre code, remplacez `.jpg` et `.png` par `.webp`.
+1. *Mesurez* : onglet Réseau, filtre *Img*, cochez *Désactiver le cache*, rechargez. Cliquez sur la colonne *Taille* pour trier : les plus lourdes en haut. [Mesurer d'abord](qa/optimisation-medias.md#mesurer)
+2. *Optimisez les 5 plus lourdes* de vos chapitres dans [Squoosh](https://squoosh.app/){ target="_blank" } : format WebP, qualité autour de 80. Réduisez la taille seulement si l'image est plus grande que son affichage : jamais une spritesheet ni un arrière-plan qui défile. [Le bon format](qa/optimisation-medias.md#format)
+3. Remplacez les fichiers dans `assets/images/`, puis l'extension dans votre code.
+4. *Remesurez*, et vérifiez visuellement : rechargez sans cache (++ctrl+shift+r++). [Mesurer après, et le documenter](qa/optimisation-medias.md#documenter)
 
-[:material-image-size-select-large: Automatiser : toutes les images d'un coup](qa/optimisation-medias.md#automatiser){ .md-button .md-button--primary }
+Beaucoup d'images? Un script peut les convertir toutes d'un coup : [automatiser l'optimisation](qa/automatiser-images.md), *facultatif*.
 
-Le terminal affiche le poids avant et après : si une issue signalait une image trop lourde, c'est votre preuve, dans le commentaire de fermeture.
-
-## 2. :material-wrench-outline:  Les issues reçues : trier et se répartir *10 min* { #trier }
+## :material-wrench-outline:  Les issues reçues : trier et se répartir *10 min* { #trier }
 
 :material-account-group-outline: **En équipe**, dans l'onglet **Issues** de votre dépôt :
 
-- [ ] Lisez toutes les issues reçues.
+- [ ] Une personne crée les 3 labels : `bloquant` en rouge `#D73A4A`, `majeur` en orange `#F66A0A`, `mineur` en jaune `#FBCA04` (**Issues**, **Labels**, **New label**).
+- [ ] Lisez toutes les issues reçues, et donnez à chacune son label selon la gravité en première ligne (**Labels**, à droite).
 - [ ] Chaque personne s'assigne celles de **ses** chapitres (**Assignees**, à droite).
+- [ ] Les issues **communes** (`main.js`, `data.json`, mise en page générale) : celui qui a moins contribué aux parties communes jusqu'ici en prend plus. C'est le moment de rééquilibrer.
 - [ ] Commencez par les **bloquants**, puis les **majeurs**.
 
-## 3. :material-account-outline:  Atelier : corriger { #atelier }
+[:material-wrench-outline: Corriger les issues : labels, tri, correctifs](projets/recit-defilant/qa-correctifs.md){ .md-button .md-button--primary }
 
-- Le *commit* cite l'issue : `Corrige #12 : l'image du loup tient dans l'écran`.
+## :material-account-outline:  Atelier : corriger { #atelier }
+
+!!! danger "Un correctif = un commit = `Corrige #N`"
+    Un commit par issue, qui commence par `Corrige #` et le numéro de l'issue. Sans ça, le commit n'apparaît pas dans l'issue : pour moi, le correctif n'existe pas.
+
+- Exemple : `Corrige #12 : l'image du loup tient dans l'écran`.
 - Une fois en ligne, fermez l'issue avec un commentaire : ce qui a été fait.
 - Pas corrigé? Expliquez pourquoi dans un commentaire, puis fermez l'issue.
 
-[:material-wrench-outline: Corriger les issues reçues](projets/recit-defilant/qa-recit.md#corriger){ .md-button }
+[:material-wrench-outline: Le chemin d'un correctif](projets/recit-defilant/qa-correctifs.md#chemin){ .md-button }
 
 ## Devoirs
 
@@ -74,7 +79,7 @@ Le terminal affiche le poids avant et après : si une issue signalait une image 
   <span>L'utilisation de l'IA pour coder le projet Récit défilant est <strong>strictement interdite</strong>. Désactivez Copilot dans votre projet.</span>
 </div>
 
-### D'ici le mer 9 déc, cours 15.1
+### D'ici le dim 13 déc, 23h59
 
 - Les issues reçues sont **corrigées**, ou **justifiées** dans un commentaire.
 - Vos images optimisées, en ligne.

@@ -14,6 +14,7 @@
     1. **Rendez votre dépôt public** : **Settings**, **General**, tout en bas dans **Danger Zone** : **Change repository visibility**, puis **Change to public**.
     2. **Mettez-le en ligne** : **Settings**, **Pages**, **Branch** : `main` et `/ (root)`, puis **Save**.
     3. **Copiez l'adresse** (`https://...github.io/...`) en haut de votre `README.md`, puis *commit* et *push*.
+    4. **Remettez l'adresse dans Teams**, dans le devoir « Récit défilant: Version Bêta - Remise avant votre cours le 2 déc. ». C'est avec elle que je donne votre récit à l'équipe qui le teste.
 
     Attendez une ou deux minutes, puis ouvrez l'adresse : votre récit doit s'afficher. [Les étapes en détail, avec les pièges fréquents](projets/portfolio/deploiement-github-pages.md)
 
@@ -47,25 +48,32 @@ Tester une autre équipe, avec les issues GitHub.
 - [ ] Le contrôle de la qualité croisé : qui teste qui, et comment
 - [ ] Atelier : tester l'autre équipe, écrire vos issues
 
-## 1. :material-flag-checkered:  Remise : la bêta { #beta }
+## :material-flag-checkered:  Remise : la bêta { #beta }
 
 Je vérifie au début du cours que chaque récit est **en ligne**. [Les consignes de la bêta](projets/recit-defilant/index.md#beta)
 
-## 2. :material-clipboard-check-multiple:  Le contrôle de la qualité croisé *20 min* { #qa }
+## :material-clipboard-check-multiple:  Contrôle de la qualité croisé { #qa }
 
-Chaque personne teste le récit d'une autre équipe, et signale chaque problème dans une **issue GitHub**. C'est individuel : 10 % du projet.
+Chaque personne teste le récit d'une autre équipe, et signale chaque problème dans une **issue GitHub**. C'est individuel : 10 % du projet. Chacun teste seul : aucun test ne se copie sur son coéquipier.
 
 - **Qui teste qui** : je vous le donne en classe.
-- **Dans votre équipe** : une personne teste à l'ordinateur, l'autre sur un vrai téléphone.
+- **Deux équipes différentes** : vous et votre coéquipier ne testez pas la même équipe.
+- **2 navigateurs et 2 résolutions** : je vous attribue Chrome en plein écran, ou Firefox en 1280 × 720.
 - **Une issue par problème** : le chapitre, la gravité, les étapes, une capture.
 
-[:material-clipboard-check-multiple: Le contrôle de la qualité croisé : les consignes](projets/recit-defilant/qa-recit.md){ .md-button .md-button--primary }
 
-## 3. :material-account-outline:  Atelier : tester, écrire vos issues { #atelier }
+
+[:material-magnify-scan: Recap: contrôle de la qualité QA](qa/controle-qualite.md){ .md-button }
+
+[:material-clipboard-check-multiple: Consignes QA pour le projet du récit défilant](projets/recit-defilant/qa-recit.md){ .md-button .md-button--primary }
+
+## :material-account-outline:  Atelier : tester, écrire vos issues { #atelier }
 
 - [ ] Ouvrez le récit de l'autre équipe avec son adresse GitHub Pages.
 - [ ] Suivez la liste [Quoi tester](projets/recit-defilant/qa-recit.md#quoi-tester).
 - [ ] Écrivez vos issues dans **leur** dépôt ([écrire une issue](projets/recit-defilant/qa-recit.md#issue)).
+
+<!-- MOBILE : Le mobile, ce sera au cours 15.1 : [la QA mobile de votre propre récit](projets/recit-defilant/qa-recit.md#mobile). -->
 
 ## Devoirs
 
@@ -78,3 +86,6 @@ Chaque personne teste le récit d'une autre équipe, et signale chaque problème
 
 - **Vos issues** sont écrites dans le dépôt de l'autre équipe.
 - Lisez les issues reçues par votre équipe : au 14.2, on les corrige.
+
+!!! warning "Vous commencez les correctifs? Laissez les images de côté"
+    Au cours 14.2, je vous montre comment **compresser toutes vos images d'un coup**, avec un script. Ne les optimisez pas une à une à la main d'ici là : corrigez plutôt le reste.

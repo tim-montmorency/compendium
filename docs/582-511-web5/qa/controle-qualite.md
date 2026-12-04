@@ -40,8 +40,8 @@ En entreprise, rien n'est mis en ligne sans passer par la QA. C'est la compéten
 
 On n'a jamais le temps de tout corriger. La gravité dit par où commencer.
 
-<div style="--sev-bloquant:#ff2b47; --sev-majeur:#ff8a1f; --sev-mineur:#ffc83d; margin:1.2em 0; overflow-x:auto;">
-  <table style="width:100%; border-collapse:separate; border-spacing:0 6px; font-size:.8rem;">
+<div style="--sev-bloquant:#ff2b47; --sev-majeur:#ff8a1f; --sev-mineur:#ffc83d; margin:1.2em 0;">
+  <table style="width:100%; border-collapse:separate; border-spacing:0 6px; font-size:.7rem;">
     <thead>
       <tr>
         <th style="text-align:left; padding:.4em .8em; opacity:.7; font-weight:600;">Gravité</th>
@@ -122,8 +122,10 @@ Le mode appareil de l'inspecteur **simule** la largeur d'un téléphone, mais pa
 !!! warning "Un score n'est pas une preuve"
     Lighthouse à 100 en accessibilité ne veut pas dire que votre site est accessible : l'outil ne peut pas savoir si votre `alt` décrit vraiment l'image, ni si on peut fermer votre modale au clavier. Les outils trouvent une partie des problèmes; les **scénarios faits par des humains** trouvent le reste.
 
-## Dans votre portfolio
+## Dans vos projets
 
-La démarche, les dates et le fichier Excel :
+Les consignes, la démarche, les dates :
 
-[:material-clipboard-check-multiple: Contrôle de la qualité du portfolio : consignes](../projets/portfolio/qa-portfolio.md){ .md-button .md-button--primary }
+[:material-clipboard-check-multiple: Contrôle de la qualité du PORTFOLIO : consignes](../projets/portfolio/qa-portfolio.md){ .md-button .md-button--primary }
+
+[:material-clipboard-check-multiple: Contrôle de la qualité du RÉCIT DÉFILANT : consignes](../projets/portfolio/qa-portfolio.md){ .md-button .md-button--primary }

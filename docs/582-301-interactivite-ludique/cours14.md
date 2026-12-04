@@ -27,13 +27,12 @@ Quelques règles :
 - Un bogue ? Dire où, quoi et comment le reproduire
 > « ✅ Niveau 1. En sautant sur la caisse près du pont, je passe à travers le sol » vs. « ❌ Il y a des bogues »
 
-## Devoirs
+## Finition
 
-Le focus de cette semaine sera sur les derniers correctifs : 
+Le focus de cette semaine sera sur les derniers correctifs liés : 
 
-- Liés à l'énoncé final
-- Liés aux commentaires reçus
-- Préparation à l'oral
+- à l'énoncé final
+- aux commentaires reçus
 
 !!! info "Pour aider à la finition du projet"
 
