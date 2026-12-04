@@ -2,6 +2,7 @@ import "./style.css"
 import "photoswipe/style.css"
 import emailjs from "@emailjs/browser"
 import PhotoSwipeLightbox from "photoswipe/lightbox"
+import PhotoSwipe from "photoswipe"
 import { gsapAnimations } from "./gsap.js"
 
 gsapAnimations()
@@ -56,7 +57,7 @@ if (document.querySelector("#galerie")) {
   const lightbox = new PhotoSwipeLightbox({
     gallery: "#galerie",
     children: "img",
-    pswpModule: () => import("photoswipe"),
+    pswpModule: PhotoSwipe,
   })
 
   // L'image agrandie est la même que celle affichée dans la grille

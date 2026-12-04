@@ -1,126 +1,462 @@
 # Cours 13
 
-[STOP]
+<!-- ![](./assets/images/calm.webp){.w-100} -->
 
-<!-- **Savoirs :** intégration de tous les acquis dans le projet (objectif intégrateur) -->
+*[glTF]: Graphics Library Transmission Format
+*[glb] : Graphics Library Binary
 
-*[FTP]: File Transfer Protocol
+## Objectif du jour
 
-![](./assets/images/calm.webp){.w-100}
+![type:video](./assets/videos/target-arrow.webm){.h-auto}
 
-Place à la pratique ! Cette séance et la suivante sont des **ateliers encadrés** : vous avancez votre **projet final** en autonomie, avec le soutien de l'enseignant. C'est ici que tout se rejoint.
+- Choisir une option de la touche supplémentaire et l'intégrer de façon pertinente dans `jeu.html`
+- Monter le formulaire de contact avec DaisyUI dans `contact.html`
+  - Envoyer un vrai courriel avec **EmailJS** et afficher un message de succès ou d'erreur au visiteur
+- Faire au moins un _commit_ aujourd'hui
 
-!!! abstract "Le projet final"
+## « Touche supplémentaire »
 
-    Vous réalisez le **site web promotionnel de votre jeu vidéo** - celui que vous développez en parallèle dans le cours d'**Interactivité ludique**. Vos propres médias de jeu (logo, captures d'écran, bande-annonce, musique et effets sonores) deviennent la matière première de votre site 🎮.
+Que ce soit `<model-viewer>`, Chart.js, Barba ou PhotoSwipe, chaque librairie s'intègre de la même façon :
 
-## Objectifs de l'atelier
+1. **Installer** la librairie avec npm (aucun CDN)
+1. **Préparer** le HTML nécessaire
+1. **Écrire** son code dans **son propre fichier** dans `src/`, importé dans `main.js`
+1. **Vérifier** que le conteneur existe avant d'appeler la librairie
 
-- [ ] Rassembler et **optimiser les médias du jeu** (logo, captures, bande-annonce, sons - cours 7).
-- [ ] Assembler l'interface avec **Tailwind + DaisyUI** : hero d'accueil, galerie de captures, section fonctionnalités (cours 2 à 4).
-- [ ] Ajouter de l'**interactivité** en JavaScript - menu, onglets, sélecteur de thème mémorisé avec `localStorage` (cours 7 et 12).
-- [ ] **Animer** l'ambiance avec GSAP : apparition au défilement, parallaxe, plugins (SplitText, DrawSVG, MorphSVG…), bande-annonce mise en valeur (cours 9 à 11).
-- [ ] Intégrer **ma touche supplémentaire** : une des options de la liste (`<model-viewer>`, Chart.js, Barba, Leaflet ou PhotoSwipe).
-- [ ] Rendre le site **accessible** : textes alternatifs, boutons nommés, contraste, clavier et animations réduites (voir ci-dessous).
-- [ ] Ajouter un formulaire de contact avec **EmailJS** et mesurer la fréquentation du site avec **Google Analytics** (voir ci-dessous).
-
-!!! tip "Travaillez par composantes"
-
-    Découpez votre site en morceaux (navbar, hero, galerie, formulaire…) et avancez-en un à la fois. C'est plus motivant et plus facile à déboguer.
-
-## L'accessibilité
-
-Un site **accessible** peut être utilisé par tout le monde : une personne aveugle qui navigue avec un lecteur d'écran, une personne qui n'utilise que le clavier, une personne sensible au mouvement, ou simplement quelqu'un qui consulte le site en plein soleil sur son cellulaire.
-
-La plupart des correctifs sont **petits**, et ils touchent des éléments déjà présents dans le projet.
-
-### Les textes alternatifs
-
-Chaque image porteuse de sens décrit son contenu dans l'attribut `alt`. Une image purement décorative reçoit un `alt` **vide**, pour que le lecteur d'écran l'ignore.
-
-```html
-<img src="./assets/images/zone-foret.webp" alt="Le héros traverse la forêt brumeuse de la zone 1">
-<img src="./assets/images/motif-fond.webp" alt="">
+```js title="src/main.js"
+import "./style.css"
+import "./gsap.js"
+import "./galerie.js" // Exemple de fichier touche supplémentaire
 ```
 
-!!! warning "À éviter"
+!!! warning "Un site de plusieurs pages"
 
-    `alt="image"`, `alt="capture1"` ou le nom du fichier : ces textes n'apprennent rien au visiteur.
+    Comme `main.js` est chargé sur **toutes** les pages, le code ajouté pour une page s'exécute aussi sur les pages même quand son conteneur n'existe pas (`querySelector` retourne `null` et la librairie affiche une erreur dans la console). Le code va donc dans un bloc conditionnel :
 
-### Les boutons qui ne contiennent qu'une icône
+    ```js hl_lines="4 8"
+    // #bar est sur l'accueil seulement
+    const foo = document.querySelector("#bar");
 
-Un bouton qui ne contient qu'une icône (son, menu, fermer) est **muet** pour un lecteur d'écran. L'attribut `aria-label` lui donne un nom.
+    if (foo) {
+      gsap.to(foo, { 
+        //...
+      })
+    }
+    ```
 
-```html
-<button id="bouton-son" class="btn btn-ghost btn-circle" aria-label="Activer le son">
-  <i data-lucide="volume-x"></i>
-</button>
+## `<model-viewer>` {#model-viewer}
+
+![type:video](./assets/videos/3dface.webm){.h-auto}
+
+**[`<model-viewer>`](https://modelviewer.dev/)** (Google) affiche un modèle 3D interactif avec **une balise HTML** 🤯.
+
+### Format Web
+
+Le format 3D en Web s'appelle [**glTF**](https://threejsresources.com/3d-models-for-websites). Il existe sous deux formes.
+
+| Format | Description |
+| :--- | :--- |
+| `.gltf` | Plus lourd, mais déboguable |
+| `.glb` ⭐️ | Fichier binaire optimisé |
+
+??? question "`.fbx` et `.obj`"
+
+    Ce sont des formats d'**échange** entre logiciels 3D, pas des formats de diffusion.
+
+    - `.obj` n'enregistre que les mesh
+    - `.fbx` est propriétaire (Autodesk)
+    - `.glb` est _open source_
+
+### Exporter un `.glb` depuis Unity
+
+Les modèles du jeu sont déjà importés dans Unity, avec leurs matériaux refaits. Le plus simple est donc d'exporter le `.glb` **directement depuis Unity**, avec le paquet **Unity glTFast**.
+
+Dans Unity : 
+
+- Ouvrir le **Package Manager**
+- Cliquer sur le **+**, puis **Install package by a technical name**
+- Entrer `com.unity.cloud.gltfast` puis **Install**
+- Dans la **Hierarchy**, sélectionner l'objet à exporter
+
+  ??? tip "Avant d'exporter"
+
+      - Placer l'objet à la position `0, 0, 0`, sans rotation, avec une échelle de `1, 1, 1`
+      - Les matériaux **Lit** standards (URP) s'exportent bien.
+
+- Menu *GameObject > Export glTF > **glTF-Binary (.glb)***
+- Tester rapidement que l'export a fonctionné avec **[l'éditeur de model-viewer](https://modelviewer.dev/editor/)**
+ 
+### Optimiser
+
+Prenez le temps d'optimiser votre fichier en le passant dans **[optimizeglb.com](https://optimizeglb.com/dashboard)**.
+
+<figure markdown>![](./assets/images/glb-optim.png){data-zoom-image}</figure>
+
+### Positionner le fichier
+
+Dans le projet Vite, les modèles vont dans `public/` :
+
+```txt
+public/
+└── modeles/
+    └── epee.glb
 ```
 
-### Le contraste
+### Installation de `<model-viewer>`
 
-Le texte doit se distinguer nettement de son arrière-plan. Les couleurs d'un thème maison DaisyUI sont à vérifier, en particulier le texte sur les couleurs `primary` et `secondary`.
+```bash title="Terminal"
+npm install @google/model-viewer three
+```
 
-- Outil : [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/)
-- Cible : un ratio d'au moins **4.5:1** pour le texte courant
+```js title="src/main.js"
+import "@google/model-viewer"
+```
 
-### La navigation au clavier
+### Le HTML
 
-Le site doit pouvoir se parcourir avec la touche ++tab++ seulement : liens de la navbar, boutons, champs du formulaire. À chaque élément atteint, un **contour de focus** doit être visible.
+```html title="jeu.html"
+<model-viewer
+  id="vitrine"
+  src="./modeles/epee.glb"
+  loading="lazy"
+  camera-controls
+  class="w-full h-[60vh]"
+  alt="L'épée légendaire du héros">
+</model-viewer>
+```
 
-!!! tip "Le test le plus simple"
+??? info "Attributs"
 
-    Débrancher la souris (ou ne plus y toucher) et parcourir le site au complet avec ++tab++, ++shift+tab++ et ++enter++.
+    | Attribut | Rôle |
+    | :--- | :--- |
+    | `camera-controls` | Permet de tourner autour du modèle (souris ou doigt) |
+    | `disable-zoom` | Désactive le zoom à la molette |
+    | `auto-rotate` | Rotation automatique lente |
+    | `camera-orbit` | Angle de la caméra : _theta_, _phi_ et _radius_ <br>Ex. : `camera-orbit="45deg 75deg 105%"` |
+    | `shadow-intensity` | Ombre portée au sol (`0` à `1`)<br>Ex. :  `shadow-intensity="0.8"` |
+    | `exposure` | Luminosité générale<br>Ex. : `exposure="1.2"` |
+    | `environment-image` | Éclairage d'ambiance (`"neutral"` ou une image HDR) |
 
-### Réduire les animations
+    Tous les attributs sont documentés, avec exemples interactifs, sur **[modelviewer.dev](https://modelviewer.dev/docs/)**.
 
-Certaines personnes activent, dans leur système d'exploitation, l'option **Réduire les animations** : le mouvement à l'écran peut leur causer des nausées ou des vertiges. `gsap.matchMedia()`, déjà vu au cours 11, permet de respecter ce choix :
+<iframe src="https://tim-montmorency.com/Fragment/v/?f=model-viewer&onglets=html,css,resultat&actif=resultat&modifiable=1&disposition=onglets&numeros=1" class="aspect-16-9" style="width:100%;border:0" loading="lazy"></iframe>
+
+### `<model-viewer>` + GSAP
+
+GSAP ne modifie pas juste du CSS. Il peut aussi "animer" des variables, qui ensuivent peuvent servir à `<model-viewer>` !
+
+La propriété `cameraOrbit` contrôle l'angle de la caméra. GSAP anime un nombre dans un objet et `onUpdate` transmet ce nombre au modèle à chaque image.
 
 ```js title="src/gsap.js"
-const mm = gsap.matchMedia();
+const vitrine = document.querySelector("#vitrine");
 
-mm.add("(prefers-reduced-motion: no-preference)", () => {
-  // Les animations placées ici ne jouent que
-  // si le visiteur n'a PAS demandé de réduire les animations
-  gsap.from(".hero-titre", { y: 100, opacity: 0, duration: 1 });
-});
+if (vitrine) {
+  const camera = { theta: 0 };
+
+  gsap.to(camera, {
+    theta: 360,
+    duration: 6,
+    ease: "none",
+    repeat: -1,
+    onUpdate: () => {
+      vitrine.cameraOrbit = `${camera.theta}deg 75deg 105%`
+    }
+  })
+}
 ```
 
-!!! info "Tester sans changer ses réglages"
+<iframe src="https://tim-montmorency.com/Fragment/v/?f=model-viewer-gsap&actif=resultat&modifiable=1&disposition=onglets&numeros=1" class="aspect-16-9" style="width:100%;border:0" loading="lazy"></iframe>
 
-    Dans les DevTools : ++ctrl+shift+p++ (++cmd+shift+p++ sur Mac), taper *reduced motion*, puis choisir **Emulate CSS prefers-reduced-motion: reduce**.
+## Chart.js {#chartjs}
 
-### Le son
+**[Chart.js](https://www.chartjs.org/)** transforme des données en **graphiques** animés, dessinés dans une balise `<canvas>`.
 
-Déjà exigé par l'énoncé, mais c'est aussi une question d'accessibilité : **aucun son au chargement**, et un bouton son toujours accessible pour couper l'ambiance.
+<iframe src="https://tim-montmorency.com/Fragment/v/?f=chart-js&actif=resultat&modifiable=1&disposition=onglets&numeros=1" class="aspect-16-9" style="width:100%;border:0" loading="lazy"></iframe>
 
-### Vérifier avec Lighthouse
+### Installation
 
-Les DevTools contiennent un outil d'audit : onglet **Lighthouse**, catégorie **Accessibilité**, puis **Analyser le chargement de la page**. Le rapport donne une note sur 100 et liste chaque problème avec l'élément fautif.
+```bash title="Terminal"
+npm install chart.js
+```
 
-!!! tip "Viser 90 et plus"
+### Le HTML
 
-    La plupart des points perdus viennent d'un `alt` manquant, d'un bouton sans nom ou d'un contraste trop faible. Les trois se corrigent en quelques minutes.
+La `<div>` conteneur contrôle la taille du graphique :
 
-## Ajouter un formulaire de contact avec EmailJS
+```html title="jeu.html"
+<div class="w-full max-w-xl">
+  <canvas id="stats-classes"></canvas>
+</div>
+```
 
-Un site professionnel a souvent un **formulaire de contact** qui envoie un courriel. Comme on n'a pas de serveur, on utilise **[EmailJS](https://www.emailjs.com/)**, un service qui envoie le courriel directement depuis le navigateur.
+### Le JavaScript
+
+```js title="src/main.js"
+import "./graphiques.js"
+```
+
+Le graphique se crée avec `new Chart(cible, configuration)`. La configuration est un objet à trois clés : **`type`**, **`data`** et **`options`**.
+
+```js title="src/graphiques.js"
+import Chart from "chart.js/auto"
+
+const ctx = document.querySelector("#stats-classes")
+
+if (ctx) {
+  new Chart(ctx, {
+    // 1. le type de graphique
+    type: "radar", 
+    // 2. les données
+    data: {        
+      labels: ["Force", "Agilité", "Magie", "Défense", "Vitesse"],
+      datasets: [
+        { label: "Guerrière", data: [9, 5, 2, 8, 4] },
+        { label: "Mage", data: [2, 4, 10, 3, 6] }
+      ]
+    },
+    // 3. les réglages
+    options: {                                   
+      plugins: {
+        title: { display: true, text: "Les classes du jeu" }
+      }
+    }
+  })
+}
+```
+
+??? note "Les configurations"
+
+    | Clé | Rôle |
+    | :--- | :--- |
+    | `type` | `bar`, `line`, `pie`, `doughnut`, `radar` ou `polarArea` |
+    | `labels` | Les étiquettes de l'axe |
+    | `datasets` | Un ou plusieurs **jeux de données** à tracer |
+    | `datasets[].label` | Le nom du jeu de données (affiché dans la légende) |
+    | `datasets[].data` | Les valeurs, **alignées** sur les `labels` (5 étiquettes → 5 valeurs) |
+    | `datasets[].backgroundColor`<br>`datasets[].borderColor` | Les couleurs, lisibles dans les **deux thèmes** |
+    | `options.plugins.legend` | Position/affichage de la légende (ex. : `{ position: "top" }`) |
+    | `options.plugins.title` | Titre du graphique |
+    | `options.scales.y.beginAtZero` | Axe vertical à partir de 0 (`bar` et `line`) |
+
+??? note "Les couleurs"
+
+    Chaque jeu de données reçoit ses propres couleurs. Une couleur hexadécimale à 8 caractères ajoute de la transparence au remplissage (`80` = 50 %).
+
+    ```js title="src/graphiques.js"
+    datasets: [
+      {
+        label: "Guerrière",
+        data: [9, 5, 2, 8, 4],
+        borderColor: "#f87171",       // contour
+        backgroundColor: "#f8717180", // remplissage semi-transparent
+      },
+      // ...
+    ]
+    ```
+
+    Pour les graphiques `pie`, `doughnut` et `polarArea`, `backgroundColor` reçoit plutôt **un tableau**, avec une couleur par portion :
+
+    ```js
+    backgroundColor: ["#f87171", "#60a5fa", "#facc15"]
+    ```
+
+## Barba {#barba}
+
+Sur un site de plusieurs pages, chaque lien recharge la page au complet : la musique d'ambiance s'arrête. **[Barba](https://barba.js.org/)** intercepte les liens, charge la page suivante en arrière-plan et ne remplace **qu'une partie** de la page. Tout ce qui se trouve en dehors de cette partie (le header, le bouton son, la balise `<audio>`) reste en place, et la musique continue.
+
+<iframe src="https://tim-montmorency.com/Fragment/v/?f=barba&onglets=html,js,resultat&actif=resultat&modifiable=1&disposition=onglets&numeros=1" class="aspect-16-9" style="width:100%;border:0" loading="lazy"></iframe>
+
+### Installation
+
+```bash title="Terminal"
+npm install @barba/core
+```
+
+### Le HTML
+
+Deux attributs suffisent : `data-barba="wrapper"` sur le `<body>`, et `data-barba="container"` sur la partie qui change d'une page à l'autre. **Les trois pages** ont la même structure.
+
+```html title="index.html" hl_lines="1 7"
+<body data-barba="wrapper">
+
+  <!-- Tout ce qui est hors du conteneur (header, footer, script, etc.) reste en place d'une page à l'autre -->
+  <header>...</header>
+
+  <!-- Le container c'est ce qui sera remplacé de page en page -->
+  <main data-barba="container">
+    ...
+  </main>
+
+  <footer>...</footer>
+
+</body>
+```
+
+### Le JavaScript
+
+```js title="src/main.js"
+import "./barba.js"
+```
+
+Les transitions avec Barba se décrivent en trois moments :
+
+- `leave` (la page actuelle disparaît)
+- `enter` (la nouvelle apparaît)
+- `after` (une fois la nouvelle page en place)
+
+On utilise ici GSAP pour les animations.
+
+```js title="src/barba.js"
+import barba from "@barba/core"
+import { gsap } from "gsap"
+import { ScrollTrigger } from "gsap/ScrollTrigger"
+import { gsapAnimations } from "./gsap.js"
+
+barba.init({
+  transitions: [{
+    
+    leave(data) {
+      return gsap.to(data.current.container, { opacity: 0, duration: 0.4 })
+    },
+    
+    enter(data) {
+      data.current.container.remove() // Retire l'ancienne page (sinon elle pousse la nouvelle vers le bas)
+      window.scrollTo(0, 0) // Retourne en haut de la page
+      return gsap.from(data.next.container, { opacity: 0, duration: 0.4 })
+    },
+
+    after() {
+      ScrollTrigger.killAll()
+      // Recréer ici les animations de la nouvelle page. Exemple : 
+      gsapAnimations() 
+    }
+    
+  }]
+})
+
+gsapAnimations() 
+```
+
+## PhotoSwipe {#photoswipe}
+
+**[PhotoSwipe](https://photoswipe.com/)** ouvre les images d'une galerie en **plein écran**, avec zoom, flèches, balayage au doigt et fermeture avec la touche ++esc++.
+
+<iframe src="https://tim-montmorency.com/Fragment/v/?f=photoswipe&onglets=html,js,resultat&actif=resultat&modifiable=1&disposition=onglets&numeros=1" class="aspect-4-3" style="width:100%;border:0" loading="lazy"></iframe>
+
+### Installation
+
+```bash title="Terminal"
+npm install photoswipe
+```
+
+### Les médias
+
+Pour PhotoSwipe, on a besoin d'image pleine résolution et de miniatures pour l'affichagesur le site. QUand on clic sur la miniature, ça charge l'image pleine résolution.
+
+```txt
+public/
+└── captures/ 👇 grandes versions (ex. : 1920 × 1080)
+    ├── zone-foret.webp            
+    └── zone-ruines.webp
+src/
+└── assets/
+    └── images/ 👇 miniatures (ex. : 640 × 360)
+        ├── zone-foret-mini.webp   
+        └── zone-ruines-mini.webp
+```
+
+??? question "Pourquoi `public/` pour les grandes versions ?"
+
+    Vite traite les images des balises `<img>`, mais **pas** celles des liens `<a href>`. Une grande version placée dans `src/` fonctionne avec `npx vite`, mais disparaît après `npx vite build`. Dans `public/`, elle est copiée telle quelle dans `dist/`.
+
+### Le HTML
+
+Chaque miniature est entourée d'un lien vers sa grande version. PhotoSwipe a besoin des **dimensions réelles** de la grande version, en pixels.
+
+```html title="jeu.html"
+<div id="galerie" class="grid grid-cols-3 gap-4">
+
+  <a href="./captures/zone-foret.webp" data-pswp-width="1920" data-pswp-height="1080">
+    <img src="./src/assets/images/zone-foret-mini.webp" alt="..." loading="lazy" class="rounded-box">
+  </a>
+
+  <a href="./captures/zone-ruines.webp" data-pswp-width="1920" data-pswp-height="1080">
+    <img src="./src/assets/images/zone-ruines-mini.webp" alt="..." loading="lazy" class="rounded-box">
+  </a>
+
+  ...
+
+</div>
+```
+
+### Le JavaScript
+
+```js title="src/main.js"
+import "./galerie.js"
+```
+
+```js title="src/galerie.js"
+import PhotoSwipeLightbox from "photoswipe/lightbox"
+import PhotoSwipe from "photoswipe"
+import "photoswipe/style.css"
+
+if (document.querySelector("#galerie")) {
+  const lightbox = new PhotoSwipeLightbox({
+    gallery: "#galerie",     // le conteneur de la galerie
+    children: "a",           // les liens à l'intérieur
+    pswpModule: PhotoSwipe,  // le core
+  })
+
+  lightbox.init()
+}
+```
+
+!!! tip "Des dimensions exactes"
+
+    Si `data-pswp-width` et `data-pswp-height` ne correspondent pas à la vraie taille de l'image, elle apparaît étirée ou écrasée en plein écran.
+
+??? info "Quelques options pour PhotoSwipeLightbox"
+
+    | Option | Effet |
+    | :--- | :--- |
+    | `bgOpacity: 0.9` | Opacité du fond noir |
+    | `showHideAnimationType: "fade"` | Animation d'ouverture : `"zoom"` (défaut), `"fade"` ou `"none"` |
+    | `wheelToZoom: true` | Zoom avec la molette de la souris |
+    | `loop: false` | Ne revient pas à la première image après la dernière |
+
+    Toutes les options sont dans la [documentation](https://photoswipe.com/options/).
+
+## EmailJS
+
+![type:video](./assets/videos/cat-mail.webm){.h-auto}
+
+> Le formulaire de la page *Contact* doit **réellement envoyer un courriel**.
+
+Le site n'aura pas de serveur pour envoyer des courriels. Donc **[EmailJS](https://www.emailjs.com/)** jouera ce rôle. C'est un service qui envoie le courriel directement depuis le navigateur avec javascript. 
+
+La version gratuite permet l'envoie de 200 courriels, amplement suffisant pour notre situation.
 
 ### Créer un compte
 
-![](./assets/images/email-js-signup.png)
+Créer un compte à l'adresse : <https://dashboard.emailjs.com/sign-up>
 
-Créez un compte à l'adresse : <https://dashboard.emailjs.com/sign-up>
+<figure markdown>
+  ![](./assets/images/email-js-signup.png){data-zoom-image .w-50}
+</figure>
 
 ### Récupérer la clé publique
 
 La clé publique se trouve dans l'onglet **Account**.
 
-![](./assets/images/email-js-public-key.png)
+<figure markdown>
+  ![](./assets/images/email-js-public-key.png){data-zoom-image .w-50}
+</figure>
+
+!!! info "Une clé « publique »"
+
+    Comme son nom l'indique, cette clé est faite pour se retrouver dans le code du site. Elle peut donc être publiée dans le répertoire GitHub.
 
 ### Configurer un Email Service
-
-![](./assets/images/email-js-new-service.png)
 
 1. Choisir le service **Gmail**
 1. Laisser intact le **Service ID** généré automatiquement
@@ -129,115 +465,125 @@ La clé publique se trouve dans l'onglet **Account**.
 1. Cocher « Send test email to verify configuration »
 1. Cliquer sur **Create Service**
 
+<figure markdown>
+![](./assets/images/emailjs-gmail.png){data-zoom-image .w-50}
+</figure>
+
 ### Configurer un Email Template
 
-![](./assets/images/email-js-template-preview.png)
+Les modèles contiennent des **variables**, entre doubles accolades, remplacées par le contenu envoyé en JavaScript.
 
-Les modèles contiennent des **variables** remplacées par le contenu envoyé en JavaScript.
+Autrement dit, si dans le site, un champ a un `name="coucou"`, dans le template la variable `{{coucou}}` sera remplacé par le contenu du champ du site.
 
-1. Choisir le modèle de départ « One-Time Password »
+<figure markdown>
+![](./assets/images/email-js-template-preview.png){data-zoom-image .w-50}
+</figure>
+
+1. Choisir le modèle de départ « Contact Us »
 1. Cliquer sur **Create Template**
-1. **Edit Content** → **Design Editor**
+1. **Edit Content** puis **Design Editor** (ou code editor 🤷)
 1. Retirer le contenu et ajouter la variable `{{mon_message}}`
 1. **Apply Changes**
 1. Dans le champ **Subject**, ajouter `{{mon_sujet}}`
+1. Dans le champ **Reply To**, ajouter `{{email}}`, pour pouvoir répondre directement au visiteur
 1. **Save**
 
-### Utiliser EmailJS dans le site
+Donc avec cette configuration là, il faudrait un formulaire de 3 champs. Par exemple : 
 
-```bash
+```html
+<input type="email" name="courriel">
+<input type="text" name="mon_sujet">
+<textarea name="mon_message">  
+</textarea>
+```
+
+### Installation
+
+```bash title="Terminal"
 npm install @emailjs/browser
 ```
 
-```html title="Lier au HTML"
-<head>
-  ...
-  <script src="./node_modules/@emailjs/browser/dist/email.min.js" defer></script>
-  <script src="./assets/js/scripts.js" defer></script>
-</head>
+### Le HTML
+
+Un formulaire stylé avec les composants de daisyUI. 
+
+L'attribut `name` de chaque champ sert à le retrouver en JavaScript. 
+
+La `<div>` vide à la fin sert à afficher le message de succès ou d'erreur. (Envoyé ! -ou- Une erreur s'est produite.)
+
+```html title="contact.html"
+<form id="formulaire-contact" class="flex flex-col gap-4 max-w-xl">
+
+  <label class="floating-label">
+    <span>Courriel</span>
+    <input type="email" name="courriel" placeholder="Courriel" class="input w-full" required>
+  </label>
+
+  <label class="floating-label">
+    <span>Sujet</span>
+    <input type="text" name="sujet" placeholder="Sujet" class="input w-full" required>
+  </label>
+
+  <label class="floating-label">
+    <span>Message</span>
+    <textarea name="message" placeholder="Message" class="textarea w-full" required></textarea>
+  </label>
+
+  <button type="submit" class="btn btn-primary">Envoyer</button>
+
+  <div id="retour-envoi" role="alert"></div>
+</form>
 ```
 
-```js title="scripts.js"
-// Initialisation
-emailjs.init({ publicKey: "VOTRE_PUBLIC_KEY" });
+### Le JavaScript
 
-// Déclencheur
-const service_id = "service_xxx";
-const template_id = "template_xxx";
-const form = document.querySelector("form");
-
-form.addEventListener("submit", (event) => {
-  event.preventDefault(); // évite le rechargement de la page
-
-  const templateParams = {
-    mon_sujet: form.sujet.value,      // <input name="sujet">
-    mon_message: form.message.value,  // <textarea name="message">
-    email: form.to_mail.value,        // <input name="to_mail">
-  };
-
-  emailjs.send(service_id, template_id, templateParams)
-    .then(() => {
-      // ✅ Succès
-    })
-    .catch((err) => {
-      // ❌ Erreur
-    });
-});
+```js title="src/main.js"
+import "./contact.js"
 ```
 
-![](./assets/images/email-js-validation.png){data-zoom-image}
+```js title="src/contact.js" hl_lines="7 9 10 19-23"
+import emailjs from "@emailjs/browser"
 
-## Statistiques de consultation
+const formulaire = document.querySelector("#formulaire-contact")
 
-Une fois le site en ligne, une question se pose : **est-ce que quelqu'un le visite ?**
+if (formulaire) {
+  // Initialisation
+  emailjs.init({ publicKey: "VOTRE_PUBLIC_KEY" })
 
-Pour le savoir, on install un analyseur de visite, souvent [Google Analytics](https://analytics.google.com/).
+  const SERVICE_ID = "service_xxx"
+  const TEMPLATE_ID = "template_xxx"
 
-1. Se connecter à [analytics.google.com](https://analytics.google.com/) avec un compte Google
-1. Créer un **compte** (ex. : le nom du studio), puis une **propriété** (ex. : le nom du jeu)
-1. Choisir la plateforme **Web** et créer un **flux de données** avec l'adresse du site en ligne
-1. Copier l'**ID de mesure**, de la forme `G-XXXXXXXXXX`
+  const bouton = formulaire.querySelector("button[type='submit']")
+  const retour = document.querySelector("#retour-envoi")
 
-### Connecter à son site
+  formulaire.addEventListener("submit", (event) => {
+    event.preventDefault() // évite le rechargement de la page
+    bouton.disabled = true // évite les envois en double
 
-Google fournit un court code à coller dans le `<head>`, juste après la balise `<title>`, sur chaque page :
+    const templateParams = {
+      mon_sujet: formulaire.sujet.value,     // <input name="sujet">
+      mon_message: formulaire.message.value, // <textarea name="message">
+      email: formulaire.courriel.value,      // <input name="courriel">
+    }
 
-```html title="index.html"
-<!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag() { dataLayer.push(arguments); }
-  gtag("js", new Date());
-  gtag("config", "G-XXXXXXXXXX");
-</script>
+    emailjs.send(SERVICE_ID, TEMPLATE_ID, templateParams)
+      .then(() => {
+        // ✅ Succès
+        retour.className = "alert alert-success"
+        retour.textContent = "Merci ! Votre message a bien été envoyé."
+        formulaire.reset()
+        // + son, animation 🤷
+      })
+      .catch(() => {
+        // ❌ Erreur
+        retour.className = "alert alert-error"
+        retour.textContent = "Oups ! L'envoi a échoué. Veuillez réessayer plus tard."
+      })
+      .finally(() => {
+        bouton.disabled = false
+      })
+  })
+}
 ```
 
-Remplacer les **deux** occurrences de `G-XXXXXXXXXX` par l'ID de mesure de la propriété.
-
-!!! warning "Un site de plusieurs pages"
-
-    Le code doit être collé dans le `<head>` de **chaque** fichier HTML (`index.html`, `jeu.html`, `contact.html`, etc.).
-
-### Vérifier que ça fonctionne
-
-1. Mettre le site en ligne (`npx vite build`, puis déploiement)
-1. Visiter le site en ligne
-1. Dans Google Analytics : **Rapports = Temps réel**. La visite apparaît en moins d'une minute.
-
-!!! tip "Rien n'apparaît ?"
-
-    Les **bloqueurs de publicité** ? Brave ?
-    
-    Tester avec Chrome sans bloqueurs ou avec le téléphone.
-
-### Le consentement des visiteurs
-
-Google Analytics dépose des **témoins** (_cookies_) qui suivent le visiteur. Au Québec, la **Loi 25** encadre ce type de suivi : un site public devrait informer le visiteur et obtenir son consentement, d'où les bandeaux « Accepter / Refuser » présents sur la plupart des sites.
-
-## Finitions optionnelles
-
-Pour peaufiner votre site, deux petites librairies amusantes :
-
-- **[Typed.js](https://mattboldt.com/demos/typed-js/)** - un effet de texte « machine à écrire ».
-- **[Rough Notation](https://roughnotation.com/)** - des annotations dessinées à la main (souligné, encerclé…).
+<iframe src="https://tim-montmorency.com/Fragment/v/?f=emailjs&onglets=html,js,resultat&actif=resultat&modifiable=1&disposition=onglets&numeros=1" class="aspect-4-3" style="width:100%;border:0" loading="lazy"></iframe>
