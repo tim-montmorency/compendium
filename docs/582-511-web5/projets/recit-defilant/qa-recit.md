@@ -58,7 +58,7 @@ Suivez chaque scénario, dans votre navigateur et votre résolution. Un scénari
 | S1 | Chargement | Ouvrez l'adresse GitHub Pages, console ouverte. | Tous les chapitres s'affichent, aucune erreur rouge. |
 | S2 | Navigateur de chapitres | Cliquez chaque chapitre, puis défilez. | On arrive au bon chapitre; le chapitre actif suit le défilement. |
 | S3 | Barre de progression | Défilez du début à la fin. | La barre avance, et atteint la fin en bas de page. |
-| S4 | Dataviz | Défilez jusqu'au moment dataviz, onglet *Réseau* ouvert. | L'appel à l'API part en approchant; de vraies données s'affichent. |
+| S4 | Dataviz | Défilez jusqu'au moment dataviz, onglet *Réseau* ouvert. | L'appel à l'API réussit; de vraies données s'affichent. |
 | S5 | Une animation par chapitre | Défilez lentement tout le récit. | Chaque chapitre a au moins une animation liée au défilement. |
 | S6 | Le rythme des animations | Défilez à vitesse *normale*, comme une personne qui lit, sans vous arrêter. | Chaque animation dure assez longtemps pour être vue et comprise. Aucune ne passe en un éclair. |
 | S7 | Sans saut | Défilez lentement, puis remontez. | Rien ne bouge d'un coup. Un saut, c'est : du texte poussé par une image qui se charge, une section qui se décale au début ou à la fin d'un épinglage, une animation qui se replace instantanément au lieu de bouger, un contenu qui disparaît. Les sections épinglées se libèrent. |

@@ -302,6 +302,7 @@ nav:
             - "Le composant Vue": 582-511-web5/projets/recit-defilant/composant-vue.md
             - "Contrôle qualité (QA)": 582-511-web5/projets/recit-defilant/qa-recit.md
             - "Les correctifs": 582-511-web5/projets/recit-defilant/qa-correctifs.md
+            - "prefers-reduced-motion: reduce" : 582-511-web5/projets/recit-defilant/mouvement-reduit.md
         - Portfolio: 
           - Portfolio consignes sommaires: 582-511-web5/projets/portfolio/index.md
           - Portfolio consignes complètes: 582-511-web5/projets/portfolio/index-textuel.md

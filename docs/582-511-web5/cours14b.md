@@ -15,7 +15,7 @@
 
 ---
 
-Les 5 plus lourdes d'abord, dans Squoosh.
+Les images les plus lourdes d'abord, dans Squoosh.
 
 [:octicons-arrow-right-24: Optimiser](#images){ .stretched-link }
 </div>
@@ -34,18 +34,19 @@ Les 5 plus lourdes d'abord, dans Squoosh.
 
 ## Aujourd'hui
 
-- [ ] Optimiser vos 5 images les plus lourdes
+- [ ] Optimiser vos images les plus lourdes
 - [ ] Les issues reçues : trier et se répartir
+- [ ] Le mouvement réduit dans votre récit
 - [ ] Atelier : corriger
 
-## :material-image-size-select-large:  Optimiser vos 5 images les plus lourdes *20 min* { #images }
+## :material-image-size-select-large:  Optimiser vos images les plus lourdes *20 min* { #images }
 
 Le poids visé pour la remise finale : **10 à 15 Mo**. Ce n'est pas un plafond strict : ce qui compte, c'est une nette amélioration entre l'avant et l'après. Quelques images font presque toujours l'essentiel du poids : commencez par elles.
 
-1. *Mesurez* : onglet Réseau, filtre *Img*, cochez *Désactiver le cache*, rechargez. Cliquez sur la colonne *Taille* pour trier : les plus lourdes en haut. [Mesurer d'abord](qa/optimisation-medias.md#mesurer)
-2. *Optimisez les 5 plus lourdes* de vos chapitres dans [Squoosh](https://squoosh.app/){ target="_blank" } : format WebP, qualité autour de 80. Réduisez la taille seulement si l'image est plus grande que son affichage : jamais une spritesheet ni un arrière-plan qui défile. [Le bon format](qa/optimisation-medias.md#format)
-3. Remplacez les fichiers dans `assets/images/`, puis l'extension dans votre code.
-4. *Remesurez*, et vérifiez visuellement : rechargez sans cache (++ctrl+shift+r++). [Mesurer après, et le documenter](qa/optimisation-medias.md#documenter)
+1. ***Mesurez*** : onglet Réseau, filtre *Img*, cochez *Désactiver le cache*, rechargez. Cliquez sur la colonne *Taille* pour trier : les plus lourdes en haut. [Mesurer d'abord](qa/optimisation-medias.md#mesurer) et le noter pour la documentation.
+2. ***Optimisez les images les plus lourdes*** de vos chapitres dans [Squoosh](https://squoosh.app/){ target="_blank" } : format WebP, qualité autour de 80. Réduisez la taille seulement si l'image est plus grande que son affichage : jamais une spritesheet ni un arrière-plan qui défile. [Le bon format](qa/optimisation-medias.md#format)
+3. ***Remplacez les fichiers*** dans `assets/images/`, puis l'extension dans votre code (dans data.json)
+4. ***Remesurez***, et vérifiez visuellement : rechargez sans cache (++ctrl+shift+r++). [Mesurer après, et le documenter](qa/optimisation-medias.md#documenter)
 
 Beaucoup d'images? Un script peut les convertir toutes d'un coup : [automatiser l'optimisation](qa/automatiser-images.md), *facultatif*.
 
@@ -60,6 +61,16 @@ Beaucoup d'images? Un script peut les convertir toutes d'un coup : [automatiser 
 - [ ] Commencez par les **bloquants**, puis les **majeurs**.
 
 [:material-wrench-outline: Corriger les issues : labels, tri, correctifs](projets/recit-defilant/qa-correctifs.md){ .md-button .md-button--primary }
+
+## :material-motion-pause-outline:  Le mouvement réduit dans votre récit *15 min* { #mouvement-reduit }
+
+Exigé à la remise finale : votre récit reste *lisible au complet* sans animation.
+
+1. ***Activez*** le mouvement réduit dans votre navigateur, puis parcourez tout votre récit.
+2. ***Repérez*** ce qui manque : un texte invisible, une image absente, une section épinglée vide.
+3. ***Corrigez*** : vos animations GSAP dans `gsap.matchMedia()`, ou, si vous avez déjà des `gsap.to()` partout, [le raccourci](projets/recit-defilant/mouvement-reduit.md#raccourci) à ajouter une seule fois dans `main.js`.
+
+[:material-motion-pause-outline: Le mouvement réduit : tester et corriger](projets/recit-defilant/mouvement-reduit.md){ .md-button .md-button--primary }
 
 ## :material-account-outline:  Atelier : corriger { #atelier }
 
