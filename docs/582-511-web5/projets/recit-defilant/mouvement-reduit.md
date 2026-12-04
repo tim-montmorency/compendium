@@ -106,6 +106,7 @@ Pour vos animations CSS, ce filet de sécurité les coupe toutes avec le mouveme
 Vérifiez quanvotre récit après : un élément dont l'*état CSS de base* est caché (`opacity: 0`) le restera.
 
 ## Notes de cours sur le sujet 
+
 - [animations au défilement en CSS](../../css/animations-scroll.md#deux-regles-obligatoires)
 - [le mouvement réduit avec GSAP](../../js/gsap-bases.md#le-mouvement-reduit-avec-gsap)
 - [la parallaxe](../../css/parallaxe.md)
