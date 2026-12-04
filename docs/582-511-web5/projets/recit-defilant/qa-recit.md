@@ -65,7 +65,7 @@ Suivez chaque scénario, dans votre navigateur et votre résolution. Un scénari
 | S8 | Mise en page | Parcourez tout le récit dans votre résolution. | Aucun défilement horizontal; le texte se lit; les images et les animations tiennent dans l'écran. |
 | S9 | Fluidité | Défilez tout le récit. | Les animations restent fluides. |
 | S10 | Clavier | Avec ++tab++, allez dans le navigateur de chapitres, puis ++enter++. | Le focus est visible; ++enter++ mène au chapitre. |
-| S11 | Mouvement réduit | Chrome : ouvrez les outils de développement (++f12++), *cliquez dans leur panneau*, puis ++ctrl+shift+p++, tapez « reduced motion », choisissez *prefers-reduced-motion: reduce*. Sinon : ⋮, More tools, Rendering, *Emulate CSS media feature prefers-reduced-motion*. Firefox : à l'adresse `about:config`, réglez `ui.prefersReducedMotion` à `1`. Puis rechargez. | Le récit se lit au complet; rien ne reste caché. |
+| S11 | Mouvement réduit | - Chrome : ouvrez l'inspecteur, cliquez dans le panneau, puis ++ctrl+shift+p++, tapez « reduced motion », choisissez *prefers-reduced-motion: reduce*. <br>- Sinon (Chrome) [ ⋮ ] > More tools > Rendering > Emulate CSS media feature prefers-reduced-motion. <br>- Firefox : à l'adresse `about:config`, réglez `ui.prefersReducedMotion` à `1`. Puis rechargez. | Le récit se lit au complet; rien ne reste caché. |
 | S12 | Textes alternatifs | Inspectez les images. | Chaque image qui porte du sens a un `alt` qui la décrit. |
 | S13 | Poids | Onglet *Réseau*, cochez *Désactiver le cache*, rechargez, défilez jusqu'à la fin. | Le total transféré vise 10 à 15 Mo. Plus lourd? Une issue *Mineur*, avec le poids mesuré. |
 | S14 | Contenu | Lisez tout le texte, puis le `README.md`. | Aucune faute; les crédits des médias sont dans le `README.md`. |

@@ -17,10 +17,15 @@
 ## Tester votre récit { #tester }
 
 1. Activez le mouvement réduit dans votre navigateur :
-    - *Chrome* : outils de développement (++f12++), cliquez dans leur panneau, puis ++ctrl+shift+p++, tapez « reduced motion », choisissez *prefers-reduced-motion: reduce*. Gardez les outils ouverts pendant tout le test.
-    - *Firefox* : à l'adresse `about:config`, réglez `ui.prefersReducedMotion` à `1`.
+   
+  - ***Chrome*** : 
+    - outils de développement (++f12++), cliquez dans leur panneau, puis ++ctrl+shift+p++, tapez « reduced motion », choisissez *prefers-reduced-motion: reduce*. Gardez les outils ouverts pendant tout le test.
+    - ou
+    - Sinon : [ ⋮ ] > More tools > Rendering > Emulate CSS media feature *prefers-reduced-motion*. 
+  - ***Firefox*** : à l'adresse `about:config`, réglez `ui.prefersReducedMotion` à `1`.
+
 2. Vérifiez que c'est actif : dans la console, `matchMedia('(prefers-reduced-motion: reduce)').matches` doit répondre `true`.
-3. Rechargez, puis parcourez *tout* votre récit, du début à la fin.
+3. Rechargez, puis parcourez tout votre récit, du début à la fin.
 
 ## Ce que le récit doit donner { #attendu }
 
@@ -34,9 +39,9 @@
 
 | Ce que vous voyez | La cause | La correction |
 |---|---|---|
-| Un texte ou une image *invisible* | L'élément est mis à `opacity: 0` (CSS ou `gsap.set()`) en dehors du mouvement réduit | Laissez l'élément visible dans le CSS, et animez avec `gsap.from()` *dans* `gsap.matchMedia()` |
-| Un texte découpé (SplitText) caché ou en morceaux | Le SplitText est créé en dehors de `gsap.matchMedia()` | Créez le SplitText *dans* `gsap.matchMedia()` : GSAP le défait tout seul |
-| Une section épinglée vide, ou très longue | Le ScrollTrigger avec `pin` est en dehors de `gsap.matchMedia()` | Mettez-le *dans* `gsap.matchMedia()` |
+| Un texte ou une image invisible | L'élément est mis à `opacity: 0` (CSS ou `gsap.set()`) en dehors du mouvement réduit | Laissez l'élément visible dans le CSS, et animez avec `gsap.from()`*dans `gsap.matchMedia()` |
+| Un texte découpé (SplitText) caché ou en morceaux | Le SplitText est créé en dehors de `gsap.matchMedia()` | Créez le SplitText dans `gsap.matchMedia()` : GSAP le défait tout seul |
+| Une section épinglée vide, ou très longue | Le ScrollTrigger avec `pin` est en dehors de `gsap.matchMedia()` | Mettez-le dans `gsap.matchMedia()` |
 | Une animation CSS au défilement encore active | Pas de `@media (prefers-reduced-motion: no-preference)` | Enveloppez l'animation dans ce `@media` |
 | Une spritesheet ou une parallaxe qui bouge encore | Même cause | Même correction |
 
@@ -110,4 +115,4 @@ Vérifiez quanvotre récit après : un élément dont l'*état CSS de base* est 
 - [animations au défilement en CSS](../../css/animations-scroll.md#deux-regles-obligatoires)
 - [le mouvement réduit avec GSAP](../../js/gsap-bases.md#le-mouvement-reduit-avec-gsap)
 - [la parallaxe](../../css/parallaxe.md)
-- [la spritesheet](../../css/animation-spritesheet.md)
+- [la spritesheet](../../css/animation-spritesheet.md#moins-de-mouvement)

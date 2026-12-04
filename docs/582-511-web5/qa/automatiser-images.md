@@ -9,9 +9,14 @@
 
 </div>
 
-[:material-download: Télécharger le script (.zip)](demo-optimiser-images.zip){ .md-button .md-button--primary }
 
-## Deux commandes, au choix { #commandes }
+## Un script que je vous fourni { #script }
+
+Un module node.js que je vous fourni pour automatiser la compression de toutes vos images en 2 lignes de commandes.
+
+[:material-download: Télécharger le script fourni (.zip)](demo-optimiser-images.zip){ .md-button .md-button--primary }
+
+### Deux commandes, au choix { #commandes }
 
 | Commande | Ce qu'elle fait | Pour qui |
 |---|---|---|
@@ -36,6 +41,8 @@
 4. [Mesurer après, et le documenter](optimisation-medias.md#documenter).
 
 ## Ce qu'il y a dans le zip { #fichiers }
+
+[:material-download: Télécharger le script fourni (.zip)](demo-optimiser-images.zip){ .md-button .md-button--primary }
 
 | Fichier | À quoi il sert |
 |---|---|
