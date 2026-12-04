@@ -142,11 +142,27 @@ Chacun optimise les images de *ses* chapitres seulement.
     optimisé   ch-01/foret.jpg 4210 Ko -> 312 Ko
     ```
 
-3. Dans le code de *vos* chapitres (`data.json`, CSS, HTML), remplacez `.jpg` et `.png` par `.webp`.
+3. Dans le code de *vos* chapitres (`data.json`, CSS, JS), remplacez `.jpg` et `.png` par `.webp` : [rechercher et remplacer, d'un coup](#remplacer).
 4. Rechargez votre récit *en vidant le cache* (++ctrl+shift+r++), puis révisez chaque image de vos chapitres : rien de flou, pas de taches autour des contours, la transparence est conservée, les spritesheets s'animent sans décalage. Une image trop compressée? Ouvrez `optimiser-images.js`, montez `QUALITY` à `90`, puis relancez la même commande.
 5. Supprimez les anciens `.jpg` et `.png` de vos chapitres dans `assets/images/` : vos originaux restent dans `src-images/`. Puis faites un commit.
 
 Une nouvelle image? Déposez l'original dans `src-images/`, puis relancez la même commande.
+
+### Remplacer les extensions d'un coup { #remplacer }
+
+Pas besoin de les changer une à une : VS Code remplace toutes les extensions d'un fichier en une fois.
+
+1. Ouvrez le fichier : votre CSS de chapitre, votre JS de chapitre, ou `data.json`.
+2. ++ctrl+h++ : la barre *Rechercher et remplacer* s'ouvre.
+3. Activez les *expressions régulières* : l'icône `.*`, à droite du champ de recherche.
+4. Rechercher : `\.(jpe?g|png)\b`. Remplacer : `.webp`.
+5. Vérifiez le nombre de résultats, puis *Tout remplacer* (++ctrl+alt+enter++).
+
+!!! warning "Dans `data.json` : seulement vos chapitres"
+    `data.json` contient aussi les chapitres de votre coéquipier. Sélectionnez d'abord le bloc de *vos* chapitres, puis activez *Rechercher dans la sélection* (l'icône :material-format-align-justify:, ou ++alt+l++) : le remplacement reste dans votre sélection.
+
+!!! warning "Une image gardée hors de `src-images/`?"
+    Elle est encore en `.jpg` ou `.png` : son extension ne doit pas changer. Dans ce cas, remplacez un par un avec ++ctrl+shift+1++, et sautez-la.
 
 ## Problèmes fréquents { #problemes }
 

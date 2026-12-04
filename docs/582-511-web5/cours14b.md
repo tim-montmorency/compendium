@@ -15,9 +15,9 @@
 
 ---
 
-Toutes vos images en WebP, en une commande.
+Les 5 plus lourdes d'abord, dans Squoosh.
 
-[:octicons-arrow-right-24: Le script](qa/automatiser-images.md){ .stretched-link }
+[:octicons-arrow-right-24: Optimiser](#images){ .stretched-link }
 </div>
 
 <div class="card" markdown>
@@ -34,19 +34,20 @@ Toutes vos images en WebP, en une commande.
 
 ## Aujourd'hui
 
-- [ ] Optimiser toutes vos images d'un coup
+- [ ] Optimiser vos 5 images les plus lourdes
 - [ ] Les issues reçues : trier et se répartir
 - [ ] Atelier : corriger
 
-## :material-image-size-select-large:  Optimiser toutes vos images d'un coup *20 min* { #images }
+## :material-image-size-select-large:  Optimiser vos 5 images les plus lourdes *20 min* { #images }
 
-Le poids visé pour la remise finale : **10 à 15 Mo**. Ce n'est pas un plafond strict : ce qui compte, c'est une nette amélioration entre l'avant et l'après. Je vous fournis un script *facultatif* qui convertit vos JPG et PNG en WebP, en une seule commande. `npm run images` garde les tailles; `npm run images-reduire` réduit aussi les grandes images à 2000px de large (modifiable), à éviter pour vos spritesheets et vos grands arrière-plans qui défilent.
+Le poids visé pour la remise finale : **10 à 15 Mo**. Ce n'est pas un plafond strict : ce qui compte, c'est une nette amélioration entre l'avant et l'après. Quelques images font presque toujours l'essentiel du poids : commencez par elles.
 
-1. [Mesurez le poids avant](qa/optimisation-medias.md#mesurer), dans l'onglet Réseau.
-2. Installez le script, puis lancez `npm run images` ou `npm run images-reduire`.
-3. [Mesurez après, et documentez](qa/optimisation-medias.md#documenter) : dans le commentaire de fermeture de l'issue, si une issue signalait une image trop lourde.
+1. *Mesurez* : onglet Réseau, filtre *Img*, cochez *Désactiver le cache*, rechargez. Cliquez sur la colonne *Taille* pour trier : les plus lourdes en haut. [Mesurer d'abord](qa/optimisation-medias.md#mesurer)
+2. *Optimisez les 5 plus lourdes* de vos chapitres dans [Squoosh](https://squoosh.app/){ target="_blank" } : format WebP, qualité autour de 80. Réduisez la taille seulement si l'image est plus grande que son affichage : jamais une spritesheet ni un arrière-plan qui défile. [Le bon format](qa/optimisation-medias.md#format)
+3. Remplacez les fichiers dans `assets/images/`, puis l'extension dans votre code.
+4. *Remesurez*, et vérifiez visuellement : rechargez sans cache (++ctrl+shift+r++). [Mesurer après, et le documenter](qa/optimisation-medias.md#documenter)
 
-[:material-image-multiple: Automatiser l'optimisation des images](qa/automatiser-images.md){ .md-button .md-button--primary }
+Beaucoup d'images? Un script peut les convertir toutes d'un coup : [automatiser l'optimisation](qa/automatiser-images.md), *facultatif*.
 
 ## :material-wrench-outline:  Les issues reçues : trier et se répartir *10 min* { #trier }
 
