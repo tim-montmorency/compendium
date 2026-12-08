@@ -42,15 +42,13 @@ Une seule fois par dépôt : onglet *Issues*, *Labels*, *New label*. Collez le c
         <td style="padding:.8em;">jaune</td>
         <td style="padding:.8em; border-radius:0 4px 4px 0;"><code>#FBCA04</code></td>
       </tr>
-      <!-- MOBILE, label au 15.1 :
       <tr style="background:color-mix(in srgb, #1D76DB 14%, transparent);">
         <td style="padding:.8em; border-left:5px solid #1D76DB; border-radius:4px 0 0 4px; white-space:nowrap;">
           <span style="display:inline-block; padding:.2em .7em; border-radius:999px; background:#1D76DB; color:#ffffff; font-weight:700;">mobile</span>
         </td>
-        <td style="padding:.8em;">bleu, pour <a href="qa-recit.md#mobile">la QA mobile</a> à venir la semaine prochaine</td>
+        <td style="padding:.8em;">bleu, pour <a href="qa-recit.md#mobile">la QA mobile</a></td>
         <td style="padding:.8em; border-radius:0 4px 4px 0;"><code>#1D76DB</code></td>
       </tr>
-      -->
     </tbody>
   </table>
 </div>
@@ -99,17 +97,23 @@ Une seule fois par dépôt : onglet *Issues*, *Labels*, *New label*. Collez le c
 
 ## Remettre vos preuves { #preuves }
 
-D'ici le *dim 13 déc, 23h59*, dans le devoir Teams « QA : mes preuves », collez vos liens :
+D'ici le *dim 13 déc, 23h59*, remettez 3 liens dans le devoir Teams « QA : mes preuves » : *Ajouter un travail*, *Lien*, un lien à la fois, dans cet ordre.
 
 1. Votre *rapport de tests croisé*, dans le dépôt de l'autre équipe.
-<!-- MOBILE : 2. Votre *rapport mobile*, dans votre dépôt. -->
-2. Vos *correctifs* : la liste de vos issues fermées, dans votre dépôt. Remplacez les 3 mots en majuscules :
+2. Votre *rapport mobile*, dans votre dépôt.
+3. Vos *correctifs* : la liste de vos issues fermées, dans votre dépôt. Copiez ce lien, puis remplacez les 2 mots en majuscules (`LIEN-VERS-DEPOT` et `TON-GITHUB-USERNAME`) :
 
 ```
-https://github.com/EQUIPE/DEPOT/issues?q=is:issue+is:closed+assignee:VOTRE-NOM-GITHUB
+LIEN-VERS-DEPOT/issues?q=is:issue+is:closed+assignee:TON-GITHUB-USERNAME
+```
+
+Par exemple :
+
+```
+https://github.com/marie-michelle-ouellet/demo-chaperon-rouge/issues?q=is:issue+is:closed+assignee:marie-michelle-ouellet
 ```
 
 Ce lien fonctionne seulement si vous vous êtes assigné les issues que vous avez corrigées.
 
 !!! tip "Ce que je regarde"
-    Votre *rapport de tests* : tous les scénarios testés, plus vos 2 scénarios supplémentaires. Les issues que vous avez *écrites* : claires, reproductibles, une par problème. Et les issues que vous avez *corrigées* : le commit qui cite l'issue, et le commentaire de fermeture.
+    Vos *2 rapports* : tous les scénarios testés, plus vos 2 scénarios supplémentaires au rapport croisé. Les issues que vous avez *écrites* : au moins 3 en QA croisée et 2 en QA mobile, claires, reproductibles, une par problème. Et les issues que vous avez *corrigées* : le commit qui cite l'issue, et le commentaire de fermeture.

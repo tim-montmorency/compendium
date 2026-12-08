@@ -241,7 +241,7 @@ Cette règle s'applique **jusqu'à nouvel ordre**. Si elle change en cours de pr
 | Respect des échéances (toutes les remises) | 5 | :material-account-group-outline: équipe | à chaque remise |
 | Produit final et présentation | 15 | :material-account-group-outline: équipe | jeu. 17 déc. |
 | Réalisation de vos zones (chapitres, média animable, code) | 15 | :material-account-outline: **individuel** | jeu. 17 déc. |
-| Contrôle de la qualité (tester une autre équipe, corriger vos écarts) <!-- MOBILE : (tester une autre équipe et votre récit sur mobile, corriger vos écarts) --> | 10 | :material-account-outline: **individuel** | 2 au 13 déc. |
+| Contrôle de la qualité (tester une autre équipe et votre récit sur mobile, corriger vos écarts) | 10 | :material-account-outline: **individuel** | 2 au 13 déc. |
 | Défense individuelle | 10 | :material-account-outline: **individuel** | ven. 11 déc. |
 | **Total** | **60** | **25 équipe, 35 individuel** | |
 
@@ -284,7 +284,7 @@ Une étape ratée se rattrape en partie : une **v2 complète** du storyboard (ve
 | mer. 25 nov. | Cours 13.1 : l'exercice [Où se cache la donnée?](../../exercices/ex-ou-se-cache/index.md), le fetch externe : [choisir et tester votre API](dataviz.md#api). |
 | ***ven. 27 nov.*** | ***Mini-jalon*** (formatif) : les composants Vue intégrés (*pull request* fusionnée), l'API testée (la donnée s'affiche dans la console). <br><br>Cours 13.2 : la *phase 2*{ .w5-phase .w5-phase-2 }, [en équipe](json-chapitres.md#ensemble), puis [chacun ses chapitres](json-chapitres.md#chacun-ses-chapitres). |
 | ~~ven. 20 nov.~~ ***mer. 2 déc.*** | ***Remise 4 : Bêta*** : un récit fonctionnel, pas fini. [*Phase 2*{ .w5-phase .w5-phase-2 } : intégration dynamique](arborescence-recit-defilant.md#phase-2) exigée, chapitres chargés depuis `data.json`. Médias finaux intégrés. Les deux composants Vue en place. Dataviz branchée : les vraies données de l'API s'affichent, sans animation pour l'instant. Au minimum, les animations du prototype (une par chapitre). Prête pour la QA. |
-| mer. 2 au mer. 9 déc. | Cours 14.1 à 15.1 : [Contrôle de la qualité](qa-recit.md) (issues GitHub) : vos issues écrites pour le ven. 4 déc., <!-- MOBILE : [la QA mobile](qa-recit.md#mobile) au 15.1, --> puis correctifs et [vos preuves](qa-correctifs.md#preuves) jusqu'au dim. 13 déc., 23h59. Cours 14.2 : [optimiser vos images](../../qa/optimisation-medias.md). |
+| mer. 2 au mer. 9 déc. | Cours 14.1 à 15.1 : [Contrôle de la qualité](qa-recit.md) (issues GitHub) : vos issues écrites pour le ven. 4 déc., [la QA mobile](qa-recit.md#mobile) au 15.1, puis correctifs et [vos preuves](qa-correctifs.md#preuves) jusqu'au dim. 13 déc., 23h59. Cours 14.2 : [optimiser vos images](../../qa/optimisation-medias.md). |
 | mer. 9 déc. | Cours 15.1 : ***QA du responsive*** : chacun teste le récit de son équipe, sur mobile. Finalisez le responsive le plus possible *avant* ce cours. Puis correctifs. Finition : l'animation de la dataviz, toutes vos autres animations. Déploiement final, préparation de la défense. |
 | ***ven. 11 déc.*** | ***Défenses individuelles***, entrevue individuelle en privé avec prof. <br> <br>Cours 15.2 Correctifs et ajustements finaux. |
 | dim. 13 déc., 23h59 | Correctifs de la QA terminés. Devoir Teams [« QA : mes preuves »](qa-correctifs.md#preuves). |
@@ -430,9 +430,44 @@ Une étape ratée se rattrape en partie : une **v2 complète** du storyboard (ve
 
 ### Défense individuelle *ven 11 déc, cours 15.2* { #defense }
 
-??? note "Les consignes pour Défense individuelle"
++??? note "Les consignes pour Défense individuelle"
 
     À venir.
+
+### Remise : QA et correctifs *dim 13 déc, 23h59* { #remise-qa }
+
++??? note "Les consignes pour QA et correctifs"
+
+    :material-account-outline: Chaque personne, dans le devoir Teams « QA : mes preuves »
+    { .w5-groupe }
+
+    *Votre QA croisée*, dans le dépôt de l'équipe que vous avez testée :
+
+    - [ ] Votre issue `Rapport de tests : Prénom` : tous les scénarios cochés, vos 2 scénarios supplémentaires (S15 et S16), et chaque ❌ suivi du lien vers son issue.
+    - [ ] Au moins 3 issues, en plus de votre rapport ([où chercher](qa-recit.md#ou-chercher)).
+    - [ ] Une issue par problème : le scénario dans le titre, la gravité en première ligne, les étapes, l'attendu, l'observé, le navigateur et la résolution, une capture.
+
+    *Votre QA mobile*, dans le dépôt de votre équipe :
+
+    - [ ] Votre issue `Rapport mobile : Prénom` : tous les scénarios cochés, l'appareil ou l'émulation indiqué, et chaque ❌ suivi du lien vers son issue.
+    - [ ] Au moins 2 issues, en plus de votre rapport mobile.
+    - [ ] Une issue par problème, avec 2 labels : sa gravité, et `mobile`.
+
+    *Vos correctifs*, dans le dépôt de votre équipe :
+
+    - [ ] Les issues de vos chapitres, et votre part des issues communes, vous sont assignées (*Assignees*).
+    - [ ] Un commit par issue, qui commence par `Corrige #` et le numéro de l'issue, fusionné dans `main` et vérifié en ligne.
+    - [ ] Chaque issue est fermée avec un commentaire : ce qui a été fait, et comment vous l'avez vérifié en ligne. Pas corrigée? Un commentaire qui explique pourquoi.
+
+    *La remise*, dans le devoir Teams « QA : mes preuves » : 3 liens, ajoutés un à un (*Ajouter un travail*, *Lien*), dans cet ordre :
+
+    - [ ] 1. Votre rapport de tests croisé.
+    - [ ] 2. Votre rapport mobile.
+    - [ ] 3. La liste de vos correctifs : vos issues fermées, filtrées à votre nom ([le lien à construire](qa-correctifs.md#preuves)).
+
+    Un correctif fait après le 13 décembre ne compte plus pour le contrôle de la qualité, mais il compte toujours dans le produit final du 17 décembre.
+
+    [:material-clipboard-check-multiple: Le contrôle de la qualité](qa-recit.md){ .md-button } [:material-wrench-outline: Les correctifs](qa-correctifs.md){ .md-button }
 
 ### Remise 5 : la finale *jeu 17 déc, cours 15.3* { #remise-finale }
 

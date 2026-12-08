@@ -1,5 +1,4 @@
-# **Récit défilant** :material-clipboard-check-multiple:  Contrôle de la qualité *Tester une autre équipe avec les issues GitHub*
-<!-- MOBILE, titre au 15.1 : *Une autre équipe, puis votre récit sur mobile* -->
+# **Récit défilant** :material-clipboard-check-multiple:  Contrôle de la qualité *Une autre équipe, puis votre récit sur mobile*
 
 [:material-magnify-scan: Recap: contrôle de la qualité QA](qa/controle-qualite.md){ .md-button }
 
@@ -7,20 +6,17 @@
 <p class="essentiel__titre">L'essentiel en 3 points</p>
 
 1. *Au 14.1*, chaque personne teste le récit *d'une autre équipe*, en ligne, avec une liste de *scénarios*. Chaque problème devient une *issue GitHub* dans son dépôt.
-2. *À partir du 14.2*, votre équipe corrige les issues reçues : chacun celles de *ses* chapitres.
-3. C'est *individuel* (10 % du projet) : votre rapport, vos issues et vos correctifs, remis dans le devoir [« QA : mes preuves »](qa-correctifs.md#preuves).
-
-<!-- MOBILE, essentiel au 15.1 :
-2. *Au 15.1*, chaque personne teste *son propre récit, sur mobile*. Chaque problème devient une issue dans son dépôt.
-3. Chacun corrige les issues de *ses* chapitres. C'est *individuel* (10 % du projet) : vos 2 rapports, vos issues et vos correctifs, remis dans le devoir « QA : mes preuves ».
--->
+2. *Au 15.1*, chaque personne teste *le récit de son équipe, sur mobile*. Chaque problème devient une issue dans son dépôt.
+3. Chacun corrige les issues de *ses* chapitres. C'est *individuel* (10 % du projet) : vos 2 rapports, vos issues et vos correctifs, remis dans le devoir [« QA : mes preuves »](qa-correctifs.md#preuves).
 
 </div>
 
 !!! info "Étape par étape"
-    *Pour le ven 4 déc* : cette page seulement. Vous *testez* l'autre équipe, puis vous écrivez votre rapport et vos issues.
+    *Au 14.1* : vous *testez* l'autre équipe, puis vous écrivez votre rapport et vos issues.
 
-    *Les correctifs*, c'est après, sur [une autre page](qa-correctifs.md) : ils commencent au cours 14.2.
+    *Au 15.1* : [la QA mobile](#mobile) de votre propre récit.
+
+    *Les correctifs* sont sur [une autre page](qa-correctifs.md) : ils commencent au cours 14.2.
 
 ## Les dates { #dates }
 
@@ -28,7 +24,7 @@
 |---|---|
 | *mer 2 déc*, cours 14.1 | La bêta est en ligne. On lance les tests. |
 | *ven 4 déc*, début du cours 14.2 | Votre rapport de tests et vos issues sont dans le dépôt de l'autre équipe. |
-| *mer 9 déc*, cours 15.1 | Atelier : correctifs. <!-- MOBILE : [La QA mobile](#mobile) de votre récit, puis atelier : correctifs. --> |
+| *mer 9 déc*, cours 15.1 | [La QA mobile](#mobile) de votre récit, puis atelier : correctifs. |
 | *ven 11 déc*, cours 15.2 | Pendant les défenses, le cours sert à vos correctifs. |
 | *dim 13 déc, 23h59* | Les issues sont corrigées, ou justifiées. Le devoir Teams [« QA : mes preuves »](qa-correctifs.md#preuves) est remis. |
 
@@ -74,6 +70,26 @@ Suivez chaque scénario, dans votre navigateur et votre résolution. Un scénari
 
 Notes de cours sur le sujet : [l'accessibilité](../../qa/accessibilite.md), [optimiser les médias](../../qa/optimisation-medias.md).
 
+!!! warning "Au moins 3 issues, en plus de votre rapport"
+    Aucun site n'est parfait : si tout semble fonctionner, regardez plus attentivement. Une amélioration claire compte aussi, avec la gravité *Mineur*. Une issue doit être réelle et reproductible : une issue inventée ne compte pas.
+
+<a id="ou-chercher"></a>
+
+??? tip "Où chercher quand tout semble fonctionner"
+    | Où regarder | Ce qu'on trouve souvent |
+    |---|---|
+    | *Le texte* | Fautes, coquilles, majuscules incohérentes, un crédit de média manquant dans le README |
+    | *Un très grand écran* (le poste en plein écran) | Lignes de texte interminables, images étirées ou pixellisées, contenu collé d'un côté |
+    | *En redimensionnant la fenêtre* | Une animation qui part au mauvais moment, un élément qui déborde |
+    | *En remontant le récit* | Une animation qui ne se rejoue pas, ou se rejoue mal; une section épinglée qui saute |
+    | *En défilant vite, puis très lentement* | Un rythme trop rapide pour lire, une animation saccadée |
+    | *La console* (même sans erreur rouge) | Des avertissements jaunes, une image ou un favicon introuvable (404) |
+    | *L'onglet Réseau* | Une image de plus de 500 Ko, une image beaucoup plus grande que son affichage |
+    | *Le clavier* (++tab++) | Un focus invisible, un bouton impossible à atteindre |
+    | *Les images* | Un `alt` manquant ou vague (« image1 »), une image déformée ou floue |
+    | *Le contraste* | Du texte pâle sur une image chargée, difficile à lire |
+    | *L'onglet du navigateur* | Un titre de page générique (« Document »), aucun favicon |
+
 ## Votre rapport de tests { #rapport }
 
 C'est votre preuve que tout a été testé. Dans le dépôt de l'autre équipe, créez *une issue* nommée `Rapport de tests : Prénom`, et collez-y ce gabarit. Pour chaque scénario : ✅ s'il réussit, ou ❌ avec le numéro de l'issue du problème.
@@ -101,6 +117,13 @@ Navigateur et résolution : (ex. Chrome, plein écran / Firefox, 1280 × 720)
 ```
 
 Cochez chaque scénario une fois testé, par exemple : `- [x] S8 Mise en page : ❌ #4`.
+
+!!! tip "Un scénario échoue? Le va-et-vient"
+    1. Laissez votre rapport ouvert dans un onglet.
+    2. Dans un autre onglet, créez une nouvelle issue qui décrit le problème ([écrire une issue](#issue)).
+    3. Revenez à votre rapport : menu *…* en haut à droite de votre message, *Edit*. À côté du ❌, tapez `#` : GitHub propose la liste des issues. Choisissez la bonne, puis *Save*.
+
+    Le numéro devient un lien vers l'issue, avec son titre. Et dans l'issue, GitHub ajoute tout seul un renvoi vers votre rapport.
 
 <div class="grid grid-1-2">
   <img src="assets/qa-rapport-exemple.webp" alt="Une issue « Rapport de tests » sur GitHub : une liste de scénarios cochés, avec une coche verte pour ceux qui réussissent, et une croix rouge suivie du lien vers l'issue #1 pour la mise en page. Quatre pastilles numérotées." data-zoom-image>
@@ -179,8 +202,6 @@ Le testeur choisit la gravité dans son issue. L'équipe qui la reçoit s'en ser
   </table>
 </div>
 
-<!-- MOBILE : à décommenter au 15.1, SECTION :
-
 ## La QA mobile : votre propre récit { #mobile }
 
 *Cours 15.1, mer 9 déc.* Le responsive est exigé à la remise finale. Cette fois, vous testez *votre propre récit*, en ligne, sur mobile. Chacun teste *tout le récit*, pas seulement ses chapitres.
@@ -220,11 +241,13 @@ Appareil : (ex. iPhone 13, Safari / Edge, émulation Pixel 7)
 - [ ] M3 Épinglage :
 ```
 
+Cochez chaque scénario une fois testé : ✅ s'il réussit, ou ❌ avec le numéro de l'issue du problème, par exemple `- [x] M3 Épinglage : ❌ #31`. Même [va-et-vient](#rapport) que pour le rapport croisé.
+
+- *Au moins 2 issues*, en plus de votre rapport mobile ([où chercher](#ou-chercher)).
 - Une issue par problème, avec [le même gabarit](#issue) : le titre commence par le scénario (`M3 · Ch. 2 : ...`).
 - Deux labels sur chaque issue : sa gravité, et `mobile` ([créer les labels](qa-correctifs.md#labels)).
 - Corrigez comme les autres issues : voir [les correctifs](qa-correctifs.md).
 
--->
 
 ## La suite : les correctifs { #corriger }
 
