@@ -285,7 +285,7 @@ Une étape ratée se rattrape en partie : une **v2 complète** du storyboard (ve
 | ***ven. 27 nov.*** | ***Mini-jalon*** (formatif) : les composants Vue intégrés (*pull request* fusionnée), l'API testée (la donnée s'affiche dans la console). <br><br>Cours 13.2 : la *phase 2*{ .w5-phase .w5-phase-2 }, [en équipe](json-chapitres.md#ensemble), puis [chacun ses chapitres](json-chapitres.md#chacun-ses-chapitres). |
 | ~~ven. 20 nov.~~ ***mer. 2 déc.*** | ***Remise 4 : Bêta*** : un récit fonctionnel, pas fini. [*Phase 2*{ .w5-phase .w5-phase-2 } : intégration dynamique](arborescence-recit-defilant.md#phase-2) exigée, chapitres chargés depuis `data.json`. Médias finaux intégrés. Les deux composants Vue en place. Dataviz branchée : les vraies données de l'API s'affichent, sans animation pour l'instant. Au minimum, les animations du prototype (une par chapitre). Prête pour la QA. |
 | mer. 2 au mer. 9 déc. | Cours 14.1 à 15.1 : [Contrôle de la qualité](qa-recit.md) (issues GitHub) : vos issues écrites pour le ven. 4 déc., <!-- MOBILE : [la QA mobile](qa-recit.md#mobile) au 15.1, --> puis correctifs et [vos preuves](qa-correctifs.md#preuves) jusqu'au dim. 13 déc., 23h59. Cours 14.2 : [optimiser vos images](../../qa/optimisation-medias.md). |
-| mer. 9 déc. | Cours 15.1 : correctifs. Finition : l'animation de la dataviz, toutes vos autres animations. Déploiement final, préparation de la défense. |
+| mer. 9 déc. | Cours 15.1 : ***QA du responsive*** : chacun teste le récit de son équipe, sur mobile. Finalisez le responsive le plus possible *avant* ce cours. Puis correctifs. Finition : l'animation de la dataviz, toutes vos autres animations. Déploiement final, préparation de la défense. |
 | ***ven. 11 déc.*** | ***Défenses individuelles***, entrevue individuelle en privé avec prof. <br> <br>Cours 15.2 Correctifs et ajustements finaux. |
 | dim. 13 déc., 23h59 | Correctifs de la QA terminés. Devoir Teams [« QA : mes preuves »](qa-correctifs.md#preuves). |
 | ***jeu. 17 déc.*** | ***Remise 5 : la finale***. Présentations des projets d'équipe devant la classe. |
@@ -403,7 +403,7 @@ Une étape ratée se rattrape en partie : une **v2 complète** du storyboard (ve
 
 ### Remise 4: Bêta *mer 2 déc, début du cours 14.1* { #beta }
 
-???+ note "Les consignes pour Bêta"
+??? note "Les consignes pour Bêta"
 
     Un récit fonctionnel, pas fini : il doit être prêt pour le contrôle de la qualité croisé, qui commence le jour même.
 

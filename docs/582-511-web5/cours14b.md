@@ -90,6 +90,10 @@ Exigé à la remise finale : votre récit reste *lisible au complet* sans animat
   <span>L'utilisation de l'IA pour coder le projet Récit défilant est <strong>strictement interdite</strong>. Désactivez Copilot dans votre projet.</span>
 </div>
 
+### D'ici le mer 9 déc, cours 15.1
+
+- Finalisez le **responsive** de vos chapitres le plus possible : au 15.1, on lance la QA du responsive, sur mobile, sur votre propre récit.
+
 ### D'ici le dim 13 déc, 23h59
 
 - Les issues reçues sont **corrigées**, ou **justifiées** dans un commentaire.
