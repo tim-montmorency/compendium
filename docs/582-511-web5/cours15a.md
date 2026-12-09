@@ -7,8 +7,7 @@
 !!! warning "Obligatoire : le formulaire d'auto-évaluation, *avant de quitter la classe*"
     Remplissez le formulaire [Récit défilant : contribution et auto-évaluation](https://forms.cloud.microsoft/r/tfBh0i7RuY){ target="_blank" } aujourd'hui, pendant le cours. Votre défense individuelle de vendredi se base en partie sur vos réponses.
 
-    *Équipe de 3?* Remplissez plutôt le formulaire *Récit défilant : contribution et auto-évaluation (équipe de 3)* : lien à venir.
-    <!-- MM : remplacer « lien à venir » par le lien du formulaire dupliqué. -->
+    *Équipe de 3?* Remplissez plutôt le formulaire [Récit défilant : contribution et auto-évaluation (équipe de 3)](https://forms.cloud.microsoft/r/hvTxWfzC9d){ target="_blank" }.
 
 !!! danger "Défenses du ven 11 déc : à l'heure, sinon zéro"
     Vendredi, le jour de la [défense individuelle](projets/recit-defilant/index.md#defense), l'ordre de passage est pigé au hasard au début du cours. *À l'heure du début, la porte se ferme.* Pas là? C'est une absence à une évaluation : zéro à la défense. Aucun passe-droit.
@@ -59,10 +58,9 @@ Un rapport `Rapport mobile : Prénom` dans votre dépôt, et une issue par probl
 
 <span class="label-important">Obligatoire</span> Remplissez-le maintenant, seul, avant l'atelier : [Récit défilant : contribution et auto-évaluation](https://forms.cloud.microsoft/r/tfBh0i7RuY){ target="_blank" }. Vos réponses sont confidentielles.
 
-*Équipe de 3?* Remplissez plutôt le formulaire *Récit défilant : contribution et auto-évaluation (équipe de 3)* : lien à venir.
+*Équipe de 3?* Remplissez plutôt le formulaire [Récit défilant : contribution et auto-évaluation (équipe de 3)](https://forms.cloud.microsoft/r/hvTxWfzC9d){ target="_blank" }.
 
 Votre défense de vendredi se base en partie sur vos réponses : répondez honnêtement, et mettez de vrais liens comme preuves (commit, chapitre, issue).
-<!-- MM : équipe de 3, remplacer « lien à venir » (2 endroits ici, plus cours 15.2 et index.md#defense). -->
 
 ## :material-account-outline:  Atelier : corriger { #atelier }
 

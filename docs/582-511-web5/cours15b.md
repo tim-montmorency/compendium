@@ -26,7 +26,7 @@ Je vous appelle un à un, en privé, dans l'ordre pigé au hasard au début du c
 !!! warning "Le formulaire n'est pas rempli?"
     Il fallait le remplir au cours 15.1, avant de quitter la classe. Faites-le maintenant, avant votre tour : [Récit défilant : contribution et auto-évaluation](https://forms.cloud.microsoft/r/tfBh0i7RuY){ target="_blank" }
 
-    *Équipe de 3?* Remplissez plutôt le formulaire *Récit défilant : contribution et auto-évaluation (équipe de 3)* : lien à venir.
+    *Équipe de 3?* Remplissez plutôt le formulaire [Récit défilant : contribution et auto-évaluation (équipe de 3)](https://forms.cloud.microsoft/r/hvTxWfzC9d){ target="_blank" }.
 
 [:material-account-voice: La défense individuelle](projets/recit-defilant/index.md#defense){ .md-button } [:material-clipboard-text-outline: La grille d'évaluation](projets/recit-defilant/grille-evaluation.md#defense){ .md-button }
 

@@ -459,7 +459,7 @@ Une étape ratée se rattrape en partie : une **v2 complète** du storyboard (ve
     Comment vous préparer
     { .w5-groupe }
 
-    - [ ] *Au cours 15.1 (mer 9 déc), avant de quitter la classe* : remplissez le formulaire [Récit défilant : contribution et auto-évaluation](https://forms.cloud.microsoft/r/tfBh0i7RuY){ target="_blank" }. *Équipe de 3?* Remplissez plutôt le formulaire *Récit défilant : contribution et auto-évaluation (équipe de 3)* : lien à venir.
+    - [ ] *Au cours 15.1 (mer 9 déc), avant de quitter la classe* : remplissez le formulaire [Récit défilant : contribution et auto-évaluation](https://forms.cloud.microsoft/r/tfBh0i7RuY){ target="_blank" }. *Équipe de 3?* Remplissez plutôt le formulaire [Récit défilant : contribution et auto-évaluation (équipe de 3)](https://forms.cloud.microsoft/r/hvTxWfzC9d){ target="_blank" }.
     - [ ] Votre projet est à jour sur votre poste (pull) fusionné sur main, ouvert dans VS Code, et votre récit est ouvert en ligne.
     - [ ] Vous savez retrouver en quelques secondes le CSS et le JS de chacun de vos chapitres.
     - [ ] Vous avez relu votre code : chaque ligne de vos zones, vous pouvez l'expliquer dans vos mots.
