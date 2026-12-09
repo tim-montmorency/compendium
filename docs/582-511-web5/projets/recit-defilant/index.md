@@ -436,6 +436,9 @@ Une étape ratée se rattrape en partie : une **v2 complète** du storyboard (ve
 
     :material-account-outline: Individuel, en privé, environ 8 minutes et demie. Je vous appelle un à un, dans l'ordre pigé au hasard au début du cours; le reste du temps, vous finalisez vos correctifs.
 
+    !!! danger "Défenses du ven 11 déc : à l'heure, sinon zéro"
+        L'ordre de passage est pigé au hasard au début du cours. *À l'heure du début, la porte se ferme.* Pas là? *Retard? C'est une absence automatique l'évaluation : zéro à la défense*. Aucun passe-droit.
+
     Comment ça se déroule
     { .w5-groupe }
 
