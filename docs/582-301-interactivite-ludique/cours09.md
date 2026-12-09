@@ -49,28 +49,54 @@ Phase de test des jeux en classe. (Ne pas expliquer son jeu)
      Le script suivant vous permet, au chargement de la scène ou via une Action CES, d'activer ou désactiver la souris.
 
     1. Dans la **Hierarchy** : clic-droit **Create Empty**
-    1. Appliquer ce script sur l'objet :
+    1. Appliquer ce script sur l'objet (le nom du fichier doit être identique au nom de la classe : `MouseLock.cs`) :
 
     ```c# title="MouseLock.cs"
-    using UnityEngine;
+    using UnityEngine;
+    using UnityEngine.InputSystem;
 
-    public class MouseLock : MonoBehaviour
+    public class MouseLock : MonoBehaviour
     {
-       public bool locked = false;
+        public bool locked = false;
 
-       void Start()
-       {
-           SetLocked(locked);
-       }
+        void Start()
+        {
+            SetLocked(locked);
+        }
 
-       public void SetLocked(bool value)
-       {
-           locked = value;
-           Cursor.lockState = locked ? CursorLockMode.Locked : CursorLockMode.None;
-           Cursor.visible = !locked;
-       }
+        void Update()
+        {
+            // Build Web : si le blocage a été perdu ou refusé, un clic dans le jeu le redemande
+            if (locked && Time.timeScale > 0f && Cursor.lockState != CursorLockMode.Locked
+                && Mouse.current != null && Mouse.current.leftButton.wasPressedThisFrame)
+            {
+                Cursor.lockState = CursorLockMode.Locked;
+                Cursor.visible = false;
+            }
+        }
+
+        public void SetLocked(bool value)
+        {
+            locked = value;
+            Cursor.lockState = locked ? CursorLockMode.Locked : CursorLockMode.None;
+            Cursor.visible = !locked;
+        }
     }
     ```
+
+    !!! warning "Build Web"
+
+        Le navigateur accepte de bloquer la souris seulement juste après un clic du joueur.
+        Si la scène se charge quelques secondes après le clic sur « Jouer », la demande est refusée :
+        le script redemande alors le blocage au prochain clic dans le jeu.
+        Pour un blocage immédiat, bloquer la souris directement dans la fonction du bouton « Jouer » :
+
+        ```c#
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
+        ```
+
+        Dans le navigateur, le premier Échap débloque la souris et n'est pas transmis au jeu : il faut appuyer une deuxième fois pour ouvrir le menu de pause. C'est normal.
 
 ??? quote "Déclencher une action, avant, pendant ou après une animation"
 
@@ -81,17 +107,17 @@ Phase de test des jeux en classe. (Ne pas expliquer son jeu)
     1. Placer le script suivant sur le _GameObject_ animé
 
       ```c# title="AnimationEventRelay.cs"
-      using UnityEngine;
-      using UnityEngine.Events;
+      using UnityEngine;
+      using UnityEngine.Events;
 
-      public class AnimationEventRelay : MonoBehaviour
+      public class AnimationEventRelay : MonoBehaviour
       {
-         public UnityEvent onAnimationEvent;
+         public UnityEvent onAnimationEvent;
 
-         public void Trigger()
-         {
-             onAnimationEvent.Invoke();
-         }
+         public void Trigger()
+         {
+             onAnimationEvent.Invoke();
+         }
       }
       ```
       
