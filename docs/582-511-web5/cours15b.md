@@ -54,5 +54,6 @@ Pendant les défenses, vous finalisez vos correctifs.
 ### Jeu 17 déc, cours 15.3
 
 - *Remise finale* et présentations des projets devant la classe.
+- Préparez-vous pour la [remise et la présentation finale](projets/recit-defilant/index.md#remise-finale).
 
 [Voir le calendrier](projets/recit-defilant/index.md#calendrier)

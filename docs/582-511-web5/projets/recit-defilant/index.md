@@ -509,4 +509,4 @@ Une étape ratée se rattrape en partie : une **v2 complète** du storyboard (ve
 
 ??? note "Les consignes pour Remise finale"
 
-    À venir.
+    Consignes complètes à venir d'ici le 14 déc. ou avant.

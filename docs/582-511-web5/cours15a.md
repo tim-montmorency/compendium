@@ -97,4 +97,8 @@ Votre défense de vendredi se base en partie sur vos réponses : répondez honn�
 - Les issues sont *corrigées*, ou *justifiées* dans un commentaire.
 - Le devoir Teams « QA : mes preuves » est remis : vos liens ([voir les consignes](projets/recit-defilant/qa-correctifs.md#preuves)).
 
+### D'ici le jeu 17 déc, cours 15.3
+
+- Préparez-vous pour la [remise et la présentation finale](projets/recit-defilant/index.md#remise-finale).
+
 [Voir le calendrier](projets/recit-defilant/index.md#calendrier)
