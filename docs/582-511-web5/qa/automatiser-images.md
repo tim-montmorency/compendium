@@ -3,186 +3,101 @@
 <div class="essentiel" markdown>
 <p class="essentiel__titre">L'essentiel en 3 points</p>
 
-1. *Facultatif* : un script convertit vos *JPG et PNG* en WebP, avec une seule commande. Il peut aussi réduire leur largeur, à 2000px par défaut. Vos SVG et GIF gardent leur format.
+1. *Facultatif* : un script convertit vos *JPG et PNG* en WebP, avec une seule commande. Vos SVG et GIF gardent leur format.
 2. Vos *originaux* restent sur votre poste, dans `src-images/`. Seules les images *optimisées* vont dans Git.
 3. On mesure le poids *avant*, on lance le script, puis on mesure *après* : c'est votre preuve.
 
 </div>
 
-
-## Un script que je vous fourni { #script }
-
-Un module node.js que je vous fourni pour automatiser la compression de toutes vos images en 2 lignes de commandes.
-
 [:material-download: Télécharger le script fourni (.zip)](demo-optimiser-images.zip){ .md-button .md-button--primary }
 
-### Deux commandes, au choix { #commandes }
+## Deux commandes, au choix { #commandes }
 
-| Commande | Ce qu'elle fait | Pour qui |
-|---|---|---|
-| `npm run images` | Convertit en WebP. *Les tailles ne changent pas.* | Tout le monde, sans risque : vos spritesheets et vos grands arrière-plans restent intacts. |
-| `npm run images-reduire` | Convertit en WebP, *et* réduit à 2000px de large les images plus larges. | Ceux qui ont de grandes photos, sans spritesheet ni grand arrière-plan qui défile dans `src-images/`. |
-
-!!! tip "Une autre largeur que 2000px?"
-    En haut de `optimiser-images.js`, changez le nombre de `MAX_WIDTH`, puis relancez `npm run images-reduire` :
-
-    ```js
-    const MAX_WIDTH = 2000; // largeur maximale, en pixels : modifiable
-    ```
-
-!!! warning "Avec `images-reduire`, gardez hors de `src-images/` ce qui doit garder sa taille"
-    Une spritesheet ou une grande image qui défile, plus large que 2000px, doit garder sa taille. Laissez-la *hors de `src-images/`* : elle reste telle quelle dans `assets/images/`. Ou utilisez simplement `npm run images`.
-
-## Les étapes en bref { #etapes }
-
-1. [Mesurer le poids avant](optimisation-medias.md#mesurer), dans l'onglet Réseau.
-2. [Installer](#installer) le script, une seule fois par personne.
-3. [Lancer](#utiliser) `npm run images` ou `npm run images-reduire`.
-4. [Mesurer après, et le documenter](optimisation-medias.md#documenter).
-
-## Ce qu'il y a dans le zip { #fichiers }
-
-[:material-download: Télécharger le script fourni (.zip)](demo-optimiser-images.zip){ .md-button .md-button--primary }
-
-| Fichier | À quoi il sert |
+| Commande | Ce qu'elle fait |
 |---|---|
-| `package.json` | La fiche du projet pour *npm* : l'outil à installer et la commande à lancer. |
-| `optimiser-images.js` | Le script lui-même, en JavaScript. Il tourne dans *Node*, pas dans le navigateur. |
-| `.gitignore` | La liste de ce que Git doit ignorer. |
-| `README.md` | Un résumé des étapes. Inutile de le copier dans votre dépôt. |
+| `npm run images` | Convertit en WebP. *Les tailles ne changent pas.* Le choix sûr. |
+| `npm run images-reduire` | Convertit en WebP, *et* réduit à 2000px de large les images plus larges. |
 
-### `package.json` : la fiche du projet { #package-json }
+- Une *spritesheet* (son nom contient `sprite`) garde toujours sa taille.
+- Une grande image qui défile, plus large que 2000px? Utilisez `npm run images`, ou gardez-la hors de `src-images/`.
+- Une autre largeur? En haut de `optimiser-images.js`, changez `MAX_WIDTH`.
 
-*npm* (Node Package Manager) installe des outils écrits par d'autres. `package.json` lui dit lesquels, et quelles commandes votre projet offre.
+## Installer, une fois par personne { #installer }
 
-```json
-{
-  "name": "recit-defilant",
-  "private": true,
-  "scripts": {
-    "images": "node optimiser-images.js",
-    "images-reduire": "node optimiser-images.js --reduire"
-  },
-  "devDependencies": {
-    "sharp": "0.35.5"
-  }
-}
-```
+<a id="git-bash"></a>
 
-- `scripts` : des raccourcis. `npm run images` lance `node optimiser-images.js`. `npm run images-reduire` lance le même script, avec l'option `--reduire`.
-- `devDependencies` : les outils de *développement*. Ici, [sharp](https://sharp.pixelplumbing.com/){ target="_blank" }, la librairie qui convertit les images. Le visiteur de votre récit ne la télécharge jamais.
+!!! warning "Le terminal : Git Bash, pas PowerShell"
+    Au collège, `npm` est bloqué dans PowerShell, le terminal ouvert par défaut. Utilisez *Git Bash*.
 
-### `node_modules/` : ce que `npm install` crée { #node-modules }
+<div class="grid grid-1-2">
+  <img src="assets/terminal-git-bash.webp" alt="Le menu de la flèche à côté du +, dans le terminal de VS Code : PowerShell, Git Bash, puis Sélectionner le profil par défaut. En bas à droite, le terminal actif indique bash." data-zoom-image>
+  <div>
+    <p>Dans le panneau du terminal, cliquez sur la flèche à côté du <strong>+</strong> :</p>
+    <ul>
+      <li><em>Une fois</em> : choisissez <em>Git Bash</em>.</li>
+      <li><em>Par défaut, pour toujours</em> : choisissez <em>Sélectionner le profil par défaut</em>, puis <em>Git Bash</em>. Fermez le terminal (la poubelle) et rouvrez-en un.</li>
+      <li>À droite du panneau, le terminal doit dire <em>bash</em>, pas <em>powershell</em>.</li>
+    </ul>
+  </div>
+</div>
 
-`npm install` lit `package.json`, télécharge sharp et le range dans un dossier `node_modules/`, à la racine. Ce dossier est lourd (des milliers de fichiers) et se recrée en une commande : il ne va *jamais* dans Git.
-
-### `.gitignore` : ce que Git ignore { #gitignore }
-
-Un fichier texte, à la racine du dépôt. Chaque ligne nomme un fichier ou un dossier que Git ne suivra pas : il n'apparaît plus dans GitHub Desktop, et il ne sera jamais publié.
-
-```
-node_modules/
-src-images/
-```
-
-- `node_modules/` : trop lourd, et chacun le recrée avec `npm install`.
-- `src-images/` : vos originaux, souvent lourds. Seules les versions optimisées sont publiées.
-
-!!! warning "Vous avez déjà un `.gitignore`?"
-    Ne le remplacez pas : ouvrez-le, et ajoutez-y seulement ces 2 lignes.
-
-### `optimiser-images.js` : ce que fait le script { #script }
-
-| Image | Format | Taille |
-|---|---|---|
-| *JPG, PNG, WebP* | Convertie en WebP, qualité 80 | Avec `images` : garde sa taille. Avec `images-reduire` : plus large que 2000px, elle est réduite à 2000px de large; la hauteur suit, en proportion, rien n'est déformé ni recadré. Plus petite, elle garde sa taille. |
-| *Spritesheet* (son nom contient `sprite`) | Convertie en WebP, qualité 80 | Garde toujours sa taille exacte, même avec `images-reduire`. |
-| *SVG et GIF* | Gardent leur format | Copiés tels quels, sans changement. |
-
-Les sous-dossiers sont conservés : `src-images/ch-01/` devient `assets/images/ch-01/`.
-
-## Installer, une seule fois par personne { #installer }
-
-1. Dézippez, puis copiez `package.json`, `optimiser-images.js` et `.gitignore` à la racine de votre dépôt, à côté de `index.html`.
-2. Ouvrez le terminal de VS Code (menu *Terminal*, *New Terminal*), puis tapez `npm install`.
-3. Faites un commit des 3 fichiers. Votre coéquipier fait un *pull*, puis son propre `npm install`.
-
-!!! question "Pourquoi chacun fait son `npm install`?"
-    Chacun optimise *les images de ses chapitres*. Or ni vos originaux (`src-images/`) ni l'outil de conversion (`node_modules/`) ne passent par Git : votre coéquipier reçoit vos images déjà optimisées, mais pour convertir les siennes, il lui faut l'outil sur son poste.
+1. Copiez `package.json`, `optimiser-images.js` et `.gitignore` à la racine de votre dépôt, à côté d'`index.html`. Vous avez déjà un `.gitignore`? Ajoutez-y seulement les 2 lignes qui se trouvent dans la gitignore fourni.
+2. Dans le terminal de VS Code, *en Git Bash* ([voir ci-dessus](#git-bash)) : `npm install`.
+3. Commit des 3 fichiers. Votre coéquipier fait un *pull*, puis son propre `npm install`.
 
 ## Lancer le script { #utiliser }
 
 Chacun optimise les images de *ses* chapitres seulement.
 
-!!! warning "Dans `src-images/` : seulement les images de vos chapitres"
-    À l'étape 1, après la copie, supprimez les dossiers des chapitres de votre coéquipier. Les images communes à plusieurs chapitres : entendez-vous sur qui s'en occupe.
+1. Créez votre dossier d'originaux :
+   
+  - copiez `assets/images/`, renommez la copie `src-images/` et placez-la *à la racine* du dépôt;
+  - *dans `src-images/` seulement*, supprimez les dossiers des chapitres de votre coéquipier. Il reste vos originaux à vous.
+  - *Ne touchez pas à `assets/images/`* : il garde les images de *tous* les chapitres, celles que le récit affiche.
 
-1. Copiez votre dossier `assets/images/`, renommez la copie `src-images/`, puis *déplacez-la à la racine* du dépôt, à côté d'`index.html` :
+  ```
+  mon-recit/
+      assets/images/   <- tous les chapitres : les images publiées
+          ch-01/ ch-02/ ch-03/ ch-04/ ch-05/ ch-06/
 
-    ```
-    mon-recit/
-      assets/
-        images/        <- les images optimisées, publiées
-      css/
-      data/
-      js/
-      src-images/      <- vos originaux, ici : pas dans assets/
+      src-images/      <- vos chapitres seulement : vos originaux
+          ch-01/ ch-02/ ch-05/
+
       index.html
-      optimiser-images.js
-      package.json
-    ```
+  ```
 
-    Par exemple, si vos chapitres sont le 1 et le 2 :
-
-    ```
-    src-images/
-      ch-01/
-        foret.jpg
-        loup-sprite.png
-      ch-02/
-        maison.png
-    ```
-
-2. Dans le terminal : `npm run images`, ou `npm run images-reduire` ([laquelle?](#commandes)). Chaque ligne affiche le poids avant et après :
-
-    ```
-    optimisé   ch-01/foret.jpg 4210 Ko -> 312 Ko
-    ```
-
-3. Dans le code de *vos* chapitres (`data.json`, CSS, JS), remplacez `.jpg` et `.png` par `.webp` : [rechercher et remplacer, d'un coup](#remplacer).
-4. Rechargez votre récit *en vidant le cache* (++ctrl+shift+r++), puis révisez chaque image de vos chapitres : rien de flou, pas de taches autour des contours, la transparence est conservée, les spritesheets s'animent sans décalage. Une image trop compressée? Ouvrez `optimiser-images.js`, montez `QUALITY` à `90`, puis relancez la même commande.
-5. Supprimez les anciens `.jpg` et `.png` de vos chapitres dans `assets/images/` : vos originaux restent dans `src-images/`. Puis faites un commit.
-
-Une nouvelle image? Déposez l'original dans `src-images/`, puis relancez la même commande.
+2. Dans le terminal Git Bash : `npm run images` (ou `npm run images-reduire` si vous souhaitez à la fois convertir en webp et réduire à max 2000px). Dans la console, chaque ligne affiche le poids avant et après.
+3. Dans le code de vos chapitres (json ou autre), remplacez `.jpg` et `.png` par `.webp` : [ tout modifier d'un coup](#remplacer).
+4. Rechargez sans cache (++ctrl+shift+r++) et vérifiez chaque image : nette, transparence conservée, spritesheet qui s'anime bien. Trop compressée? Montez `QUALITY` à `90` dans le script, puis relancez.
+5. Supprimez les anciens `.jpg` et `.png` de vos chapitres dans `assets/images/`, puis commit.
 
 ### Remplacer les extensions d'un coup { #remplacer }
 
-Pas besoin de les changer une à une : VS Code remplace toutes les extensions d'un fichier en une fois.
+Dans VS Code, ouvrez le fichier (CSS, JS ou `data.json`), puis ++ctrl+h++. Activez les expressions régulières (`.*`), et :
 
-1. Ouvrez le fichier : votre CSS de chapitre, votre JS de chapitre, ou `data.json`.
-2. ++ctrl+h++ : la barre *Rechercher et remplacer* s'ouvre.
-3. Activez les *expressions régulières* : l'icône `.*`, à droite du champ de recherche.
-4. Rechercher : `\.(jpe?g|png)\b`. Remplacer : `.webp`.
-5. Vérifiez le nombre de résultats, puis *Tout remplacer* (++ctrl+alt+enter++).
+- Rechercher : `\.(jpe?g|png)\b`
+- Remplacer : `.webp`
 
 !!! warning "Dans `data.json` : seulement vos chapitres"
-    `data.json` contient aussi les chapitres de votre coéquipier. Sélectionnez d'abord le bloc de *vos* chapitres, puis activez *Rechercher dans la sélection* (l'icône :material-format-align-justify:, ou ++alt+l++) : le remplacement reste dans votre sélection.
-
-!!! warning "Une image gardée hors de `src-images/`?"
-    Elle est encore en `.jpg` ou `.png` : son extension ne doit pas changer. Dans ce cas, remplacez un par un avec ++ctrl+shift+1++, et sautez-la.
+    Sélectionnez d'abord le bloc de vos chapitres, puis activez *Rechercher dans la sélection* (++alt+l++).
 
 ## Problèmes fréquents { #problemes }
 
-| Message ou symptôme | Cause | Solution |
-|---|---|---|
-| `npm` n'est pas reconnu | Node n'est pas installé, ou VS Code était ouvert pendant l'installation | Vérifiez avec `node -v`. Fermez et rouvrez VS Code. |
-| `ERREUR` devant une image | Image trop grande pour le WebP (plus de 16 383px de côté), ou fichier abîmé | Sortez-la de `src-images/` et optimisez-la à la main. Les autres images sont quand même converties. |
-| `Cannot find module 'sharp'` | `npm install` n'a pas été fait sur ce poste | Lancez `npm install`. |
-| `Dossier src-images/ introuvable` | Le dossier est dans `assets/`, ou il est mal nommé | Déplacez-le à la racine, à côté d'`index.html`, avec ce nom exact. |
-| Le récit affiche encore les anciennes images | Le code pointe encore vers `.jpg` ou `.png` | Remplacez les extensions, puis rechargez sans cache (++ctrl+shift+r++). |
+| Symptôme | Solution |
+|---|---|
+| `npm.ps1 cannot be loaded`, ou « l'exécution de scripts est désactivée » | Vous êtes dans PowerShell : ouvrez [Git Bash](#git-bash). |
+| `npm` n'est pas reconnu | Vérifiez Node avec `node -v`, puis fermez et rouvrez VS Code. |
+| `Cannot find module 'sharp'` | Lancez `npm install` sur ce poste. |
+| `Dossier src-images/ introuvable` | Déplacez-le à la racine, à côté d'`index.html`. |
+| `ERREUR` devant une image | Image trop grande (plus de 16 383px) ou abîmée : optimisez-la à la main. |
+| Les anciennes images s'affichent encore | Remplacez les extensions, puis rechargez sans cache. |
 
-## Références
+??? info "Pour les curieux : ce que contient le zip"
+    | Fichier | À quoi il sert |
+    |---|---|
+    | `package.json` | Dit à *npm* quel outil installer ([sharp](https://sharp.pixelplumbing.com/){ target="_blank" }) et définit les 2 commandes. |
+    | `optimiser-images.js` | Le script. Il tourne dans *Node*, pas dans le navigateur. |
+    | `.gitignore` | Exclut de Git `node_modules/` (l'outil, lourd, recréé par `npm install`) et `src-images/` (vos originaux). |
+    | `README.md` | Un résumé des étapes, inutile dans votre dépôt. |
 
-- [sharp : la documentation](https://sharp.pixelplumbing.com/){ target="_blank" }
-- [npm : à propos de package.json](https://docs.npmjs.com/cli/configuring-npm/package-json){ target="_blank" }
-- [Git : le fichier .gitignore](https://git-scm.com/docs/gitignore/fr){ target="_blank" }
+    Pourquoi chacun fait son `npm install`? Ni l'outil (`node_modules/`) ni les originaux (`src-images/`) ne passent par Git : pour convertir ses images, chacun a besoin de l'outil sur son poste.

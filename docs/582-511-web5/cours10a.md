@@ -57,7 +57,7 @@ Le piège commun aux deux : `overflow: hidden` fige une animation au défilement
 2. (5 min) Ouvrir 1 ou 2 dépôts Classroom 50, avec l'accord de l'étudiant, et les tester devant la classe avec la grille : redimensionner, survol, mouvement réduit émulé, Firefox. On teste le résultat, on ne lit pas le code.
 3. (3 min) Les deux pièges qui reviennent : overflow hidden au lieu de clip, et le raccourci animation écrit après animation-timeline (il la remet à auto).
 4. (1 min) Consigne : corriger avec la grille et les indices, push d'ici le cours 11.1.
-La solution complète reste dans mm-only_solution.md : à publier plus tard, ou pas. -->
+La solution complète reste dans solution_mm-only.md : à publier plus tard, ou pas. -->
 
 ## 2. :material-scale-balance:  Pourquoi GSAP?
 
