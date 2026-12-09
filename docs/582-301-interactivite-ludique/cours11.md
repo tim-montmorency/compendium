@@ -90,6 +90,7 @@ Pour la remise finale, deux _builds_ seront demandés : **Windows** et **Web**.
 ![](./assets/img/player-settings-web-res-presentation.png){data-zoom-image .w-50}
 
 - Résolution = `1280` × `720` (doit être la même chose que sur itch.io)
+- WebGL Template = "Default" (ça permet d'avoir une option fullscreen)
 
 #### _Splash Image_
 
