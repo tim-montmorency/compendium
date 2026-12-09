@@ -309,6 +309,7 @@ nav:
       - Projets:
         - Récit défilant:
             - Consignes complètes: 582-511-web5/projets/recit-defilant/index.md
+            - Grille d'évaluation en détail: 582-511-web5/projets/recit-defilant/grille-evaluation.md
             - Le plan global du projet: 582-511-web5/projets/recit-defilant/schema-du-recit.md
             - Cahier de charges et storyboard: 582-511-web5/projets/recit-defilant/cahier-de-charges.md 
             - Exemples et inspirations: 582-511-web5/projets/recit-defilant/inspirations.md
@@ -411,6 +412,7 @@ nav:
           - "Vue: Collection de films": 582-511-web5/exercices/ex-vue-films/index.md
           - "Vue: Cheese Kanye says": 582-511-web5/exercices/ex-vue-kanye/index.md
           - "Creuser un json: où se cache la donnée?": 582-511-web5/exercices/ex-ou-se-cache/index.md
+      - Cours 15.1: 582-511-web5/cours14a.md
       - Cours 14.2: 582-511-web5/cours14b.md
       - Cours 14.1: 582-511-web5/cours14a.md
       - Cours 13.2: 582-511-web5/cours13b.md

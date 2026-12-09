@@ -249,6 +249,8 @@ Le cahier de charges et le storyboard sont **notés dans leur version finale**, 
 
 La [créativité](#creativite) compte dans deux volets : la **planification** (votre concept, votre angle) et le **produit final** (sa réalisation).
 
+[:material-clipboard-text-outline: La grille d'évaluation](grille-evaluation.md){ .md-button .md-button--primary }
+
 ### Le respect des échéances { #echeances }
 
 À chaque remise du projet (cahier de charges et storyboard, storyboard v2, point de contrôle, prototype, bêta), votre équipe obtient l'un de ces 4 niveaux :
@@ -430,13 +432,44 @@ Une étape ratée se rattrape en partie : une **v2 complète** du storyboard (ve
 
 ### Défense individuelle *ven 11 déc, cours 15.2* { #defense }
 
-+??? note "Les consignes pour Défense individuelle"
+???+ note "Les consignes pour Défense individuelle"
 
-    À venir.
+    :material-account-outline: Individuel, en privé, environ 8 minutes et demie. Je vous appelle un à un, dans l'ordre pigé au hasard au début du cours; le reste du temps, vous finalisez vos correctifs.
+
+    Comment ça se déroule
+    { .w5-groupe }
+
+    1. *Le code* (5 min) : vous pigez 2 demandes sur *vos* zones (vos chapitres, votre média animable, votre composant Vue) :
+
+        - *montrer et expliquer* : par exemple, « Où est créée l'animation signature de votre chapitre? Qu'est-ce qui la déclenche? »;
+        - *modifier en CSS, en JS ou dans `data.json`* : par exemple, « Ralentissez votre animation CSS » ou « Faites démarrer votre animation plus tôt dans le défilement ».
+
+    2. *La traçabilité* (1 min) : vous retrouvez dans l'historique le commit qui corrige une issue de votre QA.
+    3. *Votre auto-évaluation* (2 min 30) : on part de vos réponses au formulaire, rempli au cours 15.1. Quelques exemples :
+
+        - « Montrez-moi ce qui prouve le niveau que vous vous êtes donné. »
+        - « Discutons d'une difficulté de votre journal, et de comment vous l'avez réglée. »
+        - « Parlez-moi de ce que vous feriez autrement. »
+
+    Copilot fermé, et aucune recherche web (Google, MDN, IA) : seulement votre code, votre récit en ligne et votre dépôt GitHub. C'est *votre* code dont *vous seul* êtes le propriétaire et que vous expliquez.
+
+    Comment vous préparer
+    { .w5-groupe }
+
+    - [ ] *Au cours 15.1 (mer 9 déc), avant de quitter la classe* : remplissez le formulaire [Récit défilant : contribution et auto-évaluation](https://forms.cloud.microsoft/r/tfBh0i7RuY){ target="_blank" }. *Équipe de 3?* Remplissez plutôt le formulaire *Récit défilant : contribution et auto-évaluation (équipe de 3)* : lien à venir.
+    - [ ] Votre projet est à jour sur votre poste (pull) fusionné sur main, ouvert dans VS Code, et votre récit est ouvert en ligne.
+    - [ ] Vous savez retrouver en quelques secondes le CSS et le JS de chacun de vos chapitres.
+    - [ ] Vous avez relu votre code : chaque ligne de vos zones, vous pouvez l'expliquer dans vos mots.
+    - [ ] Vous avez fait au moins un essai : modifier une durée, un `start` de ScrollTrigger, un texte dans `data.json`, puis recharger.
+    - [ ] Vous avez relu votre journal de bord et vos réponses au formulaire d'auto-évaluation.
+    - [ ] Vous savez où sont vos issues fermées et leurs commits `Corrigé #N`.
+    - [ ] Quand la personne avant vous commence, vous préparez votre poste. Pas prêt quand j'arrive? Vous passez à la fin de la liste.
+
+    [:material-clipboard-text-outline: La grille d'évaluation](grille-evaluation.md#defense){ .md-button }
 
 ### Remise : QA et correctifs *dim 13 déc, 23h59* { #remise-qa }
 
-+??? note "Les consignes pour QA et correctifs"
+???+ note "Les consignes pour QA et correctifs"
 
     :material-account-outline: Chaque personne, dans le devoir Teams « QA : mes preuves »
     { .w5-groupe }
@@ -456,7 +489,7 @@ Une étape ratée se rattrape en partie : une **v2 complète** du storyboard (ve
     *Vos correctifs*, dans le dépôt de votre équipe :
 
     - [ ] Les issues de vos chapitres, et votre part des issues communes, vous sont assignées (*Assignees*).
-    - [ ] Un commit par issue, qui commence par `Corrige #` et le numéro de l'issue, fusionné dans `main` et vérifié en ligne.
+    - [ ] Un commit par issue, qui commence par `Corrigé #` et le numéro de l'issue, fusionné dans `main` et vérifié en ligne.
     - [ ] Chaque issue est fermée avec un commentaire : ce qui a été fait, et comment vous l'avez vérifié en ligne. Pas corrigée? Un commentaire qui explique pourquoi.
 
     *La remise*, dans le devoir Teams « QA : mes preuves » : 3 liens, ajoutés un à un (*Ajouter un travail*, *Lien*), dans cet ordre :
@@ -467,7 +500,7 @@ Une étape ratée se rattrape en partie : une **v2 complète** du storyboard (ve
 
     Un correctif fait après le 13 décembre ne compte plus pour le contrôle de la qualité, mais il compte toujours dans le produit final du 17 décembre.
 
-    [:material-clipboard-check-multiple: Le contrôle de la qualité](qa-recit.md){ .md-button } [:material-wrench-outline: Les correctifs](qa-correctifs.md){ .md-button }
+    [:material-clipboard-check-multiple: Le contrôle de la qualité](qa-recit.md){ .md-button } [:material-wrench-outline: Les correctifs](qa-correctifs.md){ .md-button } [:material-clipboard-text-outline: La grille d'évaluation](grille-evaluation.md#qa){ .md-button }
 
 ### Remise 5 : la finale *jeu 17 déc, cours 15.3* { #remise-finale }
 

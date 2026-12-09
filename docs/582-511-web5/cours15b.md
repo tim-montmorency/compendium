@@ -8,36 +8,34 @@
   <span>L'utilisation de l'IA pour coder le projet Récit défilant est <strong>strictement interdite</strong>. Désactivez Copilot dans votre projet.</span>
 </div>
 
+!!! danger "Défenses : à l'heure, sinon zéro"
+    L'ordre de passage est pigé au hasard au début du cours. *À l'heure du début, la porte se ferme.* Pas là? C'est une absence à une évaluation : zéro à la défense. Aucun passe-droit.
+
 ## Aujourd'hui
 
-- [ ] Contribution et auto-évaluation : le formulaire
 - [ ] Défenses individuelles, en privé
 - [ ] Atelier : corriger
 
-## :material-form-select:  Contribution et auto-évaluation *15 min* { #formulaire }
-
-:material-account-outline: Seul, au début du cours. Vos réponses sont confidentielles : seule votre enseignante les lit.
-
-- *La contribution* : la vôtre et celle de votre coéquipier.
-- *Votre auto-évaluation* : votre niveau, avec un lien qui le prouve.
-
-Le formulaire : [Récit défilant : contribution et auto-évaluation](https://forms.cloud.microsoft/r/tfBh0i7RuY){ target="_blank" }
-<!-- MM : équipe de 3, ajouter le lien du formulaire dupliqué. -->
-
 ## :material-account-voice:  Défenses individuelles { #defense }
 
-Je vous appelle un à un, en privé. Vous montrez, expliquez et modifiez en direct le code de *vos* zones.
+Je vous appelle un à un, en privé, dans l'ordre pigé au hasard au début du cours : environ 8 minutes et demie chacun. Vous montrez, expliquez et modifiez en direct le code de *vos* zones.
 
-Votre journal de bord et le lien de votre auto-évaluation peuvent servir pendant l'échange : gardez-les ouverts.
+- *Quand la personne avant vous commence*, préparez votre poste : projet ouvert dans VS Code, récit en ligne, GitHub ouvert. Pas prêt quand j'arrive? Vous passez à la fin de la liste.
+- Gardez ouverts votre journal de bord et vos réponses au formulaire.
 
-[:material-account-voice: La défense individuelle](projets/recit-defilant/index.md#defense){ .md-button }
+!!! warning "Le formulaire n'est pas rempli?"
+    Il fallait le remplir au cours 15.1, avant de quitter la classe. Faites-le maintenant, avant votre tour : [Récit défilant : contribution et auto-évaluation](https://forms.cloud.microsoft/r/tfBh0i7RuY){ target="_blank" }
+
+    *Équipe de 3?* Remplissez plutôt le formulaire *Récit défilant : contribution et auto-évaluation (équipe de 3)* : lien à venir.
+
+[:material-account-voice: La défense individuelle](projets/recit-defilant/index.md#defense){ .md-button } [:material-clipboard-text-outline: La grille d'évaluation](projets/recit-defilant/grille-evaluation.md#defense){ .md-button }
 
 ## :material-account-outline:  Atelier : corriger { #atelier }
 
 Pendant les défenses, vous finalisez vos correctifs.
 
-!!! danger "Un correctif = un commit = `Corrige #N`"
-    Un commit par issue, qui commence par `Corrige #` et le numéro de l'issue. Sans ça, le commit n'apparaît pas dans l'issue : pour moi, le correctif n'existe pas.
+!!! danger "Un correctif = un commit = `Corrigé #N`"
+    Un commit par issue, qui commence par `Corrigé #` et le numéro de l'issue. Sans ça, le commit n'apparaît pas dans l'issue : pour moi, le correctif n'existe pas.
 
 [:material-wrench-outline: Les correctifs](projets/recit-defilant/qa-correctifs.md){ .md-button }
 

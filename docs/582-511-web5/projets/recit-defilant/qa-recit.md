@@ -243,8 +243,8 @@ Appareil : (ex. iPhone 13, Safari / Edge, émulation Pixel 7)
 
 Cochez chaque scénario une fois testé : ✅ s'il réussit, ou ❌ avec le numéro de l'issue du problème, par exemple `- [x] M3 Épinglage : ❌ #31`. Même [va-et-vient](#rapport) que pour le rapport croisé.
 
-- *Au moins 2 issues*, en plus de votre rapport mobile ([où chercher](#ou-chercher)).
-- Une issue par problème, avec [le même gabarit](#issue) : le titre commence par le scénario (`M3 · Ch. 2 : ...`).
+- *Au moins 2 issues*, en plus de votre rapport mobile `Rapport mobile : Prénom` ([où chercher si tous les scénarios passent les tests](#ou-chercher)).
+- Une issue par problème, avec [le même gabarit](#issue) : le titre commence par le scénario <br>(`S2 Navigation au doigt du chapitre 6 : ...`).
 - Deux labels sur chaque issue : sa gravité, et `mobile` ([créer les labels](qa-correctifs.md#labels)).
 - Corrigez comme les autres issues : voir [les correctifs](qa-correctifs.md).
 

@@ -182,12 +182,12 @@ Zone : ce qui a changé, à l'impératif
 | Les données | `Données : remplit les chapitres 3 et 4 dans data.json` |
 | La structure commune | `Commun : ajuste la grille de la page` |
 | La documentation | `Docs : complète le cahier de charges, section 4` |
-| Un correctif de la QA | `Corrige #12 : le menu mobile ne se ferme pas` |
+| Un correctif de la QA | `Corrigé #12 : le menu mobile ne se ferme pas` |
 
 Comme au portfolio : en français, à l'impératif, précis. Jamais `update`, `fix` ou `wip`. La zone au début permet de retrouver en un coup d'œil, dans l'historique, le travail de chacun.
 
-!!! info "`Corrige #12`"
-    Au contrôle de la qualité croisé, les problèmes seront notés dans des *issues* GitHub, numérotées. Un *commit* qui commence par `Corrige #12` est relié automatiquement à l'*issue* no 12. On y reviendra en novembre.
+!!! info "`Corrigé #12`"
+    Au contrôle de la qualité croisé, les problèmes seront notés dans des *issues* GitHub, numérotées. Un *commit* qui commence par `Corrigé #12` est relié automatiquement à l'*issue* no 12. On y reviendra en novembre.
 
 ## Pour pratiquer
 

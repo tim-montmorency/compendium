@@ -74,10 +74,10 @@ Exigé à la remise finale : votre récit reste *lisible au complet* sans animat
 
 ## :material-account-outline:  Atelier : corriger { #atelier }
 
-!!! danger "Un correctif = un commit = `Corrige #N`"
-    Un commit par issue, qui commence par `Corrige #` et le numéro de l'issue. Sans ça, le commit n'apparaît pas dans l'issue : pour moi, le correctif n'existe pas.
+!!! danger "Un correctif = un commit = `Corrigé #N`"
+    Un commit par issue, qui commence par `Corrigé #` et le numéro de l'issue. Sans ça, le commit n'apparaît pas dans l'issue : pour moi, le correctif n'existe pas.
 
-- Exemple : `Corrige #12 : l'image du loup tient dans l'écran`.
+- Exemple : `Corrigé #12 : l'image du loup tient dans l'écran`.
 - Une fois en ligne, fermez l'issue avec un commentaire : ce qui a été fait.
 - Pas corrigé? Expliquez pourquoi dans un commentaire, puis fermez l'issue.
 
