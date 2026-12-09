@@ -30,9 +30,9 @@
     Au collège, `npm` est bloqué dans PowerShell, le terminal ouvert par défaut. Utilisez *Git Bash*.
 
 <div class="grid grid-1-2">
-  <img src="assets/terminal-git-bash.webp" alt="Le menu de la flèche à côté du +, dans le terminal de VS Code : PowerShell, Git Bash, puis Sélectionner le profil par défaut. En bas à droite, le terminal actif indique bash." data-zoom-image>
+  <img src="assets/terminal-git-bash.webp" alt="Le menu de la flèche à côté du +, dans le terminal de VS Code: PowerShell, Git Bash, puis Sélectionner le profil par défaut. En bas à droite, le terminal actif indique bash." data-zoom-image>
   <div>
-    <p>Dans le panneau du terminal, cliquez sur la flèche à côté du <strong>+</strong> :</p>
+    <p>Dans le panneau du terminal, cliquez sur la flèche à côté du <strong>+</strong></p>
     <ul>
       <li><em>Une fois</em> : choisissez <em>Git Bash</em>.</li>
       <li><em>Par défaut, pour toujours</em> : choisissez <em>Sélectionner le profil par défaut</em>, puis <em>Git Bash</em>. Fermez le terminal (la poubelle) et rouvrez-en un.</li>

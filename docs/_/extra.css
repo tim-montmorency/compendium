@@ -1241,6 +1241,10 @@ body[data-md-color-scheme="slate"].finishing .md-typeset kbd {
     border-radius: 0.4rem;
   }
 
+  .md-typeset .grid.grid-1-2 {
+    align-items: start;
+  }
+
 }
 
 

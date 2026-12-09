@@ -173,6 +173,16 @@ Chaque personne tient **son propre journal** : `documentation/JOURNAL-prenom.md`
     5. ...
     ```
 
+<a id="bilan-final"></a>
+
+!!! note "Le bilan final, pour la remise finale"
+    Pour la remise finale, votre dernière entrée s'intitule `## Bilan final` et répond à ces 4 questions. Elle nourrit votre présentation devant la classe.
+
+    1. Mon plus grand défi dans ce projet, et comment je l'ai surmonté.
+    2. Ma plus grande fierté personnelle (un chapitre, une animation, un bout de code), et pourquoi.
+    3. Notre collaboration : une chose qui a bien marché en équipe, et une chose que je ferais autrement.
+    4. Ce que j'ai appris dans ce projet et que je vais réutiliser.
+
 Votre **première entrée** contient aussi votre processus créatif :
 
 - :material-account-outline: **2 ou 3 animations qui vous inspirent**, notées seul : le lien, ce qui bouge, ce que vous aimeriez emprunter;
@@ -507,6 +517,63 @@ Une étape ratée se rattrape en partie : une **v2 complète** du storyboard (ve
 
 ### Remise 5 : la finale *jeu 17 déc, cours 15.3* { #remise-finale }
 
-??? note "Les consignes pour Remise finale"
+???+ note "Les consignes pour Remise finale"
 
-    Consignes complètes à venir d'ici le 14 déc. ou avant.
+    :material-account-group-outline: En équipe, *avant le début du cours 15.3*
+    { .w5-groupe }
+
+    *Dans Teams*, le devoir de groupe « Récit défilant : remise finale » : 2 liens (*Ajouter un travail*, *Lien*).
+
+    - [ ] 1. Votre récit en ligne (GitHub Pages).
+    - [ ] 2. Votre dépôt GitHub.
+
+    *Dans votre dépôt*, tout est fusionné sur `main` :
+
+    - [ ] Le récit complet : tous les chapitres, les médias optimisés, le responsive et le mouvement réduit.
+    - [ ] Votre code commenté dans vos mots.
+    - [ ] `documentation/CAHIER-DE-CHARGES.md` et `documentation/storyboard.pdf` : leur *version finale*, matrice de responsabilités à jour.
+    - [ ] Chaque personne a son `documentation/JOURNAL-prenom.md` à jour, avec son [bilan final](#bilan-final).
+    - [ ] `README.md` : les noms de l'équipe, le titre, le lien Figma, les [crédits des médias](#credits-des-medias) complets, et la section *Où trouver quoi*.
+
+    La section « Où trouver quoi » du `README.md`
+    { .w5-groupe }
+
+    Pendant la présentation, vous montrez sans chercher. Copiez ce tableau à la fin de votre `README.md` et remplissez-le :
+
+    ```markdown
+    ## Où trouver quoi
+
+    | Élément | Chapitre | Fichier et ligne | Qui |
+    |---|---|---|---|
+    | La dataviz et l'appel à l'API | | | |
+    | L'extension GSAP | | | |
+    | Le moment surprenant | | | |
+    | Le navigateur de chapitres (Vue) | | | |
+    | La barre de progression (Vue) | | | |
+    | Le panneau de l'équipe (Vue, équipe de 3) | | | |
+    | Le média animable de chacun | | | |
+    | Le mouvement réduit | | | |
+    ```
+
+    La présentation : 12 minutes par équipe
+    { .w5-groupe }
+
+    Tout se passe sur mon ordinateur, à partir de vos 2 liens : rien à brancher. Un minuteur est affiché; à 12 minutes, on passe à l'équipe suivante.
+
+    1. *Devant la classe* (7 min) :
+        - *le récit* (5 min) : vous le faites défiler du début à la fin, en le racontant. Chacun présente sa part. Ne lisez pas tout : racontez l'histoire, et lisez un passage fort par personne;
+        - *le partage* (2 min), tiré de votre [bilan final](#bilan-final) : chacun nomme son plus grand défi et sa plus grande fierté, puis l'équipe dit ce qui a bien marché dans sa collaboration.
+    2. *Le parcours* (4 min), avec moi, dans cet ordre :
+        - [ ] *La dataviz* : son chapitre, l'effet, d'où vient la donnée, quelle API et quel genre de service elle offre.
+        - [ ] *L'extension GSAP* : son nom, le chapitre, et comment elle est configurée.
+        - [ ] *Le moment surprenant*, s'il n'est pas dans la dataviz.
+        - [ ] *Les composants Vue* : un clic dans le navigateur de chapitres, la barre de progression qui suit.
+        - [ ] *Le mobile* : je choisis la largeur en direct. Votre récit doit être responsive à toutes les largeurs.
+        - [ ] *Le mouvement réduit* : l'émulation activée, un chapitre épinglé reste lisible.
+        - [ ] *La console et l'onglet Réseau* : un tour complet sans erreur, le poids total, aucune image manquante.
+        - [ ] *Les crédits* dans le `README.md`.
+    3. *La transition* (1 min) : l'équipe suivante est prête.
+
+    Exercez-vous au moins une fois, chronomètre en main.
+
+    [:material-clipboard-text-outline: La grille d'évaluation](grille-evaluation.md#produit-final){ .md-button }
