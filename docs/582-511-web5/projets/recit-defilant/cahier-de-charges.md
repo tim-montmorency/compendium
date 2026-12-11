@@ -24,6 +24,26 @@
 
     Comme dans le monde professionnel : quand une étape est en retard, c'est toute l'équipe, et tout le projet, qui en souffre.
 
+<!-- MM, pour la cohorte de l'an prochain, inspiré de https://metabole.studio/fr/blog/exemples-scrollytelling :
+- Avant le storyboard, faire écrire le récit en 5 phrases, puis associer à chaque phrase la mécanique la plus légère qui la porte
+  (séquence graphique, transition animée, panoramique et zoom, moviescroller, show-and-play).
+- Règle à afficher : le défilement doit faire avancer le sens (l'animation ajoute à l'histoire, elle ne fait pas que décorer), tout en gardant le texte lisible sans animation (mouvement réduit).
+- Ne pas copier la mécanique d'un exemple sans la matière qui la justifie.
+- Ajouter au storyboard une colonne « mécanique » à côté de « Nommer le comment ».
+
+L'arc narratif en 4 temps (accroche, tension, révélation, conclusion), esquisse pour la section 3 du gabarit :
+
+| # | Chapitre | Rôle dans l'arc | Ce que le lecteur comprend | Mécanique | Qui |
+|---|---|---|---|---|---|
+| 1 | | Accroche : capter, poser la question | | | |
+| 2 | | Tension : le problème, l'enjeu monte | | | |
+| 3 | | Tension | | | |
+| 4 | | Révélation : le moment fort (souvent la dataviz) | | | |
+| 5 | | Conclusion : ce qu'on retient, l'appel | | | |
+
+Préciser : plusieurs chapitres peuvent partager un même temps; la révélation reçoit l'animation la plus forte.
+-->
+
 ## Comment s'y prendre
 
 Vous avez deux semaines, incluant un cours  : le **mer. 21 oct.**, arrivez avec votre concept et vos chapitres (étapes 1 et 2); on avance ensemble le storyboard et la matrice. Voici un ordre qui fonctionne :
@@ -34,6 +54,12 @@ Vous avez deux semaines, incluant un cours  : le **mer. 21 oct.**, arrivez avec 
 4. **Les animations** de chaque chapitre, en respectant les garde-fous (section 3).
 5. **La matrice de responsabilités** (section 4) : qui possède quoi. À faire **ensemble**, et à prendre au sérieux : c'est la base de votre note individuelle.
 6. **Le reste** : données, dataviz, médias, technologies, prochaines étapes, risques.
+
+<!-- MM, pour A2027 : séparer cette page en 2 pages-sujets, cahier-de-charges.md et storyboard.md.
+Brouillon de la page storyboard (contenu de départ, structure d'une scène, modèle de tableau) : storyboard-brouillon_mm-only.md, dans ce dossier.
+Nouveau gabarit Figma A2027 (planche de styles + scénarimage), partagé en lecture avec copie permise :
+https://www.figma.com/design/SrMIFM4uNVbhNWdV5feyMM/gabarit-storyboard---recit-d%C3%A9filant?node-id=0-1&t=l4szhvYetpGpaeGd-1
+Remplacera le bouton de téléchargement du .fig ci-dessous : les étudiants font « Dupliquer dans vos brouillons ». -->
 
 ## :material-movie-open-edit-outline: Le storyboard dans Figma { #storyboard }
 
