@@ -57,6 +57,8 @@ Les modifications se font *en local, dans VS Code, avec Live Server*, pas sur gi
 
 [:material-account-voice: La défense individuelle](projets/recit-defilant/index.md#defense){ .md-button } [:material-clipboard-text-outline: La grille d'évaluation](projets/recit-defilant/grille-evaluation.md#defense){ .md-button }
 
+
+
 ## :material-account-outline:  Atelier : corriger { #atelier }
 
 Pendant les défenses, vous finalisez vos correctifs.
