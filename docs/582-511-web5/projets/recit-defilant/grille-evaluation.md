@@ -129,7 +129,7 @@ Ce que je regarde
 
 ## 5. Contrôle de la qualité *10%, individuel* { #qa }
 
-Tester une autre équipe et votre récit sur mobile, corriger vos écarts. Preuves : devoir Teams « QA : mes preuves » (dim. 13 déc.). [Les consignes de la remise](index.md#remise-qa).
+Tester une autre équipe et votre récit sur mobile, corriger vos écarts. Preuves : devoir Teams *Récit défilant: QA-mes preuves: évalué 10% individuel* (dim. 13 déc.). [Les consignes de la remise](index.md#remise-qa).
 
 Ce que je regarde
 { .w5-groupe }

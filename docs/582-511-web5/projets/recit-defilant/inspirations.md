@@ -19,6 +19,26 @@ La forme vient du journalisme. L'exemple fondateur est [*Snow Fall : The Avalanc
 
 L'effet le plus connu est la **parallaxe** : des plans qui défilent à des vitesses différentes, pour créer une impression de profondeur. Mais un bon récit défilant ne se résume pas à ses effets : **chaque animation sert l'histoire**.
 
+<!-- MM, pour la cohorte de l'an prochain. Article à exploiter :
+« Exemples de scrollytelling : 7 sites qui racontent en défilant », Matteo Courquin, Metabole Studio, 11 oct. 2026.
+https://metabole.studio/fr/blog/exemples-scrollytelling
+(Contenu marketing d'un studio, mais la grille d'analyse est utile.)
+
+Idée maîtresse : classer un exemple selon ce que le défilement pilote, pas selon son style. 5 mécaniques :
+séquence graphique, transition animée, panoramique et zoom, moviescroller, show-and-play.
+Pourrait remplacer ou compléter le tableau « Comment regarder un exemple » : nommer la mécanique avant la technique.
+
+Exemples cités (à vérifier, puis à ajouter aux sections ci-dessous) :
+- Commission européenne, « How EU laws are made » : séquence graphique (un visuel fixe change d'état à chaque bloc de texte). https://europa.eu/stories/how-EU-law-is-made/
+- The Pudding, « 24 hours in an invisible epidemic » : transition animée (une horloge pilotée par le défilement). https://pudding.cool/2023/09/invisible-epidemic/
+- The Conversation, « The science of beautiful buildings » : transition animée (des bâtiments se placent sur une courbe). https://stories.theconversation.com/the-science-of-beautiful-buildings/
+- UCL Portico, « The Library of Lost Maps » : panoramique et zoom (cartes qui se déplient et se recadrent). https://magazine.ucl.ac.uk/autumn-2025/portico-magazine-autumn-2025-ucl/features/the-library-of-lost-maps-portico-magazine-ucl/
+- Apple, AirPods Pro : moviescroller (le produit tourne et s'ouvre en défilant). https://www.apple.com/fr/airpods-pro/
+- Amazon, station de livraison en bois : moviescroller 3D (contre-exemple : le texte seul ne contenait que la navigation). https://www.aboutamazon.com/stories/amazon-sustainability-delivery-station-mass-timber
+
+Tests à faire faire aux étudiants sur chaque exemple : le texte seul tient-il? quelle mécanique? peut-on sortir ou sauter une étape? que reste-t-il en mouvement réduit? sur mobile en 4G?
+-->
+
 ## Comment regarder un exemple
 
 Ouvrez l'exemple sur un ordinateur, défilez **lentement**, puis remontez. Posez-vous ces questions :
@@ -190,6 +210,26 @@ Un récit défilant qui explique les récits défilants. À observer : les grand
 Des démos des animations CSS pilotées par le défilement (`animation-timeline`, `scroll()`, `view()`), par l'équipe de Chrome. **La technique de la parallaxe en CSS, sans librairie.**
 
 [:octicons-arrow-right-24: scroll-driven-animations.style](https://scroll-driven-animations.style/){ .stretched-link target="_blank" }
+</div>
+
+<div class="card" markdown>
+:material-hanger: __Alfred, service de conciergerie__
+
+---
+
+Un site commercial raconté par un personnage : le majordome Alfred se présente et invite à défiler pour « mettre la magie en mouvement ». **Une marque qui raconte au lieu de vendre.** À observer : comment le personnage guide le défilement, et ce qui bouge à chaque étape.
+
+[:octicons-arrow-right-24: alfredservice.com](https://alfredservice.com/){ .stretched-link target="_blank" }
+</div>
+
+<div class="card" markdown>
+:material-shimmer: __EPIC, agence web__
+
+---
+
+Le site d'une agence belge de branding et de développement web, où l'interface elle-même devient spectacle. À observer : les transitions entre les sections, le texte qui apparaît, et ce qui réagit au défilement ou à la souris. Ouvrez les outils de développement pour deviner la technique.
+
+[:octicons-arrow-right-24: epic.net](https://www.epic.net/fr/){ .stretched-link target="_blank" }
 </div>
 
 </div>

@@ -7,7 +7,7 @@
 
 1. *Au 14.1*, chaque personne teste le récit *d'une autre équipe*, en ligne, avec une liste de *scénarios*. Chaque problème devient une *issue GitHub* dans son dépôt.
 2. *Au 15.1*, chaque personne teste *le récit de son équipe, sur mobile*. Chaque problème devient une issue dans son dépôt.
-3. Chacun corrige les issues de *ses* chapitres. C'est *individuel* (10 % du projet) : vos 2 rapports, vos issues et vos correctifs, remis dans le devoir [« QA : mes preuves »](qa-correctifs.md#preuves).
+3. Chacun corrige les issues de *ses* chapitres. C'est *individuel* (10 % du projet) : vos 2 rapports, vos issues et vos correctifs, remis dans le devoir [*Récit défilant: QA-mes preuves: évalué 10% individuel*](qa-correctifs.md#preuves).
 
 </div>
 
@@ -26,7 +26,7 @@
 | *ven 4 déc*, début du cours 14.2 | Votre rapport de tests et vos issues sont dans le dépôt de l'autre équipe. |
 | *mer 9 déc*, cours 15.1 | [La QA mobile](#mobile) de votre récit, puis atelier : correctifs. |
 | *ven 11 déc*, cours 15.2 | Pendant les défenses, le cours sert à vos correctifs. |
-| *dim 13 déc, 23h59* | Les issues sont corrigées, ou justifiées. Le devoir Teams [« QA : mes preuves »](qa-correctifs.md#preuves) est remis. |
+| *dim 13 déc, 23h59* | Les issues sont corrigées, ou justifiées. Le devoir Teams [*Récit défilant: QA-mes preuves: évalué 10% individuel*](qa-correctifs.md#preuves) est remis. |
 
 Un correctif fait après le 13 déc ne compte plus pour la QA, mais il compte toujours dans le produit final du 17 déc.
 
@@ -117,6 +117,17 @@ Navigateur et résolution : (ex. Chrome, plein écran / Firefox, 1280 × 720)
 ```
 
 Cochez chaque scénario une fois testé, par exemple : `- [x] S8 Mise en page : ❌ #4`.
+
+!!! note "Notez le dépôt testé dans votre journal"
+    Vous y reviendrez : pour vos preuves, pour le suivi et à la défense. Dès que votre rapport est créé, ajoutez ceci à votre journal de bord :
+
+    ```markdown
+    ## QA croisée
+
+    - Dépôt testé : https://github.com/...
+    - Récit testé : https://....github.io/...
+    - Mon rapport de tests : (le lien de l'issue « Rapport de tests : Prénom »)
+    ```
 
 !!! tip "Un scénario échoue? Le va-et-vient"
     1. Laissez votre rapport ouvert dans un onglet.

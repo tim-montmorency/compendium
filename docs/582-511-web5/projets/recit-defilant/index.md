@@ -29,6 +29,42 @@
 
 ## Mise en situation
 
+<!-- MM, pour la refonte de la présentation du projet l'an prochain. Article à exploiter :
+« Exemples de scrollytelling : 7 sites qui racontent en défilant », Matteo Courquin, Metabole Studio, 11 oct. 2026.
+https://metabole.studio/fr/blog/exemples-scrollytelling
+(Contenu de studio, avec une part de promotion, mais la grille d'analyse est utile.)
+
+Pistes pour cette page :
+- Présenter le récit défilant par ses 5 mécaniques (ce que le défilement pilote) : séquence graphique, transition animée,
+  panoramique et zoom, moviescroller, show-and-play. Chaque équipe nomme ses mécaniques dans le cahier de charges.
+- Mise en situation : ajouter 2 ou 3 exemples récents de l'article à côté de The Pudding et Snow Fall
+  (ex. The Pudding, « 24 hours in an invisible epidemic » ; Commission européenne, « How EU laws are made »).
+- Principe à mettre dans « La créativité compte » : le défilement fait avancer le sens, l'animation ne fait pas que décorer.
+- Démarche : écrire le récit en 5 phrases avant le storyboard, puis choisir la mécanique la plus légère pour chaque phrase.
+Voir aussi les commentaires dans inspirations.md et cahier-de-charges.md.
+
+Vidéo à exploiter aussi : https://www.youtube.com/watch?v=U0COL050HlU (en anglais, environ 5 min; promo d'un outil sans code à la fin).
+Idée maîtresse : des visuels qui « travaillent » plutôt que décorer. 7 techniques :
+1. Flux visuel : le design décide où va l'œil (gauche à droite, haut en bas; flèches, alignement, espace).
+2. Contraste et hiérarchie : si tout est gras, rien ne l'est. Test : plisser les yeux, un point focal doit ressortir.
+3. Espace blanc : de l'air, pas du vide (ex. pages produit Apple).
+4. Animation avec une fonction : guider l'œil, révéler progressivement ou renforcer le message, sinon on coupe.
+   Au défilement, l'animation est le mécanisme de livraison du contenu, pas une décoration. Contre-exemple : la « démo technique ».
+5. Métaphores visuelles : montrer plutôt que dire (croissance = une pousse).
+6. La typographie comme élément visuel : graisses variables, tailles, révélations au défilement, mots-clés comme ancres.
+7. Dataviz : ne pas tout montrer d'un coup; le graphique répond à une question, il raconte.
+Pistes : « La créativité compte » (animations qui racontent, dataviz qui répond à une question), une grille d'analyse
+des inspirations (quelle fonction a chaque animation?), et un rappel au storyboard : une fonction par animation.
+
+Mettre l'emphase sur comment conter une histoire (constat de la cohorte A2026 : storyboards racontés « comme un film », sans structure).
+Arc en 4 temps : accroche, tension, révélation, conclusion.
+- Cahier de charges : une colonne « rôle dans l'arc » par chapitre (voir le commentaire dans cahier-de-charges.md).
+- Storyboard : la mécanique et l'animation la plus forte vont à la révélation. Donne un sens au « moment surprenant » exigé.
+- Grille, critère créativité : « une structure narrative claire (accroche, tension, révélation, conclusion), portée par les animations ».
+- Lancement : environ 15 min sur 2 exemples, repérer les 4 temps ensemble. La dataviz est souvent la révélation.
+- À dire : 4 temps pour 6 à 8 chapitres, plusieurs chapitres partagent un même temps (souvent la tension).
+-->
+
 Une organisation (un musée, un organisme, un média, une marque) vous confie un mandat : raconter une histoire sur le web de façon **immersive**. Pas un article qu'on lit, ni une vidéo qu'on regarde : une expérience que le visiteur **fait avancer lui-même en défilant**, où le texte, les images, les animations et les données apparaissent au bon moment.
 
 C'est le format des grands récits interactifs des médias en ligne. Exemples à explorer :
@@ -299,7 +335,7 @@ Une étape ratée se rattrape en partie : une **v2 complète** du storyboard (ve
 | mer. 2 au mer. 9 déc. | Cours 14.1 à 15.1 : [Contrôle de la qualité](qa-recit.md) (issues GitHub) : vos issues écrites pour le ven. 4 déc., [la QA mobile](qa-recit.md#mobile) au 15.1, puis correctifs et [vos preuves](qa-correctifs.md#preuves) jusqu'au dim. 13 déc., 23h59. Cours 14.2 : [optimiser vos images](../../qa/optimisation-medias.md). |
 | mer. 9 déc. | Cours 15.1 : ***QA du responsive*** : chacun teste le récit de son équipe, sur mobile. Finalisez le responsive le plus possible *avant* ce cours. Puis correctifs. Finition : l'animation de la dataviz, toutes vos autres animations. Déploiement final, préparation de la défense. |
 | ***ven. 11 déc.*** | ***Défenses individuelles***, entrevue individuelle en privé avec prof. <br> <br>Cours 15.2 Correctifs et ajustements finaux. |
-| dim. 13 déc., 23h59 | Correctifs de la QA terminés. Devoir Teams [« QA : mes preuves »](qa-correctifs.md#preuves). |
+| dim. 13 déc., 23h59 | Correctifs de la QA terminés. Devoir Teams [*Récit défilant: QA-mes preuves: évalué 10% individuel*](qa-correctifs.md#preuves). |
 | ***jeu. 17 déc.*** | ***Remise 5 : la finale***. Présentations des projets d'équipe devant la classe. |
 
 ## Remises et points de contrôle
@@ -470,7 +506,7 @@ Une étape ratée se rattrape en partie : une **v2 complète** du storyboard (ve
     { .w5-groupe }
 
     - [ ] *Au cours 15.1 (mer 9 déc), avant de quitter la classe* : remplissez le formulaire [Récit défilant : contribution et auto-évaluation](https://forms.cloud.microsoft/r/tfBh0i7RuY){ target="_blank" }. *Équipe de 3?* Remplissez plutôt le formulaire [Récit défilant : contribution et auto-évaluation (équipe de 3)](https://forms.cloud.microsoft/r/hvTxWfzC9d){ target="_blank" }.
-    - [ ] Votre projet est à jour sur votre poste (pull) fusionné sur main, ouvert dans VS Code, et votre récit est ouvert en ligne.
+    - [ ] Votre projet est à jour sur votre poste (pull) fusionné sur main, ouvert dans VS Code avec Live Server lancé, et votre récit est ouvert en ligne. Les modifications de la défense se font en local, pas sur github.com. La liste des onglets à ouvrir est au [cours 15.2](../../cours15b.md#defense).
     - [ ] Vous savez retrouver en quelques secondes le CSS et le JS de chacun de vos chapitres.
     - [ ] Vous avez relu votre code : chaque ligne de vos zones, vous pouvez l'expliquer dans vos mots.
     - [ ] Vous avez fait au moins un essai : modifier une durée, un `start` de ScrollTrigger, un texte dans `data.json`, puis recharger.
@@ -484,7 +520,7 @@ Une étape ratée se rattrape en partie : une **v2 complète** du storyboard (ve
 
 ???+ note "Les consignes pour QA et correctifs"
 
-    :material-account-outline: Chaque personne, dans le devoir Teams « QA : mes preuves »
+    :material-account-outline: Chaque personne, dans le devoir Teams *Récit défilant: QA-mes preuves: évalué 10% individuel*
     { .w5-groupe }
 
     *Votre QA croisée*, dans le dépôt de l'équipe que vous avez testée :
@@ -505,7 +541,7 @@ Une étape ratée se rattrape en partie : une **v2 complète** du storyboard (ve
     - [ ] Un commit par issue, qui commence par `Corrigé #` et le numéro de l'issue, fusionné dans `main` et vérifié en ligne.
     - [ ] Chaque issue est fermée avec un commentaire : ce qui a été fait, et comment vous l'avez vérifié en ligne. Pas corrigée? Un commentaire qui explique pourquoi.
 
-    *La remise*, dans le devoir Teams « QA : mes preuves » : 3 liens, ajoutés un à un (*Ajouter un travail*, *Lien*), dans cet ordre :
+    *La remise*, dans le devoir Teams *Récit défilant: QA-mes preuves: évalué 10% individuel* : 3 liens, ajoutés un à un (*Ajouter un travail*, *Lien*), dans cet ordre :
 
     - [ ] 1. Votre rapport de tests croisé.
     - [ ] 2. Votre rapport mobile.
@@ -563,7 +599,7 @@ Une étape ratée se rattrape en partie : une **v2 complète** du storyboard (ve
     1. *Devant la classe* (7 min) :
         - *le récit* (5 min) : vous le faites défiler du début à la fin, en le racontant. Chacun présente sa part. Ne lisez pas tout : racontez l'histoire, et lisez un passage fort par personne;
         - *le partage* (2 min), tiré de votre [bilan final](#bilan-final) : chacun nomme son plus grand défi et sa plus grande fierté, puis l'équipe dit ce qui a bien marché dans sa collaboration.
-    2. *Le parcours* (4 min), avec moi, dans cet ordre :
+    2. *Le parcours* (5 min), avec moi, dans cet ordre :
         - [ ] *La dataviz* : son chapitre, l'effet, d'où vient la donnée, quelle API et quel genre de service elle offre.
         - [ ] *L'extension GSAP* : son nom, le chapitre, et comment elle est configurée.
         - [ ] *Le moment surprenant*, s'il n'est pas dans la dataviz.
@@ -572,7 +608,8 @@ Une étape ratée se rattrape en partie : une **v2 complète** du storyboard (ve
         - [ ] *Le mouvement réduit* : l'émulation activée, un chapitre épinglé reste lisible.
         - [ ] *La console et l'onglet Réseau* : un tour complet sans erreur, le poids total, aucune image manquante.
         - [ ] *Les crédits* dans le `README.md`.
-    3. *La transition* (1 min) : l'équipe suivante est prête.
+
+    Entre deux équipes, 2 minutes : la suivante se prépare.
 
     Exercez-vous au moins une fois, chronomètre en main.
 

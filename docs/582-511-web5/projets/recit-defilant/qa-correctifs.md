@@ -97,7 +97,7 @@ Une seule fois par dépôt : onglet *Issues*, *Labels*, *New label*. Collez le c
 
 ## Remettre vos preuves { #preuves }
 
-D'ici le *dim 13 déc, 23h59*, remettez 3 liens dans le devoir Teams « QA : mes preuves » : *Ajouter un travail*, *Lien*, un lien à la fois, dans cet ordre.
+D'ici le *dim 13 déc, 23h59*, remettez 3 liens dans le devoir Teams *Récit défilant: QA-mes preuves: évalué 10% individuel* : *Ajouter un travail*, *Lien*, un lien à la fois, dans cet ordre.
 
 1. Votre *rapport de tests croisé*, dans le dépôt de l'autre équipe.
 2. Votre *rapport mobile*, dans votre dépôt.
