@@ -10,7 +10,7 @@ Bob Gagnon @3
 Chloé Roy @11:20
 ```
 
-Pendant les défenses : *Fait* barre la ligne, *À la fin* envoie un étudiant pas prêt au bout de la liste, *Absent* le retire de l'horaire. Les heures suivantes se recalculent. La ligne *en cours* et celle *sur le pont* sont surlignées.
+Pendant les défenses : *Fait* barre la ligne, *À la fin* envoie un étudiant pas prêt au bout de la liste, *Absent* le retire de l'horaire. Les heures suivantes se recalculent. Trois lignes sont surlignées, du plus foncé au plus pâle : *en cours*, *transition au prochain* et *va se préparer*. Les deux suivants peuvent donc s'installer à leur poste à l'avance.
 
 <div class="ordre" data-ordre="am" data-debut="09:50">
   <h2>Groupe du matin</h2>
@@ -140,10 +140,13 @@ Pendant les défenses : *Fait* barre la ligne, *À la fin* envoie un étudiant p
   text-decoration: none;
 }
 .md-typeset .ordre tr.is-encours td {
-  background: color-mix(in srgb, var(--md-primary-fg-color) 14%, transparent);
+  background: color-mix(in srgb, var(--md-primary-fg-color) 26%, transparent);
   font-weight: 700;
 }
 .md-typeset .ordre tr.is-pont td {
+  background: color-mix(in srgb, var(--md-primary-fg-color) 14%, transparent);
+}
+.md-typeset .ordre tr.is-pont2 td {
   background: color-mix(in srgb, var(--md-primary-fg-color) 6%, transparent);
 }
 .md-typeset .ordre tr.is-absent td {
@@ -257,7 +260,8 @@ Pendant les défenses : *Fait* barre la ligne, *À la fin* envoie un étudiant p
           let cls = "", etat = "";
           if (e.statut === "fait") { cls = "is-fait"; }
           else if (i === iCours) { cls = "is-encours"; etat = "en cours"; }
-          else if (i === iCours + 1) { cls = "is-pont"; etat = "sur le pont"; }
+          else if (i === iCours + 1) { cls = "is-pont"; etat = "transition au prochain"; }
+          else if (i === iCours + 2) { cls = "is-pont2"; etat = "va se préparer"; }
           html += '<tr class="' + cls + '"><td>' + l.place + "</td><td>" + echapper(e.nom)
             + (e.fixe ? '<span class="ordre__fixe">fixe</span>' : "")
             + (etat ? '<span class="ordre__etat">' + etat + "</span>" : "")
