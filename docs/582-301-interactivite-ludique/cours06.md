@@ -240,6 +240,35 @@ Pour un FPS, rien de nouveau. Il suffit d'ajouter un canvas avec au centre, ledi
 
 Pour un TPS, le crosshair est effectivement une option, mais il est alors préférable d'utiliser le script [MatchCameraYaw.cs](./extra/MatchCameraYaw.cs) pour que le personnage soit toujours orienté dans la même direction que la caméra.
 
+## Texte et image face à la caméra
+
+Un texte ou une image placé dans la scène 3D devient illisible quand on le regarde de côté ou de dos. La technique du _billboard_ le fait pivoter pour qu'il soit toujours face à la caméra (comme les particules, qui sont des _billboards_ par défaut).
+
+```c# title="Billboard.cs"
+using UnityEngine;
+
+public class Billboard : MonoBehaviour
+{
+    // Coché : l'objet reste debout et tourne seulement sur l'axe Y
+    public bool resterDebout = true;
+
+    void LateUpdate()
+    {
+        Vector3 direction = Camera.main.transform.forward;
+        if (resterDebout) direction.y = 0;
+        transform.rotation = Quaternion.LookRotation(direction);
+    }
+}
+```
+
+- Ajouter le script [Billboard.cs](./extra/Billboard.cs) sur le **TextMesh**, le **Sprite** ou le **Quad**
+- **Rester Debout** coché : l'objet ne bascule pas quand la caméra regarde vers le haut ou le bas (idéal pour une étiquette au-dessus d'un PNJ ou d'un objet)
+- **Rester Debout** décoché : l'objet est toujours parfaitement parallèle à l'écran
+
+!!! note "Pourquoi `LateUpdate` ?"
+
+    `LateUpdate` est appelée après tous les `Update`. L'objet pivote donc une fois que la caméra a fini de bouger, ce qui évite qu'il tremble.
+
 ## Retour sur les UI
 
 ### Technique _9 slicing sprite_
