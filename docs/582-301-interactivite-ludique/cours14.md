@@ -56,6 +56,8 @@ L'oral (5 à 7 minutes max.) se fait en même temps que celui du cours de modél
 
 > Une démonstration du jeu sera effectuée par une personne au hasard pendant la présentation. 
 
+!!! tip "Un bon powerpoint est fait sur la même thématique que celle du jeu"
+
 ### Préparation
 
 - [ ] Pour l'oral, avoir en main le **lien itch.io** du jeu et un **build Windows** sur un disque dur ou une clé USB.
