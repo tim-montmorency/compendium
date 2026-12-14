@@ -597,9 +597,12 @@ Une étape ratée se rattrape en partie : une **v2 complète** du storyboard (ve
     Tout se passe sur mon ordinateur, à partir de vos 2 liens : rien à brancher. Un minuteur est affiché; à 12 minutes, on passe à l'équipe suivante.
 
     1. *Devant la classe* (7 min) :
+   
         - *le récit* (5 min) : vous le faites défiler du début à la fin, en le racontant. Chacun présente sa part. Ne lisez pas tout : racontez l'histoire, et lisez un passage fort par personne;
         - *le partage* (2 min), tiré de votre [bilan final](#bilan-final) : chacun nomme son plus grand défi et sa plus grande fierté, puis l'équipe dit ce qui a bien marché dans sa collaboration.
+  
     2. *Le parcours* (5 min), avec moi, dans cet ordre :
+   
         - [ ] *La dataviz* : son chapitre, l'effet, d'où vient la donnée, quelle API et quel genre de service elle offre.
         - [ ] *L'extension GSAP* : son nom, le chapitre, et comment elle est configurée.
         - [ ] *Le moment surprenant*, s'il n'est pas dans la dataviz.
