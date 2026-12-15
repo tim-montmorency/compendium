@@ -26,7 +26,7 @@ Chloé Roy, David Côté @3
 
     - Au début de la transition, l'équipe est marquée *Fait* et la suivante devient *en cours*.
     - ++space++ démarre ou met en pause le dernier minuteur utilisé. 
-    - *Plein écran* pour la projection.
+    - *Pleine fenêtre* : le minuteur remplit toute la fenêtre du navigateur (++esc++ pour revenir). Pratique avec 2 fenêtres côte à côte : le minuteur à gauche, la liste à droite. Les deux fenêtres restent synchronisées.
 
     **Ajout des équipes:**
 
@@ -53,7 +53,7 @@ Chloé Roy, David Côté @3
       <button type="button" class="is-principal" data-c="go">Démarrer</button>
       <button type="button" data-c="next">Phase suivante</button>
       <button type="button" data-c="reset">Recommencer</button>
-      <button type="button" data-c="plein">Plein écran</button>
+      <button type="button" data-c="plein">Pleine fenêtre</button>
       <label><input type="checkbox" data-c="son"> Son</label>
     </div>
   </div>
@@ -89,7 +89,7 @@ Chloé Roy, David Côté @3
       <button type="button" class="is-principal" data-c="go">Démarrer</button>
       <button type="button" data-c="next">Phase suivante</button>
       <button type="button" data-c="reset">Recommencer</button>
-      <button type="button" data-c="plein">Plein écran</button>
+      <button type="button" data-c="plein">Pleine fenêtre</button>
       <label><input type="checkbox" data-c="son"> Son</label>
     </div>
   </div>
@@ -242,14 +242,19 @@ Chloé Roy, David Côté @3
 .md-typeset .chrono__boutons button { padding: 0.35rem 0.8rem; border: 1px solid rgba(255,255,255,0.35); border-radius: 0.2rem; background: transparent; color: #ffffff; cursor: pointer; }
 .md-typeset .chrono__boutons button.is-principal { background: #ff2b47; border-color: #ff2b47; font-weight: 700; }
 .md-typeset .chrono__boutons label { color: #c9d4ee; }
-.md-typeset .chrono:fullscreen { display: flex; flex-direction: column; justify-content: center; border-radius: 0; }
-.md-typeset .chrono:fullscreen .chrono__temps { font-size: 14rem; }
-.md-typeset .chrono:fullscreen .chrono__equipe { font-size: 1.5rem; }
-.md-typeset .chrono:fullscreen .chrono__equipe b { font-size: 2.4rem; }
-.md-typeset .chrono:fullscreen .chrono__phase { font-size: 2rem; }
-.md-typeset .chrono:fullscreen .chrono__suivante { font-size: 1.1rem; }
-.md-typeset .chrono:fullscreen .chrono__barre { max-width: 60rem; }
-.md-typeset .chrono:fullscreen .chrono__barre span { height: 1rem; }
+.chrono.is-plein {
+  position: fixed; inset: 0; z-index: 1000; margin: 0; border-radius: 0;
+  display: flex; flex-direction: column; justify-content: center; padding: 3vh 3vw;
+}
+.md-typeset .chrono__equipe b{line-height: 1;}
+.chrono.is-plein .chrono__temps { font-size: min(34vw, 42vh); line-height: 1; }
+.chrono.is-plein .chrono__equipe { font-size: min(3.5vw, 3vh); }
+.chrono.is-plein .chrono__equipe b { font-size: min(7vw, 6vh); display: block; }
+.chrono.is-plein .chrono__suivante { font-size: min(2.8vw, 2.4vh); }
+.chrono.is-plein .chrono__phase { font-size: min(4.5vw, 4vh); }
+.chrono.is-plein .chrono__barre { width: 90%; max-width: none; }
+.chrono.is-plein .chrono__barre span { height: 1.6vh; }
+.chrono.is-plein .chrono__boutons { font-size: min(2vw, 1.8vh); }
 .md-typeset .ordre details { margin: 0 0 0.8rem; }
 </style>
 
@@ -475,8 +480,14 @@ Chloé Roy, David Côté @3
       ch.querySelector('[data-c="reset"]').addEventListener("click", function () { actif = ch; arreter(); chrono.demarre = false; allerA(0); });
       ch.querySelector('[data-c="plein"]').addEventListener("click", function () {
         actif = ch;
-        if (document.fullscreenElement) document.exitFullscreen(); else if (ch.requestFullscreen) ch.requestFullscreen();
+        pleineFenetre(!ch.classList.contains("is-plein"));
       });
+      function pleineFenetre(oui) {
+        ch.classList.toggle("is-plein", oui);
+        document.documentElement.style.overflow = oui ? "hidden" : "";
+        ch.querySelector('[data-c="plein"]').textContent = oui ? "Réduire (Échap)" : "Pleine fenêtre";
+      }
+      ch._pleine = pleineFenetre;
       ch.addEventListener("pointerdown", function () { actif = ch; });
       ch._goPause = goPause;
 
@@ -494,11 +505,23 @@ Chloé Roy, David Côté @3
           if (ordre.length) dire("Dernier ordre retrouvé.");
         }
       } catch (e) { /* rien de sauvé */ }
+      // une autre fenêtre a changé la liste (Fait, À la fin, Absent, transition) : on suit
+      window.addEventListener("storage", function (ev) {
+        if (ev.key !== cle || !ev.newValue) return;
+        try {
+          const d = JSON.parse(ev.newValue);
+          champ.value = d.texte || "";
+          ordre = (d.ordre || []).map(function (e) { e.statut = e.statut || ""; return e; });
+          if (d.reglages) Object.keys(d.reglages).forEach(function (k) { if (inputs[k]) inputs[k].value = d.reglages[k]; });
+          afficher();
+        } catch (e) { /* ignorer */ }
+      });
       if (!ordre.length) details.open = true;
       afficher(); majChrono();
     });
   }
   document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") { document.querySelectorAll(".chrono.is-plein").forEach(function (c) { c._pleine(false); }); return; }
     if (e.key !== " " || !actif || e.target.matches("input, textarea, button, select")) return;
     e.preventDefault(); actif._goPause();
   });
