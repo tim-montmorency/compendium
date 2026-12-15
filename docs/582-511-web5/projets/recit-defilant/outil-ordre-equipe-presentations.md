@@ -44,6 +44,7 @@ Chloé Roy, David Côté @3
 <div class="ordre" data-ordre="am" data-debut="09:50" data-pause="6">
   <h2 style="padding-top: 0;">Groupe du matin</h2>
   <div class="chrono" data-chrono>
+    <p class="total__equipe">[Total : 12 min]</p>
     <p class="chrono__equipe">En cours : <b data-c-equipe>–</b></p>
     <p class="chrono__suivante" data-c-suivante></p>
     <p class="chrono__phase" data-c-phase>Prêt</p>
@@ -228,6 +229,7 @@ Chloé Roy, David Côté @3
   margin: 0 0 1rem; padding: 1rem 1.2rem; border-radius: 0.4rem;
   background: #0d1a3a; color: #ffffff; text-align: center;
 }
+.md-typeset .total__equipe { margin: 0; font-size: 0.75rem; color: #8fa0c8; }
 .md-typeset .chrono__equipe { margin: 0; font-size: 0.75rem; color: #c9d4ee; }
 .md-typeset .chrono__equipe b { color: #ffffff; font-size: 1rem; }
 .md-typeset .chrono__suivante { margin: 0.2rem 0 0; font-size: 0.65rem; color: #8fa0c8; }
@@ -263,9 +265,9 @@ Chloé Roy, David Côté @3
 (function () {
   const DUREE_COURS = 215; // 3 h 35
   const PHASES = [
-    { nom: "Le récit", s: 300, c: "#4f7fd1" },
-    { nom: "Le partage", s: 120, c: "#dc7a3e" },
-    { nom: "Le parcours", s: 300, c: "#ff2b47" },
+    { nom: "Raconter le récit", s: 300, c: "#4f7fd1" },
+    { nom: "Le partage (défi, fierté, collabo)", s: 120, c: "#dc7a3e" },
+    { nom: "Le parcours des détails (dataviz, extension GSAP, mobile...)", s: 300, c: "#ff2b47" },
     { nom: "Commentaires de la classe", s: 30, c: "#ffd27a" },
     { nom: "Transition : l'équipe suivante s'installe", s: 90, c: "#8fa0c8" }
   ];
