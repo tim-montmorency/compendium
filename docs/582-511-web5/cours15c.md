@@ -69,9 +69,9 @@ Tout se passe sur mon ordinateur : rien à brancher. Un minuteur est affiché; �
 
 | Temps | Quoi |
 |---|---|
-| 5 min | *Le récit*, devant la classe. Chacun présente sa part : racontez, et lisez un passage fort par personne. |
-| 2 min | *Le partage*, devant la classe : le défi et la fierté de chacun, la collaboration de l'équipe (votre bilan final). |
-| 5 min | *Le parcours*, avec moi : dataviz, extension GSAP, moment surprenant, Vue, mobile, mouvement réduit, console, crédits. |
+| 5 min | *Le récit*, devant la classe. Chacun présente sa part : <br>- *racontez sommairement chaque chapitre* en ordre, <br>- *chaque personne lit au moins un passage fort* (c-à-d un chapitre complet qui vous appartient, celui qui raconte le +). |
+| 2 min | *Le partage*, devant la classe : <br>- le *défi* et la *fierté* de chacun, <br>- l'équipe dit ce qui a bien marché dans sa *collaboration*. (votre bilan final). |
+| 5 min | *Le parcours des détails du projet* : <br>- dataviz,<br>- extension GSAP (autre que scrolltrigger), <br>- moment surprenant, <br>- compsants Vue, <br>- version mobile, <br>- mouvement réduit, <br>- console, <br>- crédits (REAMDME.md). |
 
 </div>
 
