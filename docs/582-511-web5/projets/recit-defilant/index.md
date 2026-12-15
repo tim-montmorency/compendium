@@ -594,23 +594,27 @@ Une étape ratée se rattrape en partie : une **v2 complète** du storyboard (ve
     La présentation : 12 minutes par équipe
     { .w5-groupe }
 
-    Tout se passe sur mon ordinateur, à partir de vos 2 liens : rien à brancher. Un minuteur est affiché; à 12 minutes, on passe à l'équipe suivante.
+    Tout se passe sur mon ordinateur, à partir de vos 2 liens : rien à brancher. Un minuteur est affiché; à 12 minutes, on passe à l'équipe suivante. *Vous présentez seuls, du début à la fin : je ne vous guide pas et je ne pose pas de question.*
 
-    1. *Devant la classe* (7 min) :
-   
-        - *le récit* (5 min) : vous le faites défiler du début à la fin, en le racontant. Chacun présente sa part. Ne lisez pas tout : racontez l'histoire, et lisez un passage fort par personne;
-        - *le partage* (2 min), tiré de votre [bilan final](#bilan-final) : chacun nomme son plus grand défi et sa plus grande fierté, puis l'équipe dit ce qui a bien marché dans sa collaboration.
-  
-    2. *Le parcours* (5 min), avec moi, dans cet ordre :
-   
-        - [ ] *La dataviz* : son chapitre, l'effet, d'où vient la donnée, quelle API et quel genre de service elle offre.
-        - [ ] *L'extension GSAP* : son nom, le chapitre, et comment elle est configurée.
-        - [ ] *Le moment surprenant*, s'il n'est pas dans la dataviz.
-        - [ ] *Les composants Vue* : un clic dans le navigateur de chapitres, la barre de progression qui suit.
-        - [ ] *Le mobile* : je choisis la largeur en direct. Votre récit doit être responsive à toutes les largeurs.
-        - [ ] *Le mouvement réduit* : l'émulation activée, un chapitre épinglé reste lisible.
-        - [ ] *La console et l'onglet Réseau* : un tour complet sans erreur, le poids total, aucune image manquante.
-        - [ ] *Les crédits* dans le `README.md`.
+    - *Le récit* (5 min), devant la classe :
+      - racontez sommairement chaque chapitre, dans l'ordre;
+      - chaque personne lit au moins un passage fort : un chapitre complet qui lui appartient, celui qui raconte le plus.
+    - *Le partage* (2 min), devant la classe, tiré de votre [bilan final](#bilan-final) :
+      - le défi et la fierté de chacun;
+      - ce qui a bien marché dans la collaboration de l'équipe.
+    - *Le parcours des détails du projet* (5 min) : vous montrez chaque élément, dans cet ordre.
+      - [ ] *La dataviz* : son chapitre, l'effet, d'où vient la donnée, quelle API et quel genre de service elle offre.
+      - [ ] *L'extension GSAP* (autre que ScrollTrigger) : son nom, le chapitre, et comment elle est configurée.
+      - [ ] *Le moment surprenant*, s'il n'est pas dans la dataviz.
+      - [ ] *Les composants Vue* : un clic dans le navigateur de chapitres, la barre de progression qui suit.
+      - [ ] *La version mobile* : je choisis la largeur en direct. Votre récit doit être responsive à toutes les largeurs.
+      - [ ] *Le mouvement réduit* : *vous activez vous-même l'émulation*, sans aide, dans Chrome : outils de développement (++f12++), ++ctrl+shift+p++, tapez « reduced motion », choisissez *prefers-reduced-motion: reduce*. Puis un chapitre épinglé reste lisible. [Revoir la marche à suivre](mouvement-reduit.md#tester).
+      - [ ] *La console et l'onglet Réseau* : un tour complet sans erreur, le poids total, aucune image manquante.
+      - [ ] *Les crédits* dans le `README.md`.
+    - *Les commentaires de la classe* (15 à 30 s), à la fin de chaque présentation :
+      - *chaque étudiant de la classe fait au moins un commentaire pertinent*, pour l'équipe de son choix, pendant la journée;
+      - *chaque équipe reçoit au moins un commentaire*;
+      - un commentaire pertinent est précis : un chapitre, une animation, une idée, ce qui fonctionne ou une piste pour aller plus loin.
 
     Entre deux équipes, 2 minutes : la suivante se prépare.
 

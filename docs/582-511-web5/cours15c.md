@@ -6,7 +6,7 @@
 -->
 
 !!! warning "Avant le début du cours : la remise"
-    Vos 2 liens (récit en ligne et dépôt GitHub) sont déposés dans le devoir Teams « Récit défilant : remise finale ». Je les ouvre d'avance : sans eux, pas de présentation.
+    Chaque étudiant *individuel* doit remettre les 2 liens de son équipe (récit en ligne et dépôt GitHub) dans le devoir Teams *Récit défilant: détails remise finale et consignes présentations*. C'est ce que vous allez ouvrir en avant : sans eux, pas de présentation.
 
 ## ![Ancestra Lumina](assets/cours15c-al-ligne-noir.webp){ .al-ligne .al-clair } ![Ancestra Lumina](assets/cours15c-al-ligne-blanc.webp){ .al-ligne .al-sombre } { #ancestra-lumina data-toc-label="Ancestra Lumina" }
 
@@ -63,7 +63,19 @@ Inscrivez-vous dès maintenant pour avoir votre entrée gratuite ici: <br> [Cliq
 
 ## :material-presentation:  Les présentations *12 min par équipe* { #presentations }
 
-Tout se passe sur mon ordinateur : rien à brancher. Un minuteur est affiché; à 12 minutes, on passe à l'équipe suivante. Pendant les 2 minutes entre deux équipes, la suivante se prépare.
+- Tout se passe sur mon ordinateur (prof) en avant. Vous allez chercher vos 2 liens dans Teams, Affectation nommée *Récit défilant: détails remise finale et consignes présentations*.
+- Un *minuteur* est affiché; à *12 minutes*, on passe à l'équipe suivante.
+- Pendant les 2 minutes entre deux équipes, la suivante se prépare.
+
+
+<br>
+
+!!! tip "Les commentaires de la classe après chaque présentation"
+    - *Chaque étudiant de la classe fait au moins un commentaire pertinent*, pour l'équipe de son choix, pendant la journée.
+    - *Chaque équipe reçoit au moins un commentaire.*
+    - Un commentaire pertinent est précis : un chapitre, une animation, une idée, ce qui fonctionne, ce qui est surprenant, créatif, bien réussi ou encore une suggestions pour pousser plus loin.
+
+<br>
 
 <div class="temps-presentation" markdown>
 
@@ -71,12 +83,15 @@ Tout se passe sur mon ordinateur : rien à brancher. Un minuteur est affiché; �
 |---|---|
 | 5 min | *Le récit*, devant la classe. Chacun présente sa part : <br>- *racontez sommairement chaque chapitre* en ordre, <br>- *chaque personne lit au moins un passage fort* (c-à-d un chapitre complet qui vous appartient, celui qui raconte le +). |
 | 2 min | *Le partage*, devant la classe : <br>- le *défi* et la *fierté* de chacun, <br>- l'équipe dit ce qui a bien marché dans sa *collaboration*. (votre bilan final). |
-| 5 min | *Le parcours des détails du projet* : <br>- dataviz,<br>- extension GSAP (autre que scrolltrigger), <br>- moment surprenant, <br>- compsants Vue, <br>- version mobile, <br>- mouvement réduit, <br>- console, <br>- crédits (REAMDME.md). |
+| 5 min | *Le parcours des détails du projet* : <br>- dataviz,<br>- extension GSAP (autre que scrolltrigger), <br>- moment surprenant, <br>- composants Vue, <br>- version mobile, <br>- mouvement réduit, <br>- console, <br>- crédits (README.md). |
 
 </div>
 
+- Vous présentez seuls, du début à la fin : je ne vous guide pas. Le mouvement réduit, vous l'activez vous-même:
+  - outils de développement / ++ctrl+shift+p++ / émulateur de "reduced motion".
 - Ayez votre section *Où trouver quoi* du `README.md` en tête : on montre, on ne cherche pas.
 - Une pause est prévue à mi-cours. Le groupe de l'après-midi, avec moins d'équipes, termine plus tôt.
+
 
 [:material-presentation: Les consignes de la remise finale](projets/recit-defilant/index.md#remise-finale){ .md-button .md-button--primary } [:material-clipboard-text-outline: La grille d'évaluation](projets/recit-defilant/grille-evaluation.md){ .md-button }
 
