@@ -478,7 +478,7 @@ Une étape ratée se rattrape en partie : une **v2 complète** du storyboard (ve
 
 ### Défense individuelle *ven 11 déc, cours 15.2* { #defense }
 
-???+ note "Les consignes pour Défense individuelle"
+??? note "Les consignes pour Défense individuelle"
 
     :material-account-outline: Individuel, en privé, environ 8 minutes et demie. Je vous appelle un à un, dans l'ordre pigé au hasard au début du cours; le reste du temps, vous finalisez vos correctifs.
 
@@ -518,7 +518,7 @@ Une étape ratée se rattrape en partie : une **v2 complète** du storyboard (ve
 
 ### Remise : QA et correctifs *dim 13 déc, 23h59* { #remise-qa }
 
-???+ note "Les consignes pour QA et correctifs"
+??? note "Les consignes pour QA et correctifs"
 
     :material-account-outline: Chaque personne, dans le devoir Teams *Récit défilant: QA-mes preuves: évalué 10% individuel*
     { .w5-groupe }
