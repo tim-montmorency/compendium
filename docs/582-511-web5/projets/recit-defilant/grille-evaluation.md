@@ -1,6 +1,8 @@
 # **Récit défilant** :material-clipboard-text-outline:  La grille d'évaluation *Six critères, cinq niveaux*
 
-## <span class="important-label">IMPORTANT</span> Intégrité intellectuelle et IA ![](../../assets/IA-interdite.png)
+## <span class="important-label">IMPORTANT</span> Intégrité intellectuelle et IA
+
+![](../../assets/IA-interdite.png)
 
 Dans le Récit défilant, l'*IA est interdite pour le code et la rédaction du cahier de charges*. Elle est permise seulement comme source d'un média, créditée dans le `README.md`.
 
@@ -11,9 +13,14 @@ En cas de doute, je vous rencontre : vous devez démontrer que vous comprenez le
 ## Comment je vous évalue
 
 - *Un seul niveau par critère.* Sous chaque critère, « Ce que je regarde » liste les indicateurs : ils ne sont pas notés un à un.
-- *Les niveaux* : **Excellent** 100% · **Très bien** 85% · **Acceptable** 65% · **En développement mais sous le seuil** 40% · **Non observable** 0.
+- *Les niveaux* : 
+  - **Excellent** 100% 
+  - **Très bien** 85% 
+  - **Acceptable** 65% 
+  - **En développement mais sous le seuil** 40% 
+  - **Non observable** 0.
 - *La qualité de la langue* est évaluée à part : une pénalité pouvant aller jusqu'à −10%.
-- *Dans Teams*, deux devoirs : un devoir d'équipe pour les critères 1 à 3 (25%), un devoir individuel pour les critères 4 à 6 (35%).
+- *Votre résultat* : après la remise finale, je vous envoie individuellement votre rapport d'évaluation en PDF : la grille complète, avec le niveau de chaque critère et le total sur 60%.
 
 | # | Critère | % | Type |
 |---|---|---|---|
